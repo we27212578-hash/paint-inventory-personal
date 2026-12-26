@@ -24,7 +24,7 @@ const icon = (name) => `<svg viewBox="0 0 24 24" width="22" height="22" fill="no
 const NAV = [
   { key: 'paints', hash: '#/paints', label: '顏料' },
   { key: 'aux', hash: '#/aux', label: '輔助劑' },
-  { key: 'assistant', hash: '#/assistant', label: 'AI 助理' },
+  { key: 'assistant', hash: '#/assistant', label: '配色助理' },
   { key: 'projects', hash: '#/projects', label: '計畫' },
   { key: 'shopping', hash: '#/shopping', label: '購物' },
   { key: 'brands', hash: '#/brands', label: '品牌', desktopOnly: true },

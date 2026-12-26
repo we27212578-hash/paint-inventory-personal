@@ -1,5 +1,8 @@
 // 資料後端。正式使用時連 Supabase；網址加上 ?demo 則改用瀏覽器本機儲存（試用／測試用）。
 import { SUPABASE_URL, SUPABASE_KEY, IMAGE_BUCKET } from './config.js';
+
+// 作業版網站在同一個網域下，瀏覽器儲存空間是共用的，所以名稱必須不同，才不會互相影響
+export const DEMO_KEY = 'paint-inventory-personal-demo';
 import { TABLES } from './constants.js';
 
 const ERROR_TEXT = [
@@ -116,7 +119,7 @@ const CASCADE = {
 };
 
 function localBackend() {
-  const KEY = 'paint-inventory-demo';
+  const KEY = DEMO_KEY;
   let db;
   try {
     db = JSON.parse(localStorage.getItem(KEY)) || {};

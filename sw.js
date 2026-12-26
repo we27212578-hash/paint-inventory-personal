@@ -1,11 +1,13 @@
 // 讓系統可以「加到主畫面」，並在離線時仍能開啟畫面（資料仍需要網路）。
 // 採用「網路優先」：有網路時永遠拿最新版，失敗才用上次存下來的版本。
-const CACHE = 'paint-inventory-v1';
+// 作業版網站在同一個網域下，只清自己的舊快取，不要動到它的（paint-inventory-v1）
+const PREFIX = 'paint-inventory-personal-';
+const CACHE = `${PREFIX}v1`;
 
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (e) => {
   e.waitUntil(
-    caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim()),
+    caches.keys().then((keys) => Promise.all(keys.filter((k) => k.startsWith(PREFIX) && k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim()),
   );
 });
 
@@ -21,6 +23,6 @@ self.addEventListener('fetch', (e) => {
         }
         return res;
       })
-      .catch(() => caches.match(e.request, { ignoreSearch: true })),
+      .catch(() => caches.open(CACHE).then((c) => c.match(e.request, { ignoreSearch: true }))),
   );
 });

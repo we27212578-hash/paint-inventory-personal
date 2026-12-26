@@ -12,7 +12,6 @@ import { actions, refresh } from './core.js';
 import { well, paintTitle, markBought } from './views-library.js';
 import { exportMarkdown, planImport, applyImport, exportBackup, importBackup } from './md.js';
 import { TABLES } from './constants.js';
-import { renderAiSettings } from './views-assistant.js';
 
 // ---------- 購物清單 ----------
 const shoppingItems = () => S.paints.filter(shoppingReason).sort(comparePaints);
@@ -221,7 +220,6 @@ export function renderSettings(email) {
     <a class="nav-row" href="#/brands"><span>品牌與系列</span><span class="muted">${S.brands.length} 個品牌，${S.series.length} 個系列　›</span></a>
   </section>
 
-  ${renderAiSettings()}
 
   <section class="block">
     <h2>計畫分類</h2>

@@ -22,7 +22,7 @@ export async function loadCatalog(brand, series) {
   return cache.get(file);
 }
 
-// 載入全部色表（AI 助理用來找「可以買什麼」），每一項帶上品牌與系列
+// 載入全部色表（配色助理用來找「可以買什麼」），每一項帶上品牌與系列
 export async function loadAllCatalogs() {
   index ??= await fetch('catalog/index.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
   const files = [...new Set(Object.values(index))];

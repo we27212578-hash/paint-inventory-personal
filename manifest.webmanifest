@@ -1,6 +1,6 @@
 {
-  "name": "顏料庫存",
-  "short_name": "顏料庫存",
+  "name": "顏料庫存（自用）",
+  "short_name": "顏料庫存（自用）",
   "description": "模型顏料庫存管理：查色碼、避免重複購買、記錄塗裝分層。",
   "lang": "zh-Hant",
   "start_url": "./",
