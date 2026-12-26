@@ -5,6 +5,17 @@ export const TABLES = [
   'project_paints', 'project_sections', 'section_layers', 'layer_paints',
 ];
 
+// 刪除時的連動規則：[子資料表, 欄位, cascade 一起刪除｜null 清空欄位]
+export const CASCADE = {
+  brands: [['series', 'brand_id', 'cascade'], ['paints', 'brand_id', 'null']],
+  series: [['paints', 'series_id', 'null']],
+  paints: [['project_paints', 'paint_id', 'cascade'], ['layer_paints', 'paint_id', 'cascade']],
+  project_categories: [['projects', 'category_id', 'null']],
+  projects: [['project_paints', 'project_id', 'cascade'], ['project_sections', 'project_id', 'cascade']],
+  project_sections: [['section_layers', 'section_id', 'cascade']],
+  section_layers: [['layer_paints', 'layer_id', 'cascade']],
+};
+
 export const ITEM_CLASSES = { paint: '顏料', auxiliary: '輔助劑' };
 
 // 顏料種類
@@ -72,7 +83,7 @@ export const PROJECT_STATUSES = {
   done: '完成',
 };
 
-// 第一次登入時自動建立的品牌與系列（之後都可以在「品牌」頁修改）
+// 第一次使用時自動建立的品牌與系列（之後都可以在「品牌」頁修改）
 export const SEED_BRANDS = [
   {
     name: 'AK Interactive', country: '西班牙',

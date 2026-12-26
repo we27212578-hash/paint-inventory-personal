@@ -261,7 +261,7 @@ input::placeholder, textarea::placeholder { color: var(--muted); opacity: 0.75; 
 }
 
 /* ---------- 啟動與登入 ---------- */
-.splash, .auth {
+.splash {
   min-height: 100dvh;
   display: grid;
   place-content: center;
@@ -273,21 +273,6 @@ input::placeholder, textarea::placeholder { color: var(--muted); opacity: 0.75; 
 .spin { animation: pulse 1.2s ease-in-out infinite alternate; }
 @keyframes pulse { to { transform: scale(0.8); opacity: 0.6; } }
 
-.auth-card {
-  width: min(400px, 100%);
-  padding: 32px 28px;
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  background: var(--surface);
-  text-align: left;
-  display: grid;
-  gap: 14px;
-}
-.auth-wells { display: flex; gap: 8px; flex-wrap: wrap; }
-.auth-card h1 { font-size: 2rem; letter-spacing: 0.04em; }
-.auth-lead { color: var(--muted); }
-.auth-card form { display: grid; gap: 14px; margin-top: 6px; }
-.auth-switch { font-size: 0.875rem; color: var(--muted); }
 
 /* ---------- 版面 ---------- */
 .rail {
@@ -831,6 +816,12 @@ input::placeholder, textarea::placeholder { color: var(--muted); opacity: 0.75; 
   .tone { width: 32px; height: 32px; font-size: 1.05rem; }
   .tones { gap: 4px; }
 }
+
+/* ---------- 手機連線 ---------- */
+.path { word-break: break-all; font-weight: 600; color: var(--text); }
+.pair-qr { width: min(280px, 100%); margin: 0 auto; background: #fff; border-radius: 8px; overflow: hidden; }
+.pair-qr.small { width: 200px; margin: 8px 0; }
+.pair-qr svg { display: block; width: 100%; height: auto; }
 
 /* ---------- 配色助理 ---------- */
 .notice {

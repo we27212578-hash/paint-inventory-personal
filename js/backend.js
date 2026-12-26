@@ -1,134 +1,66 @@
-// 資料後端。正式使用時連 Supabase；網址加上 ?demo 則改用瀏覽器本機儲存（試用／測試用）。
-import { SUPABASE_URL, SUPABASE_KEY, IMAGE_BUCKET } from './config.js';
+// 資料後端。平常連到自己電腦上的程式（server/server.mjs）；
+// 網址加上 ?demo，或放在 GitHub Pages 上時，改用瀏覽器本機儲存（試用／測試用）。
+import { TABLES, CASCADE } from './constants.js';
 
-// 作業版網站在同一個網域下，瀏覽器儲存空間是共用的，所以名稱必須不同，才不會互相影響
+// 作業版網站也在 github.io 上，瀏覽器儲存空間是共用的，所以名稱必須不同，才不會互相影響
 export const DEMO_KEY = 'paint-inventory-personal-demo';
-import { TABLES } from './constants.js';
-
-const ERROR_TEXT = [
-  [/invalid login credentials/i, '信箱或密碼不正確。'],
-  [/already registered/i, '這個信箱已經註冊過了，請直接登入。'],
-  [/signups? not allowed|signup is disabled/i, '目前不開放註冊。'],
-  [/password should be at least (\d+)/i, '密碼太短，至少需要 $1 個字元。'],
-  [/email.*invalid|unable to validate email/i, '信箱格式不正確。'],
-  [/failed to fetch|networkerror|load failed/i, '連不上伺服器，請檢查網路後再試一次。'],
-  [/row-level security/i, '沒有權限執行這個操作，請重新登入後再試。'],
-  [/jwt expired/i, '登入已過期，請重新登入。'],
-];
-
-export function friendly(error) {
-  const raw = error?.message || String(error);
-  for (const [re, text] of ERROR_TEXT) {
-    const m = raw.match(re);
-    if (m) return new Error(text.replace('$1', m[1] || ''));
-  }
-  return new Error(raw);
-}
 
 export function isDemo() {
-  // 還沒設定資料庫時，一律以試用模式開啟
-  return !SUPABASE_URL || new URLSearchParams(location.search).has('demo');
+  return location.hostname.endsWith('.github.io') || new URLSearchParams(location.search).has('demo');
 }
 
 export function createBackend() {
-  return isDemo() ? localBackend() : supabaseBackend();
+  return isDemo() ? localBackend() : serverBackend();
 }
 
-// ---------------------------------------------------------------- Supabase
-function supabaseBackend() {
-  const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
-  let uid = null;
-  const check = ({ data, error }) => {
-    if (error) throw friendly(error);
-    return data;
-  };
+// ---------------------------------------------------------------- 自己電腦上的程式
+export async function call(path, { method = 'GET', body, blob } = {}) {
+  let res;
+  try {
+    res = await fetch(`api/${path}`, {
+      method,
+      headers: blob ? { 'Content-Type': blob.type || 'image/jpeg' } : body ? { 'Content-Type': 'application/json' } : {},
+      body: blob || (body ? JSON.stringify(body) : undefined),
+    });
+  } catch {
+    throw new Error('連不上電腦。請確認電腦開著、顏料庫存正在執行，而且手機和電腦連同一個 Wi-Fi。');
+  }
+  const data = await res.json().catch(() => null);
+  if (!res.ok) {
+    const err = new Error(data?.error || `電腦上的程式沒有正常回應（${res.status}）。`);
+    err.status = res.status;
+    throw err;
+  }
+  return data;
+}
 
+function serverBackend() {
   return {
     demo: false,
-    async session() {
-      const { data } = await sb.auth.getSession();
-      uid = data.session?.user?.id || null;
-      return data.session ? { email: data.session.user.email } : null;
+    thisPc: false, // 是不是直接在存資料的那台電腦上開啟
+    dir: null,
+    // 確認這台裝置可以使用；還沒連線過的裝置會丟出 status 401
+    async connect() {
+      const s = await call('status');
+      this.thisPc = s.thisPc;
+      this.dir = s.dir;
     },
-    async signIn(email, password) {
-      const data = check(await sb.auth.signInWithPassword({ email, password }));
-      uid = data.user.id;
-    },
-    async signUp(email, password) {
-      const data = check(await sb.auth.signUp({ email, password }));
-      if (!data.session) {
-        throw new Error('註冊成功。請先到信箱點擊驗證信，再回來登入。');
-      }
-      uid = data.user.id;
-    },
-    async signOut() {
-      await sb.auth.signOut();
-      uid = null;
-    },
-    async list(table) {
-      const rows = [];
-      for (let from = 0; ; from += 1000) {
-        const page = check(
-          await sb.from(table).select('*').order('created_at').range(from, from + 999),
-        );
-        rows.push(...page);
-        if (page.length < 1000) break;
-      }
-      return rows;
-    },
-    async insert(table, rows) {
-      return check(await sb.from(table).insert(rows).select());
-    },
-    async upsert(table, rows) {
-      return check(await sb.from(table).upsert(rows).select());
-    },
-    async update(table, id, patch) {
-      return check(await sb.from(table).update(patch).eq('id', id).select().single());
-    },
-    async remove(table, id) {
-      check(await sb.from(table).delete().eq('id', id));
-    },
-    async upload(blob) {
-      const path = `${uid}/${crypto.randomUUID()}.jpg`;
-      check(
-        await sb.storage
-          .from(IMAGE_BUCKET)
-          .upload(path, blob, { contentType: 'image/jpeg', cacheControl: '31536000' }),
-      );
-      return path;
-    },
+    list: (table) => call(`data/${table}`),
+    insert: (table, rows) => call(`data/${table}`, { method: 'POST', body: rows }),
+    upsert: (table, rows) => call(`data/${table}`, { method: 'PUT', body: rows }),
+    update: (table, id, patch) => call(`data/${table}/${encodeURIComponent(id)}`, { method: 'PATCH', body: patch }),
+    remove: (table, id) => call(`data/${table}/${encodeURIComponent(id)}`, { method: 'DELETE' }),
+    upload: async (blob) => (await call('images', { method: 'POST', blob })).path,
     // 用指定的檔名上傳，已經有同名檔案就覆蓋
-    async uploadAs(name, blob) {
-      const path = `${uid}/${name}`;
-      check(
-        await sb.storage
-          .from(IMAGE_BUCKET)
-          .upload(path, blob, { contentType: blob.type || 'image/jpeg', cacheControl: '31536000', upsert: true }),
-      );
-      return path;
-    },
-    imageUrl(path) {
-      if (!path) return '';
-      return sb.storage.from(IMAGE_BUCKET).getPublicUrl(path).data.publicUrl;
-    },
-    async removeImage(path) {
-      if (path) await sb.storage.from(IMAGE_BUCKET).remove([path]);
+    uploadAs: async (name, blob) => (await call(`images/${encodeURIComponent(name)}`, { method: 'POST', blob })).path,
+    imageUrl: (path) => (path ? `images/${encodeURIComponent(path)}` : ''),
+    removeImage: async (path) => {
+      if (path) await call(`images/${encodeURIComponent(path)}`, { method: 'DELETE' }).catch(() => {});
     },
   };
 }
 
 // ---------------------------------------------------------------- 本機（試用模式）
-// 刪除時的連動規則，對應 schema.sql 的外鍵設定
-const CASCADE = {
-  brands: [['series', 'brand_id', 'cascade'], ['paints', 'brand_id', 'null']],
-  series: [['paints', 'series_id', 'null']],
-  paints: [['project_paints', 'paint_id', 'cascade'], ['layer_paints', 'paint_id', 'cascade']],
-  project_categories: [['projects', 'category_id', 'null']],
-  projects: [['project_paints', 'project_id', 'cascade'], ['project_sections', 'project_id', 'cascade']],
-  project_sections: [['section_layers', 'section_id', 'cascade']],
-  section_layers: [['layer_paints', 'layer_id', 'cascade']],
-};
-
 function localBackend() {
   const KEY = DEMO_KEY;
   let db;
@@ -159,12 +91,7 @@ function localBackend() {
 
   return {
     demo: true,
-    async session() {
-      return { email: '試用模式（資料只存在這個瀏覽器）' };
-    },
-    async signIn() {},
-    async signUp() {},
-    async signOut() {},
+    async connect() {},
     async list(table) {
       return structuredClone(db[table]);
     },

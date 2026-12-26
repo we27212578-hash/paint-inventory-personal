@@ -1,4 +1,4 @@
-// 啟動流程：登入 → 載入資料 → 畫面框架與路由
+// 啟動流程：連到電腦 → 載入資料 → 畫面框架與路由
 import { be, loadAll, seedIfEmpty } from './store.js';
 import { esc, $, $$, closeOverlay, closeAllOverlays, overlayCount, toast, fail } from './ui.js';
 import { actions, setRefresh } from './core.js';
@@ -8,7 +8,6 @@ import { renderShopping, renderBrands, renderSettings, shoppingCount, applyTheme
 import { renderAssistant, mountAssistant } from './views-assistant.js';
 
 const app = $('#app');
-let session = null;
 
 const ICONS = {
   paints: '<path d="M9 3h6v4H9zM8 7h8l1 4v9a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1v-9z"/><path d="M7 14h10"/>',
@@ -31,51 +30,15 @@ const NAV = [
   { key: 'settings', hash: '#/settings', label: '設定' },
 ];
 
-// ---------- 登入畫面 ----------
-function renderAuth(mode = 'in', message = '') {
-  const signUp = mode === 'up';
-  app.innerHTML = `
-  <main class="auth">
-    <div class="auth-card">
-      <div class="auth-wells" aria-hidden="true">
-        ${['#2b2f33', '#8a6a3b', '#b9482e', '#d9b23c', '#5f7d4e', '#3d6f8e', '#c8c4b4'].map((c) => `<span class="well" style="--c:${c}"></span>`).join('')}
-      </div>
-      <h1>顏料庫存</h1>
-      <p class="auth-lead">出門買顏料前，先查家裡有沒有。</p>
-      <form id="auth-form" novalidate>
-        <label class="field"><span>電子信箱</span><input name="email" type="email" autocomplete="email" required></label>
-        <label class="field"><span>密碼</span><input name="password" type="password" autocomplete="${signUp ? 'new-password' : 'current-password'}" required minlength="6"></label>
-        <p class="form-error" ${message ? '' : 'hidden'}>${esc(message)}</p>
-        <button class="btn primary wide">${signUp ? '建立帳號' : '登入'}</button>
-      </form>
-      <p class="auth-switch">${signUp ? '已經有帳號了？' : '第一次使用？'}<button class="link" data-act="auth-mode" data-mode="${signUp ? 'in' : 'up'}">${signUp ? '改為登入' : '建立帳號'}</button></p>
-      <p class="auth-switch"><a class="link" href="?demo">不登入，先試用看看</a></p>
-    </div>
-  </main>`;
-  $('#auth-form').addEventListener('submit', async (e) => {
-    e.preventDefault();
-    const { email, password } = Object.fromEntries(new FormData(e.target));
-    const err = $('.form-error');
-    const btn = $('button', e.target);
-    if (!email.trim() || !password) {
-      err.textContent = '請輸入信箱和密碼。';
-      err.hidden = false;
-      return;
-    }
-    btn.disabled = true;
-    btn.textContent = signUp ? '建立中…' : '登入中…';
-    try {
-      await (signUp ? be.signUp(email.trim(), password) : be.signIn(email.trim(), password));
-      await start();
-    } catch (ex) {
-      err.textContent = ex.message;
-      err.hidden = false;
-      btn.disabled = false;
-      btn.textContent = signUp ? '建立帳號' : '登入';
-    }
-  });
+// ---------- 還沒連線的裝置 ----------
+function renderNotPaired() {
+  const expired = new URLSearchParams(location.search).get('pair') === 'expired';
+  app.innerHTML = `<div class="splash">
+    <p class="empty-title">${expired ? '這個 QR code 已經失效' : '這台裝置還沒連線'}</p>
+    <p>請在存放資料的電腦上打開顏料庫存，到「設定 → 手機連線」，再用這台裝置掃 QR code。</p>
+    <button class="btn primary" data-act="retry">再試一次</button>
+  </div>`;
 }
-actions['auth-mode'] = (el) => renderAuth(el.dataset.mode);
 
 // ---------- 主畫面 ----------
 function renderShell() {
@@ -104,7 +67,7 @@ function render({ keepScroll = false } = {}) {
   else if (view === 'assistant') html = renderAssistant();
   else if (view === 'shopping') html = renderShopping();
   else if (view === 'brands') html = renderBrands();
-  else if (view === 'settings') html = renderSettings(session?.email);
+  else if (view === 'settings') html = renderSettings();
   else {
     html = renderLibrary('paint');
     navKey = 'paints';
@@ -146,34 +109,38 @@ document.addEventListener('click', (e) => {
 
 actions['ov-close'] = () => closeOverlay();
 actions['goto'] = () => closeAllOverlays();
-actions['sign-out'] = async () => {
-  await be.signOut();
-  session = null;
-  closeAllOverlays();
-  renderAuth();
-};
 actions['retry'] = () => start();
 
 async function start() {
   app.innerHTML = '<div class="splash"><span class="well lg spin" style="--c:#d9b23c"></span><p>載入中…</p></div>';
   try {
-    session = await be.session();
-    if (!session) return renderAuth();
+    await be.connect();
     await loadAll();
     const seeded = await seedIfEmpty();
     renderShell();
     render();
     if (seeded) toast('已建立 8 個預設品牌，可以開始新增顏料了。');
   } catch (e) {
+    if (e.status === 401) return renderNotPaired();
     console.error(e);
     app.innerHTML = `<div class="splash">
       <p class="empty-title">載入失敗</p>
       <p>${esc(e.message || '請檢查網路連線。')}</p>
       <button class="btn primary" data-act="retry">再試一次</button>
-      <button class="btn" data-act="sign-out">登出</button>
     </div>`;
   }
 }
+
+// 電腦和手機可能輪流修改：切回這個畫面時重新讀取。正在填表單或打字時不打擾
+document.addEventListener('visibilitychange', async () => {
+  if (document.hidden || be.demo || !$('#main') || overlayCount() || /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName)) return;
+  try {
+    await loadAll();
+  } catch {
+    return; // 暫時連不上時保留目前畫面
+  }
+  if (!overlayCount()) render({ keepScroll: true });
+});
 
 applyTheme();
 start();

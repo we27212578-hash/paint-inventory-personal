@@ -9,46 +9,55 @@
 - 新增時自動提醒重複的色碼
 - 計畫 → 部位 → 塗層 → 顏料
 - 購物清單：快用完、用完，以及計畫需要但還沒買的顏料
-- 電腦與手機同步，手機可加到主畫面
+- 資料和圖片存在自己的電腦，手機連同一個 Wi-Fi 就能看到同一份
 - **配色助理**（不需要 API key）：自己選部位和顏色，由網站從庫存挑顏料、試算調色、建議購買；也可以複製提問到聊天 AI，再把回答貼回來檢查。結果可一鍵存成計畫
+
+## 安裝與啟動（Windows）
+
+1. 安裝 [Node.js](https://nodejs.org/)（LTS 版，18 以上）。
+2. 雙擊 `start.cmd`，瀏覽器會自動打開 `http://localhost:8723`。Windows 詢問防火牆時，只勾選「私人網路」並允許，手機才連得到。
+3. 手機：在電腦的「設定 → 手機連線」顯示 QR code，用手機掃一次。
+4. 想在登入 Windows 時自動啟動，雙擊 `autostart-on.cmd`；取消則是 `autostart-off.cmd`。
+
+資料放在使用者資料夾的 `PaintInventoryData`，和程式分開，更新程式不會動到資料：
+
+| 檔案 | 內容 |
+| --- | --- |
+| `data.json` | 所有資料 |
+| `images/` | 圖片 |
+| `backups/` | 每天自動備份 `data.json`，保留 30 天 |
+| `deleted-images/` | 刪除的圖片，保留 30 天 |
+
+備份都在同一顆硬碟裡，請偶爾把整個資料夾複製到隨身碟或雲端硬碟。
+
+**不要在路由器把這個連接埠開放到網際網路。**
 
 ## 架構
 
-| 部分 | 使用的服務 |
-| --- | --- |
-| 網頁 | 純 HTML / CSS / JavaScript，沒有建置步驟，由 GitHub Pages 提供 |
-| 資料庫、登入、圖片 | Supabase（PostgreSQL、Auth、Storage） |
-
-每筆資料都帶有擁有者，資料庫的權限規則（RLS）確保每個帳號只能讀寫自己的資料。
+- 網頁：純 HTML / CSS / JavaScript，沒有建置步驟
+- `server/`：只用 Node.js 內建功能的小程式，提供網頁、存資料和圖片
+- 存取控制：這台電腦直接可用；其他裝置要掃過 QR code，之後靠 cookie 辨識
 
 ## 檔案
 
 ```
 index.html            進入點
 css/app.css           樣式
-js/config.js          Supabase 網址與公開金鑰
-js/constants.js       種類、漆性等選項，以及預設品牌與系列
-js/backend.js         資料後端（Supabase／試用模式）
+js/backend.js         資料後端（自己的電腦／試用模式）
 js/store.js           記憶體中的資料與存取函式
+js/constants.js       種類、漆性等選項，以及預設品牌與系列
 js/views-*.js         各個畫面
-js/md.js              Markdown 匯出匯入、JSON 備份
-supabase/schema.sql   資料庫結構（新專案在 Supabase 的 SQL Editor 執行一次）
-supabase/migration-*.sql  既有專案的更新，依編號順序各執行一次
 js/advisor.js         配色助理的計算、提問產生與回答檢查
+js/migrate.js         從作業版搬資料（對作業版只讀取）
+js/md.js              Markdown 匯出匯入、JSON 備份
 js/catalog.js         官方色表的載入與查詢
 catalog/              官方色表資料（只收錄原廠公布的色碼與名稱）
 js/presets.js         有色階的系列（如 Citadel Tone Pro）的預設顏色名稱
-docs/AI-GUIDE.md      給 AI 助手的修改指南
+server/server.mjs     本機伺服器：網頁、API、手機連線
+server/store.mjs      讀寫 data.json、圖片、備份
+docs/                 接手說明、給 AI 助手的修改指南
 ```
 
-## 試用模式
+## 測試
 
-網址後面加上 `?demo`，資料只存在瀏覽器裡，不需要登入，方便試用與測試。
-
-## 本機開發
-
-```
-python3 -m http.server 8000
-```
-
-然後開啟 `http://localhost:8000/?demo`。
+`npm test` 測伺服器。網址加上 `?demo` 會進入試用模式，資料只存在瀏覽器，方便測試畫面。

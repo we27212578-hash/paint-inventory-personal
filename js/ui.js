@@ -213,6 +213,25 @@ export function downloadText(filename, text, type = 'text/plain') {
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
+// 複製文字，成功回傳 true。手機用 http 位址開啟時沒有 navigator.clipboard，改用舊方法
+export async function copyText(text) {
+  try {
+    await navigator.clipboard.writeText(text);
+    return true;
+  } catch {
+    const box = document.createElement('textarea');
+    box.value = text;
+    box.readOnly = true;
+    box.style.cssText = 'position:fixed;top:0;left:0;opacity:0';
+    document.body.append(box);
+    box.focus();
+    box.setSelectionRange(0, text.length);
+    const ok = document.execCommand('copy');
+    box.remove();
+    return ok;
+  }
+}
+
 export function pickFile(accept) {
   return new Promise((resolve) => {
     const input = document.createElement('input');

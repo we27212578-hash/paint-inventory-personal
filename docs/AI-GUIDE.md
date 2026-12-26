@@ -42,7 +42,7 @@
 
 ## 二、修改計畫、塗層等其他資料
 
-請使用者改用「設定 → 下載備份檔」取得 JSON。結構與資料庫相同（見 `supabase/schema.sql`）：
+請使用者改用「設定 → 下載備份檔」取得 JSON。結構與資料檔 `data.json` 相同：
 
 ```
 brands → series
@@ -61,6 +61,6 @@ projects（category_id）
 
 - 沒有建置步驟，直接修改檔案即可。
 - 要增加種類、漆性、光澤等選項：修改 `js/constants.js`。資料庫欄位是純文字，不需要改資料庫。
-- 要增加欄位：先在 Supabase 執行 `alter table`，更新 `supabase/schema.sql`，再修改表單（`js/views-library.js`）與匯出匯入（`js/md.js`）。
+- 要增加欄位：直接修改表單（`js/views-library.js`）與匯出匯入（`js/md.js`）；需要預設值時加在 `server/store.mjs` 的 `DEFAULTS`。
 - 介面文字一律使用繁體中文。
 - 修改後用 `?demo` 模式在本機測試。

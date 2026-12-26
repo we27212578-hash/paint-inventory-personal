@@ -3,7 +3,7 @@
 //   聊天 AI ：複製提問到 Claude、ChatGPT 等聊天網頁，再把回答貼回來
 import { S, be, add, patch, byId, brandName, paintName, findDuplicates, seriesOf, loadAll, shoppingReason } from './store.js';
 import { FINISHES } from './constants.js';
-import { esc, $, toast, fail, pickFile, resizeImage, colorAt, today, confirmModal } from './ui.js';
+import { esc, $, toast, fail, copyText, pickFile, resizeImage, colorAt, today, confirmModal } from './ui.js';
 import { actions, refresh, go } from './core.js';
 import { well } from './views-library.js';
 import { localAdvice, buildChatPrompt, readChatAnswer, validate, deltaE, usable, isMetalName } from './advisor.js';
@@ -401,10 +401,8 @@ actions['as-to-chat'] = () => {
 
 actions['as-copy'] = async () => {
   const prompt = buildChatPrompt(st.text.trim());
-  try {
-    await navigator.clipboard.writeText(prompt);
-    toast('已複製提問，接著貼到聊天 AI');
-  } catch {
+  if (await copyText(prompt)) toast('已複製提問，接著貼到聊天 AI');
+  else {
     $('.as-prompt').open = true;
     $('#as-prompt').value = prompt;
     $('#as-prompt').select();

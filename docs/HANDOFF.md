@@ -1,7 +1,7 @@
 # 顏料庫存系統（自用版）：接手說明
 
 > **這是自用版 `paint-inventory-personal` 的文件。** 它是從期末作業版 `paint-inventory` 完整複製出來的。使用者要求作業版（程式碼、網站）保持原樣，**不要推送任何東西到 `paint-inventory`**。
-> 兩個網站會在同一個網域（`we27212578-hash.github.io`）下，瀏覽器儲存空間共用，所以試用資料、快取、草稿的名稱都另外取過，請不要改回作業版的名稱。
+> 作業版的資料庫（Supabase）也不能寫入，只有「從作業版搬資料」會讀取。
 
 > 給新對話中的 AI 助手：使用者會把這份文件交給你，請你接續修改這個系統。請先完整讀完，再開始動手。
 > 最後更新：2026-12-26
@@ -18,39 +18,39 @@
 ### 與使用者溝通
 
 - 一律使用**繁體中文**。品牌名稱、色名保留原文。
-- 使用者不是工程師。要他動手的步驟，例如 Supabase 後台、GitHub 設定，請一步一步寫清楚，告訴他按鈕在哪裡、成功時會看到什麼。他通常會截圖回報。
+- 使用者不是工程師。要他動手的步驟，例如安裝程式、防火牆設定，請一步一步寫清楚，告訴他按鈕在哪裡、成功時會看到什麼。他通常會截圖回報。
 - 他重視正確性：不確定的資料不要放進系統，要先說明。
 
 ## 2. 網址與帳號
 
 | 項目 | 位置 |
 | --- | --- |
-| 網站（自用版） | 尚未上線，預定 https://we27212578-hash.github.io/paint-inventory-personal/ |
+| 網站（自用版） | 使用者自己電腦上的 http://localhost:8723 ，手機用同一個 Wi-Fi 連線（沒有放在網路上） |
 | 網站（作業版，不要改） | https://we27212578-hash.github.io/paint-inventory/ |
-| 試用模式（不用登入，資料只存在瀏覽器） | 網址後面加 `?demo` |
-| 程式碼 | 預定 https://github.com/we27212578-hash/paint-inventory-personal （分支 `main`） |
-| 資料庫 | 自用版有**自己的** Supabase 專案（使用者 2026-12-26 決定與作業版分開），連線值填在 `js/config.js`；留空時網站只能用試用模式。作業版的專案 `paint-inventory` 只有「設定 → 從作業版搬資料」會讀取 |
-| 連線設定 | `js/config.js`（Project URL 與 publishable key，這把 key 本來就可以公開） |
-
-**Supabase 的 secret key／service_role key 絕對不要向使用者索取，也不要寫進程式。**
+| 試用模式（資料只存在瀏覽器） | 網址後面加 `?demo` |
+| 程式碼 | https://github.com/we27212578-hash/paint-inventory-personal （公開，分支 `main`） |
+| 資料 | 使用者電腦的 `PaintInventoryData` 資料夾（使用者 2026-12-26 決定放本地，不用 Supabase） |
 
 ## 3. 架構
 
-- **前端**：純 HTML／CSS／JavaScript（ES modules），**沒有建置步驟**。推上 GitHub 的 `main` 分支後，GitHub Pages 約 1～2 分鐘自動更新。
-- **資料庫、登入、圖片**：Supabase（PostgreSQL＋Auth＋Storage）。每一筆資料都有 `user_id`，RLS 規則確保每個帳號只能讀寫自己的資料。
-- **Supabase 函式庫**：放在 `vendor/supabase.js`（supabase-js v2 UMD 版），不從 CDN 載入。
-- **PWA**：`manifest.webmanifest` 與 `sw.js`（網路優先，離線時才用快取），手機可以「加到主畫面」。
-- **試用模式**：`?demo` 會改用 localStorage 當資料庫（`js/backend.js` 裡的 `localBackend`），連動刪除的規則與資料庫的外鍵一致。**所有測試都用這個模式做。**
+- **前端**：純 HTML／CSS／JavaScript（ES modules），**沒有建置步驟**。
+- **本機伺服器**（`server/`）：Node.js 18 以上，不用安裝套件。所有資料存在 `data.json`，先寫暫存檔再換名；每天備份一次。
+- **連線權限**：電腦自己（localhost）直接可用；手機掃 QR code 取得 cookie。會檢查 Host 與 Origin，擋下其他網站的請求。**不要開放到網際網路。** 要在外面使用的話，建議加裝 Tailscale。
+- **手機是用 http 的區網位址開啟**，瀏覽器不提供 `crypto.randomUUID`、`navigator.clipboard`、Service Worker，請用 `store.js` 的 `uuid()` 和 `ui.js` 的 `copyText()`。
+- **試用模式**：`?demo` 會改用 localStorage 當資料庫（`js/backend.js` 裡的 `localBackend`）。
 
 ### 檔案
 
 ```
 index.html              進入點
 css/app.css             全部樣式（深色「工作檯」風格，可切換淺色）
-js/config.js            Supabase 網址與公開金鑰
+js/config.js            作業版資料庫的連線（只供搬資料讀取）
 js/constants.js         所有選項（種類、漆性、光澤、狀態）、預設品牌與系列
-js/backend.js           資料後端：Supabase 版與試用模式版，介面相同
-js/store.js             記憶體中的資料、增刪改、重複偵測、第一次登入時建立預設品牌
+server/server.mjs       本機伺服器：網頁、API、手機連線
+server/store.mjs        讀寫 data.json、圖片、備份
+start.cmd、autostart-*.cmd  Windows 啟動與開機自動啟動
+js/backend.js           資料後端：自己的電腦與試用模式，介面相同
+js/store.js             記憶體中的資料、增刪改、重複偵測、第一次使用時建立預設品牌
 js/core.js              點擊動作登記表（actions）、重新繪製
 js/ui.js                共用元件：浮層、表單對話框、確認框、提示、圖片縮圖、取色
 js/views-library.js     顏料庫／輔助劑清單、過濾器、詳細資料、新增編輯表單、顏料選擇器
@@ -60,13 +60,11 @@ js/md.js                Markdown 匯出／匯入、JSON 完整備份
 js/migrate.js           從作業版搬資料與圖片（對作業版只讀取）
 js/catalog.js           官方色表的載入與查詢
 js/presets.js           色階系列（Citadel Tone Pro）的顏色名稱與色值
-js/app.js               啟動、登入畫面、主框架、路由（#/paints、#/projects/<id>…）
+js/app.js               啟動、尚未連線畫面、主框架、路由（#/paints、#/projects/<id>…）
 js/advisor.js           配色助理核心：色差、調色估算、官方色表搜尋、聊天 AI 的提問與回答讀取、驗證
 js/views-assistant.js   配色助理畫面（#/assistant）
 js/sample.js            試用模式的 31 項範例資料（色票為近似色，非原廠數值）
 catalog/                官方色表資料（JSON）
-supabase/schema.sql     完整資料庫結構（新專案執行一次）
-supabase/migration-*.sql  既有專案的更新，依編號順序執行
 docs/AI-GUIDE.md        匯出的 md 檔格式說明（給協助改資料的 AI）
 docs/HANDOFF.md         本文件
 ```
@@ -109,19 +107,14 @@ projects（計畫）         category_id、日期、狀態
 - **種類**：一般漆、對比漆、底漆、保護漆、漬洗漆、特殊漆（螢光、金屬、珠光）、效果漆（血液、黏液、裂紋、發光）、舊化漆、墨水、地形漆、濾鏡漆、顏料粉。
 - **輔助劑種類**：稀釋液、介質、緩乾劑、Flow、去漆液、洗筆液、清潔劑。
 - 選項以代碼存進資料庫（純文字欄位）。要新增選項，只要改 `constants.js`，不用動資料庫。
-- **圖片**：存在 Storage bucket `paint-images`，路徑是 `<user_id>/<uuid>.jpg`。上傳前會縮到長邊 1000px 的 JPEG。
+- **圖片**：存在 `PaintInventoryData/images`，欄位只存檔名。上傳前會縮到長邊 1000px 的 JPEG。
 
-### 已執行過的 SQL
-
-1. `supabase/schema.sql`（初始結構）
-2. `supabase/migration-002-tones.sql`（色階欄位＋替既有帳號補上 Tone Pro 系列）
-
-**要改資料庫時**：新增 `migration-003-xxx.sql`，寫成可以重複執行（`if not exists` 之類），同時更新 `schema.sql`，再請使用者到 Supabase 的 **SQL Editor → New query** 貼上執行。按 Run 時跳出「destructive operations」警告是正常的，請先告訴他可以按 Run query。
+欄位的預設值在 `server/store.mjs` 的 `DEFAULTS`，刪除連動規則在 `js/constants.js` 的 `CASCADE`。新增欄位不用改資料庫，直接存即可。
 
 ## 5. 已完成的功能
 
 - 顏料與輔助劑的新增、編輯、刪除；品牌、系列、計畫分類都可以在介面上自由增刪。
-- 第一次登入時自動建立 8 個品牌與常見系列：AK Interactive、Vallejo、Citadel、AirBeast（沒有系列）、Tamiya、Mr.Hobby、E7-COLOR、Modo 摩多製造所。
+- 第一次使用時自動建立 8 個品牌與常見系列：AK Interactive、Vallejo、Citadel、AirBeast（沒有系列）、Tamiya、Mr.Hobby、E7-COLOR、Modo 摩多製造所。
 - 搜尋（色碼可以忽略大小寫、連字號、空白）與多條件過濾：品牌 → 系列、種類、漆性、光澤、庫存狀態。
 - 重複提醒：同品牌同色碼；沒有色碼的色階系列則比對同系列、同名稱、同色階。
 - 詳細資料可以直接調整數量與剩餘狀態，並有「上網找圖片」按鈕（開 Google 圖片搜尋）。
@@ -163,18 +156,18 @@ projects（計畫）         category_id、日期、狀態
 
 ## 7. 待辦與注意事項
 
-- [ ] 確認使用者已在 Supabase 關閉開放註冊（Authentication → Sign In / Providers → Allow new users to sign up）。
-- [ ] Supabase 免費方案：閒置 7 天會暫停（到後台按恢復即可，資料不會遺失）；沒有自動備份，提醒使用者定期下載 JSON 備份。
+- [ ] 提醒使用者偶爾把 `PaintInventoryData` 複製到別的硬碟或雲端。
+- [ ] 使用者若要在外面用手機查，再加 Tailscale。
 - [ ] 其他系列的官方色表，等使用者提供 PDF（例如 Vallejo Model Air、AK Real Colors、Tamiya、Mr.Hobby）。
-- [ ] 若改變主意要公開，才需要處理：Tone Pro 色值、系統預設圖片、隱私權政策、刪除帳號功能、使用者上傳圖片的審核、升級 Supabase 方案（Pro 每月 25 美元起，可以避免閒置暫停，並有每日備份）。
+- [ ] 若改變主意要公開，才需要處理：Tone Pro 色值、系統預設圖片、隱私權政策、帳號與雲端資料庫。
 - [ ] 若要上架 App 商店，可以用 Capacitor 包裝同一套程式碼。
 
 ## 8. 接手時的工作流程
 
 1. 取得儲存庫：`git clone https://github.com/we27212578-hash/paint-inventory-personal`
-2. 本機測試：在專案資料夾執行 `python3 -m http.server 8765`，開啟 `http://localhost:8765/?demo`。
-3. 修改後，用 `?demo` 在**電腦（約 1360px 寬）與手機（約 390px 寬）**兩種尺寸實際操作，檢查沒有 JavaScript 錯誤，手機畫面也沒有橫向捲動。
-4. 改到資料庫時，照第 4 節的方式寫 migration，請使用者執行，並說明在執行前哪些功能還不能用。
+2. 測試：`npm test` 測伺服器；`PAINT_DATA_DIR=暫存資料夾 PAINT_PORT=8730 node server/server.mjs` 可以用假資料實際跑，**不要用使用者真正的資料夾測試**。
+3. 修改畫面後，在**電腦（約 1360px 寬）與手機（約 390px 寬）**兩種尺寸實際操作，檢查沒有 JavaScript 錯誤，手機畫面也沒有橫向捲動。
+4. 使用者要拿到新版：更新程式資料夾後，重新執行 `start.cmd`。資料在另一個資料夾，不會被影響。
 5. commit 訊息用繁體中文，第一行說明做了什麼，推到 `main`。
-6. 跟使用者回報時，說清楚哪些在試用模式測過、哪些（登入、雲端同步、圖片上傳）需要他實際操作確認，因為 AI 的環境通常連不到 Supabase。
+6. 跟使用者回報時，說清楚哪些測過、哪些需要他實際操作確認（Windows 防火牆、手機連線、搬作業版資料）。
 7. 有新的決定或完成新功能時，更新本文件。

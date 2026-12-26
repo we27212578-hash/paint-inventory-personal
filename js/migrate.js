@@ -2,11 +2,29 @@
 // 對作業版只做登入、讀取資料表、下載圖片，不會寫入或刪除任何東西。
 import { S, be, loadAll } from './store.js';
 import { TABLES, SEED_BRANDS, SEED_PROJECT_CATEGORIES } from './constants.js';
-import { HOMEWORK_URL, HOMEWORK_KEY, IMAGE_BUCKET } from './config.js';
-import { friendly } from './backend.js';
+import { HOMEWORK_URL, HOMEWORK_KEY, HOMEWORK_BUCKET } from './config.js';
 
 const IMAGE_FIELDS = { paints: ['package_image', 'swatch_image'], projects: ['cover_image'] };
 const PAGE = 1000;
+
+const ERROR_TEXT = [
+  [/invalid login credentials/i, '作業版的信箱或密碼不正確。'],
+  [/failed to fetch|networkerror|load failed/i, '連不上作業版的資料庫。請檢查網路；如果作業版很久沒用，它的 Supabase 專案可能已經暫停，要先到後台恢復。'],
+];
+const friendly = (error) => {
+  const raw = error?.message || String(error);
+  return new Error(ERROR_TEXT.find(([re]) => re.test(raw))?.[1] || raw);
+};
+
+// 只有搬資料時才需要這個函式庫，所以用到再載入
+const loadLibrary = () => new Promise((resolve, reject) => {
+  if (window.supabase) return resolve();
+  const s = document.createElement('script');
+  s.src = 'vendor/supabase.js';
+  s.onload = resolve;
+  s.onerror = () => reject(new Error('載入搬資料需要的檔案失敗，請重新整理後再試。'));
+  document.head.append(s);
+});
 
 const check = ({ data, error }) => {
   if (error) throw friendly(error);
@@ -35,6 +53,7 @@ async function removeUnusedSeeds(data) {
 }
 
 export async function copyFromHomework({ email, password, onProgress }) {
+  await loadLibrary();
   const sb = window.supabase.createClient(HOMEWORK_URL, HOMEWORK_KEY, {
     auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false },
   });
@@ -52,7 +71,7 @@ export async function copyFromHomework({ email, password, onProgress }) {
     let missing = 0;
     for (const [i, [row, field]] of jobs.entries()) {
       onProgress(`複製圖片 ${i + 1}／${jobs.length}…`);
-      const { data: blob, error } = await sb.storage.from(IMAGE_BUCKET).download(row[field]);
+      const { data: blob, error } = await sb.storage.from(HOMEWORK_BUCKET).download(row[field]);
       if (error) {
         // 檔案本來就不在了：略過這張。其他錯誤（例如斷線）要停下來，免得漏搬
         if (!/not.?found/i.test(`${error.message} ${error.name}`) && ![400, 404].includes(Number(error.status))) throw friendly(error);

@@ -1,4 +1,4 @@
-// 記憶體中的資料與存取函式。資料量是個人規模，登入後一次全部載入。
+// 記憶體中的資料與存取函式。資料量是個人規模，開啟後一次全部載入。
 import { createBackend } from './backend.js';
 import { TABLES, SEED_BRANDS, SEED_PROJECT_CATEGORIES } from './constants.js';
 
@@ -6,7 +6,15 @@ export const be = createBackend();
 
 export const S = Object.fromEntries(TABLES.map((t) => [t, []]));
 
-export const uuid = () => crypto.randomUUID();
+// 手機用 http://192.168.x.x 開啟時，瀏覽器不提供 crypto.randomUUID，所以自己組
+export const uuid = () => {
+  if (crypto.randomUUID) return crypto.randomUUID();
+  const b = crypto.getRandomValues(new Uint8Array(16));
+  b[6] = (b[6] & 0x0f) | 0x40;
+  b[8] = (b[8] & 0x3f) | 0x80;
+  const h = [...b].map((x) => x.toString(16).padStart(2, '0')).join('');
+  return `${h.slice(0, 8)}-${h.slice(8, 12)}-${h.slice(12, 16)}-${h.slice(16, 20)}-${h.slice(20)}`;
+};
 
 export async function loadAll() {
   const lists = await Promise.all(TABLES.map((t) => be.list(t)));

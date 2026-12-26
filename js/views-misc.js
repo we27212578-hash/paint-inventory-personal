@@ -6,13 +6,15 @@ import {
 import { MEDIUMS, ALL_CATEGORIES } from './constants.js';
 import {
   esc, $, openOverlay, closeOverlay, confirmModal, formModal, toast, fail,
-  downloadText, pickFile, today, settle,
+  downloadText, copyText, pickFile, today, settle,
 } from './ui.js';
 import { actions, refresh } from './core.js';
 import { well, paintTitle, markBought } from './views-library.js';
 import { exportMarkdown, planImport, applyImport, exportBackup, importBackup } from './md.js';
 import { TABLES } from './constants.js';
 import { copyFromHomework } from './migrate.js';
+import { call } from './backend.js';
+import { qrcode } from '../vendor/qrcode.js';
 
 // ---------- 購物清單 ----------
 const shoppingItems = () => S.paints.filter(shoppingReason).sort(comparePaints);
@@ -74,12 +76,8 @@ actions['shop-copy'] = async () => {
     }
     lines.push(`□ ${[p.code, paintName(p), seriesName(p.series_id)].filter(Boolean).join(' ')}（${shoppingReason(p)}）`);
   }
-  try {
-    await navigator.clipboard.writeText(lines.join('\n').trim());
-    toast('已複製清單文字');
-  } catch {
-    toast('無法複製，瀏覽器不允許存取剪貼簿。', 'error');
-  }
+  if (await copyText(lines.join('\n').trim())) toast('已複製清單文字');
+  else toast('無法複製，瀏覽器不允許存取剪貼簿。', 'error');
 };
 
 // ---------- 品牌與系列 ----------
@@ -210,11 +208,17 @@ export function applyTheme(theme = getTheme()) {
   else document.documentElement.dataset.theme = theme;
 }
 
-export function renderSettings(email) {
+export function renderSettings() {
   const theme = getTheme();
   const cats = [...S.project_categories].sort((a, b) => a.sort - b.sort);
   return `
   <header class="view-head"><h1>設定</h1></header>
+
+  ${be.demo ? '' : `<section class="block">
+    <h2>手機連線</h2>
+    ${be.thisPc ? `<p class="muted">手機連同一個 Wi-Fi，掃一次 QR code 就能看到同一份資料。</p>
+    <button class="btn primary" data-act="pair-show">顯示 QR code</button>` : '<p class="muted">這台裝置已經連到電腦。要加入其他手機，請在電腦上打開這一頁。</p>'}
+  </section>`}
 
   <section class="block">
     <h2>資料管理</h2>
@@ -239,7 +243,7 @@ export function renderSettings(email) {
 
   <section class="block">
     <h2>完整備份</h2>
-    <p class="muted">備份檔包含所有顏料、品牌、計畫與塗層紀錄。圖片存在雲端，不包含在備份檔裡。</p>
+    <p class="muted">備份檔包含所有顏料、品牌、計畫與塗層紀錄。圖片不包含在備份檔裡。${be.dir ? `要連圖片一起備份，請複製整個資料夾：<b class="path">${esc(be.dir)}</b>` : ''}</p>
     <div class="btn-row">
       <button class="btn" data-act="backup-export">下載備份檔</button>
       <button class="btn" data-act="backup-import">從備份檔還原</button>
@@ -257,11 +261,11 @@ export function renderSettings(email) {
     <div class="segmented">${[['dark', '深色'], ['light', '淺色'], ['auto', '跟隨系統']].map(([k, v]) => `<button data-act="theme" data-theme-value="${k}" class="${theme === k ? 'on' : ''}" aria-pressed="${theme === k}">${v}</button>`).join('')}</div>
   </section>
 
-  <section class="block">
-    <h2>帳號</h2>
-    <p>${esc(email || '')}</p>
-    ${be.demo ? '<p class="muted">試用模式的資料只存在這個瀏覽器，不會同步到其他裝置。</p><div class="btn-row"><button class="btn" data-act="sample-load">載入範例資料</button><button class="btn danger-text" data-act="demo-reset">清除試用資料</button><a class="btn" href="./">離開試用模式</a></div>' : '<button class="btn" data-act="sign-out">登出</button>'}
-  </section>`;
+  ${be.demo ? `<section class="block">
+    <h2>試用模式</h2>
+    <p class="muted">試用模式的資料只存在這個瀏覽器，不會同步到其他裝置。</p>
+    <div class="btn-row"><button class="btn" data-act="sample-load">載入範例資料</button><button class="btn danger-text" data-act="demo-reset">清除試用資料</button>${location.hostname.endsWith('.github.io') ? '' : '<a class="btn" href="./">離開試用模式</a>'}</div>
+  </section>` : ''}`;
 }
 
 actions['theme'] = (el) => {
@@ -346,6 +350,40 @@ actions['md-import'] = async () => {
 actions['backup-export'] = () => {
   downloadText(`paint-inventory-backup-${today()}.json`, exportBackup(), 'application/json');
   toast('已下載備份檔');
+};
+
+function qrSvg(text) {
+  const qr = qrcode(0, 'M');
+  qr.addData(text);
+  qr.make();
+  return qr.createSvgTag({ cellSize: 6, margin: 24, scalable: true, alt: '手機連線用的 QR code' });
+}
+
+actions['pair-show'] = async () => {
+  const { links } = await call('pair');
+  if (!links.length) throw new Error('電腦目前沒有連上網路，請先連上家裡的 Wi-Fi 或網路線。');
+  const [first, ...others] = links;
+  openOverlay(`<div class="dialog pair">
+    <h2>用手機掃描</h2>
+    <p>手機要和電腦連同一個 Wi-Fi，再用相機掃這個 QR code。</p>
+    <div class="pair-qr">${qrSvg(first.link)}</div>
+    <p class="muted">連線後，網址是 <b class="path">${esc(first.address)}</b>，可以加入書籤或主畫面。QR code 等於鑰匙，請不要傳給別人。</p>
+    ${others.length ? `<details><summary>掃了打不開？試試其他位址</summary>${others.map((x) => `<p class="muted">${esc(x.name)}　${esc(x.address)}</p><div class="pair-qr small">${qrSvg(x.link)}</div>`).join('')}</details>` : ''}
+    <div class="dialog-actions">
+      <button class="btn danger-text" data-act="pair-reset">讓所有手機重新連線</button>
+      <button class="btn primary" data-act="ov-close">完成</button>
+    </div>
+  </div>`);
+};
+
+actions['pair-reset'] = async () => {
+  closeOverlay();
+  await settle();
+  const ok = await confirmModal({ title: '讓所有手機重新連線？', body: '已經連線的手機都要重新掃 QR code 才能使用。手機遺失或 QR code 外流時可以用。', ok: '重新產生', danger: true });
+  if (!ok) return;
+  await call('pair', { method: 'POST' });
+  toast('已產生新的 QR code');
+  await actions['pair-show']();
 };
 
 actions['homework-copy'] = async (el) => {
