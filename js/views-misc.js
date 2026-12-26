@@ -216,7 +216,7 @@ export function renderSettings() {
 
   ${be.demo ? '' : `<section class="block">
     <h2>手機連線</h2>
-    ${be.thisPc ? `<p class="muted">手機連同一個 Wi-Fi，掃一次 QR code 就能看到同一份資料。</p>
+    ${be.thisPc ? `<p class="muted">手機掃一次 QR code，就能查看和修改同一份資料。在外面也要用的話，先安裝 Tailscale。</p>
     <button class="btn primary" data-act="pair-show">顯示 QR code</button>` : '<p class="muted">這台裝置已經連到電腦。要加入其他手機，請在電腦上打開這一頁。</p>'}
   </section>`}
 
@@ -363,12 +363,17 @@ actions['pair-show'] = async () => {
   const { links } = await call('pair');
   if (!links.length) throw new Error('電腦目前沒有連上網路，請先連上家裡的 Wi-Fi 或網路線。');
   const [first, ...others] = links;
+  const lead = first.anywhere
+    ? '這個連線在家和在外面都能用。手機要先裝好 Tailscale、登入和電腦相同的帳號，並保持開啟。'
+    : '這個連線只能在家用：手機要和電腦連同一個 Wi-Fi。';
   openOverlay(`<div class="dialog pair">
     <h2>用手機掃描</h2>
-    <p>手機要和電腦連同一個 Wi-Fi，再用相機掃這個 QR code。</p>
+    <p>${lead}</p>
     <div class="pair-qr">${qrSvg(first.link)}</div>
     <p class="muted">連線後，網址是 <b class="path">${esc(first.address)}</b>，可以加入書籤或主畫面。QR code 等於鑰匙，請不要傳給別人。</p>
-    ${others.length ? `<details><summary>掃了打不開？試試其他位址</summary>${others.map((x) => `<p class="muted">${esc(x.name)}　${esc(x.address)}</p><div class="pair-qr small">${qrSvg(x.link)}</div>`).join('')}</details>` : ''}
+    ${first.anywhere ? '' : `<details><summary>想在外面也能用？</summary>
+      <p class="muted">在電腦和手機都安裝 <a class="link" href="https://tailscale.com/download" target="_blank" rel="noopener">Tailscale</a>，用同一個帳號登入，再重新打開這個畫面，就會出現在外面也能用的 QR code。</p></details>`}
+    ${others.length ? `<details><summary>${first.anywhere ? '只在家用的連線' : '掃了打不開？試試其他位址'}</summary>${others.map((x) => `<p class="muted">${esc(x.name)}　${esc(x.address)}</p><div class="pair-qr small">${qrSvg(x.link)}</div>`).join('')}</details>` : ''}
     <div class="dialog-actions">
       <button class="btn danger-text" data-act="pair-reset">讓所有手機重新連線</button>
       <button class="btn primary" data-act="ov-close">完成</button>

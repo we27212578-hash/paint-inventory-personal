@@ -35,7 +35,7 @@
 
 - **前端**：純 HTML／CSS／JavaScript（ES modules），**沒有建置步驟**。
 - **本機伺服器**（`server/`）：Node.js 18 以上，不用安裝套件。所有資料存在 `data.json`，先寫暫存檔再換名；每天備份一次。
-- **連線權限**：電腦自己（localhost）直接可用；手機掃 QR code 取得 cookie。會檢查 Host 與 Origin，擋下其他網站的請求。**不要開放到網際網路。** 要在外面使用的話，建議加裝 Tailscale。
+- **連線權限**：電腦自己（localhost）直接可用；手機掃 QR code 取得 cookie。會檢查 Host 與 Origin，擋下其他網站的請求。**不要開放到網際網路。** 在外面用手機時透過 Tailscale（使用者 2026-12-26 要求），程式會認出它的位址並優先顯示那個 QR code。
 - **手機是用 http 的區網位址開啟**，瀏覽器不提供 `crypto.randomUUID`、`navigator.clipboard`、Service Worker，請用 `store.js` 的 `uuid()` 和 `ui.js` 的 `copyText()`。
 - **試用模式**：`?demo` 會改用 localStorage 當資料庫（`js/backend.js` 裡的 `localBackend`）。
 
@@ -157,7 +157,6 @@ projects（計畫）         category_id、日期、狀態
 ## 7. 待辦與注意事項
 
 - [ ] 提醒使用者偶爾把 `PaintInventoryData` 複製到別的硬碟或雲端。
-- [ ] 使用者若要在外面用手機查，再加 Tailscale。
 - [ ] 其他系列的官方色表，等使用者提供 PDF（例如 Vallejo Model Air、AK Real Colors、Tamiya、Mr.Hobby）。
 - [ ] 若改變主意要公開，才需要處理：Tone Pro 色值、系統預設圖片、隱私權政策、帳號與雲端資料庫。
 - [ ] 若要上架 App 商店，可以用 Capacitor 包裝同一套程式碼。

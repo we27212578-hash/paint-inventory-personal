@@ -23,7 +23,7 @@ export async function call(path, { method = 'GET', body, blob } = {}) {
       body: blob || (body ? JSON.stringify(body) : undefined),
     });
   } catch {
-    throw new Error('連不上電腦。請確認電腦開著、顏料庫存正在執行，而且手機和電腦連同一個 Wi-Fi。');
+    throw new Error('連不上電腦。請確認電腦開著、顏料庫存正在執行，手機在家連同一個 Wi-Fi，在外面要打開 Tailscale。');
   }
   const data = await res.json().catch(() => null);
   if (!res.ok) {

@@ -3,7 +3,7 @@
 // 誰可以連：
 //   這台電腦（http://localhost:8723）直接可以用
 //   其他裝置要先用「設定 → 手機連線」的 QR code 開一次，之後靠 cookie 辨識
-// 只給家裡的區域網路使用，不要在路由器開放這個連接埠到網際網路。
+// 在外面使用時透過 Tailscale（自己裝置之間的加密私人網路）連回來，不要在路由器開放這個連接埠到網際網路。
 import http from 'node:http';
 import fs from 'node:fs';
 import os from 'node:os';
@@ -60,16 +60,18 @@ function mainAddress() {
     s.connect(53, '1.1.1.1', () => done(s.address().address));
   });
 }
-async function addresses() {
-  const main = await mainAddress();
-  const all = Object.entries(os.networkInterfaces()).flatMap(([name, list]) => list
+// 整理出手機可以連的位址。anywhere：Tailscale 的位址（100.64.0.0/10），在家和外面都能用
+export function pickAddresses(interfaces, main) {
+  const all = Object.entries(interfaces).flatMap(([name, list]) => list
     .filter((a) => a.family === 'IPv4' && !a.internal && !a.address.startsWith('169.254.'))
-    .map((a) => ({ address: a.address, name })));
+    .map((a) => ({ address: a.address, name, anywhere: /tailscale/i.test(name) && /^100\.(6[4-9]|[7-9]\d|1[01]\d|12[0-7])\./.test(a.address) })));
   const virtual = /virtual|vethernet|vmware|wsl|hyper-v|bluetooth/i;
+  const rank = (a) => (a.anywhere ? 2 : a.address === main ? 1 : 0);
   return all
-    .filter((a) => a.address === main || !virtual.test(a.name))
-    .sort((a, b) => (b.address === main) - (a.address === main));
+    .filter((a) => a.anywhere || a.address === main || !virtual.test(a.name))
+    .sort((a, b) => rank(b) - rank(a));
 }
+const addresses = async () => pickAddresses(os.networkInterfaces(), await mainAddress());
 
 export function createApp({ dir }) {
   const store = openStore(dir);
@@ -109,7 +111,7 @@ export function createApp({ dir }) {
     if (kind === 'pair' && isThisPc(req)) {
       if (req.method === 'POST') renewCode();
       const port = req.socket.localPort;
-      return json(res, { links: (await addresses()).map((x) => ({ name: x.name, address: `http://${x.address}:${port}`, link: `http://${x.address}:${port}/pair?code=${code}` })) });
+      return json(res, { links: (await addresses()).map((x) => ({ name: x.name, anywhere: x.anywhere, address: `http://${x.address}:${port}`, link: `http://${x.address}:${port}/pair?code=${code}` })) });
     }
     if (kind === 'images') {
       if (req.method === 'POST') {
@@ -186,7 +188,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(fs.realpathSync(process
     });
     server.listen(port, async () => {
       console.log(`顏料庫存執行中。關掉這個視窗就會停止。\n\n  這台電腦：${home}`);
-      for (const a of (await addresses()).slice(0, 1)) console.log(`  手機：先在電腦打開網站，到「設定 → 手機連線」掃 QR code（位址 http://${a.address}:${port}）`);
+      for (const a of (await addresses()).slice(0, 1)) console.log(`  手機：先在電腦打開網站，到「設定 → 手機連線」掃 QR code（位址 http://${a.address}:${port}${a.anywhere ? '，在外面也能用' : ''}）`);
       console.log(`  資料存放：${dir}`);
       if (open) openBrowser(home);
     });

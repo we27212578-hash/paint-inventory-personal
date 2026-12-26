@@ -17,7 +17,8 @@
 1. 安裝 [Node.js](https://nodejs.org/)（LTS 版，18 以上）。
 2. 雙擊 `start.cmd`，瀏覽器會自動打開 `http://localhost:8723`。Windows 詢問防火牆時，只勾選「私人網路」並允許，手機才連得到。
 3. 手機：在電腦的「設定 → 手機連線」顯示 QR code，用手機掃一次。
-4. 想在登入 Windows 時自動啟動，雙擊 `autostart-on.cmd`；取消則是 `autostart-off.cmd`。
+4. 在外面也要用手機查：電腦和手機都安裝 [Tailscale](https://tailscale.com/download)，用同一個帳號登入，再重新顯示 QR code 掃一次。電腦要開著、不能睡眠。
+5. 想在登入 Windows 時自動啟動，雙擊 `autostart-on.cmd`；取消則是 `autostart-off.cmd`。
 
 資料放在使用者資料夾的 `PaintInventoryData`，和程式分開，更新程式不會動到資料：
 

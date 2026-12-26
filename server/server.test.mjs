@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import http from 'node:http';
-import { createApp } from './server.mjs';
+import { createApp, pickAddresses } from './server.mjs';
 
 const tmp = () => fs.mkdtempSync(path.join(os.tmpdir(), 'paint-'));
 const start = async (dir) => {
@@ -79,6 +79,15 @@ test('沒連線過的裝置看不到資料，掃過 QR code 才可以；重設�
   await a.req('POST', '/api/pair');
   assert.equal((await a.req('GET', '/api/data/paints', { host: phone, headers: { Cookie } })).status, 401);
   await a.close();
+});
+
+test('手機連線位址：Tailscale 優先，略過虛擬網卡', () => {
+  const ip = (address) => [{ address, family: 'IPv4', internal: false }];
+  const nets = { 'vEthernet (WSL)': ip('172.20.0.1'), 'VirtualBox Host-Only Network': ip('192.168.56.1'), 'Wi-Fi': ip('192.168.1.5'), Tailscale: ip('100.101.2.3'), 乙太網路: ip('100.70.0.9') };
+  const got = pickAddresses(nets, '192.168.1.5');
+  assert.deepEqual(got.map((a) => [a.address, a.anywhere]), [['100.101.2.3', true], ['192.168.1.5', false], ['100.70.0.9', false]]);
+  delete nets.Tailscale;
+  assert.equal(pickAddresses(nets, '192.168.1.5')[0].address, '192.168.1.5');
 });
 
 test('擋下其他網站送來的請求與不該公開的檔案', async () => {
