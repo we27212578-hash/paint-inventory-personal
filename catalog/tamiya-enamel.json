@@ -1,0 +1,499 @@
+{
+ "brand": "Tamiya",
+ "series": "琺瑯 X / XF",
+ "source": "WarHub/warhub-catalog（MIT 授權，社群整理）",
+ "source_note": "非原廠直接提供的檔案；名稱與色碼以瓶身為準。",
+ "retrieved": "2026-12-27",
+ "swatch_note": "色票是螢幕近似色，不是原廠公布的數值；沒有 hex 的項目表示找不到可靠資料或本身是透明的。",
+ "swatch_sources": {
+  "warhub": "WarHub/warhub-catalog（MIT；多數取自原廠色表與商品圖，其餘來自 miniature-paints）"
+ },
+ "items": [
+  {
+   "code": "X-1",
+   "name": "Black",
+   "hex": "#010101",
+   "src": "warhub"
+  },
+  {
+   "code": "X-2",
+   "name": "White",
+   "hex": "#FFFFFF",
+   "src": "warhub"
+  },
+  {
+   "code": "X-3",
+   "name": "Royal blue",
+   "hex": "#1D2C55",
+   "src": "warhub"
+  },
+  {
+   "code": "X-4",
+   "name": "Blue",
+   "hex": "#08347D",
+   "src": "warhub"
+  },
+  {
+   "code": "X-5",
+   "name": "Green",
+   "hex": "#00441D",
+   "src": "warhub"
+  },
+  {
+   "code": "X-6",
+   "name": "Orange",
+   "hex": "#FE8101",
+   "src": "warhub"
+  },
+  {
+   "code": "X-7",
+   "name": "Red",
+   "hex": "#FE0002",
+   "src": "warhub"
+  },
+  {
+   "code": "X-8",
+   "name": "Lemon yellow",
+   "hex": "#FEE600",
+   "src": "warhub"
+  },
+  {
+   "code": "X-9",
+   "name": "Brown",
+   "hex": "#4C2307",
+   "src": "warhub"
+  },
+  {
+   "code": "X-10",
+   "name": "Gun metal",
+   "hex": "#4F5458",
+   "src": "warhub"
+  },
+  {
+   "code": "X-11",
+   "name": "Chrome silver",
+   "hex": "#C3C8CB",
+   "src": "warhub"
+  },
+  {
+   "code": "X-12",
+   "name": "Gold leaf",
+   "hex": "#CDA208",
+   "src": "warhub"
+  },
+  {
+   "code": "X-13",
+   "name": "Metallic blue",
+   "hex": "#1F7398",
+   "src": "warhub"
+  },
+  {
+   "code": "X-14",
+   "name": "Sky blue",
+   "hex": "#1E99C3",
+   "src": "warhub"
+  },
+  {
+   "code": "X-15",
+   "name": "Light green",
+   "hex": "#66B921",
+   "src": "warhub"
+  },
+  {
+   "code": "X-16",
+   "name": "Purple",
+   "hex": "#484AA1",
+   "src": "warhub"
+  },
+  {
+   "code": "X-17",
+   "name": "Pink",
+   "hex": "#FA81AA",
+   "src": "warhub"
+  },
+  {
+   "code": "X-18",
+   "name": "Semi-gloss black",
+   "hex": "#323232",
+   "src": "warhub"
+  },
+  {
+   "code": "X-19",
+   "name": "Smoke",
+   "hex": "#8F908B",
+   "src": "warhub"
+  },
+  {
+   "code": "X-20",
+   "name": "Enamel thinner 250 ml"
+  },
+  {
+   "code": "X-21",
+   "name": "Flat base"
+  },
+  {
+   "code": "X-22",
+   "name": "Clear"
+  },
+  {
+   "code": "X-23",
+   "name": "Clear blue",
+   "hex": "#33B4D1",
+   "src": "warhub"
+  },
+  {
+   "code": "X-24",
+   "name": "Clear yellow",
+   "hex": "#FEE600",
+   "src": "warhub"
+  },
+  {
+   "code": "X-25",
+   "name": "Clear green",
+   "hex": "#1B9743",
+   "src": "warhub"
+  },
+  {
+   "code": "X-26",
+   "name": "Clear orange",
+   "hex": "#FF8C17",
+   "src": "warhub"
+  },
+  {
+   "code": "X-27",
+   "name": "Clear red",
+   "hex": "#FB0035",
+   "src": "warhub"
+  },
+  {
+   "code": "X-28",
+   "name": "Park green",
+   "hex": "#34A44E",
+   "src": "warhub"
+  },
+  {
+   "code": "X-31",
+   "name": "Titanium gold",
+   "hex": "#CDBB73",
+   "src": "warhub"
+  },
+  {
+   "code": "X-32",
+   "name": "Titanium silver",
+   "hex": "#CDCCB8",
+   "src": "warhub"
+  },
+  {
+   "code": "X-33",
+   "name": "Bronze",
+   "hex": "#682723",
+   "src": "warhub"
+  },
+  {
+   "code": "X-34",
+   "name": "Metallic brown",
+   "hex": "#993E05",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-1",
+   "name": "Flat black",
+   "hex": "#323232",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-2",
+   "name": "Flat white",
+   "hex": "#FFFFFF",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-3",
+   "name": "Flat yellow",
+   "hex": "#FFCC01",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-4",
+   "name": "Yellow green",
+   "hex": "#B4C30E",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-5",
+   "name": "Flat green",
+   "hex": "#264212",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-6",
+   "name": "Copper",
+   "hex": "#CC5D04",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-7",
+   "name": "Flat red",
+   "hex": "#FE0002",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-8",
+   "name": "Flat blue",
+   "hex": "#294B79",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-9",
+   "name": "Hull red",
+   "hex": "#3D0D00",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-10",
+   "name": "Flat brown",
+   "hex": "#3E290A",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-11",
+   "name": "J.N. green",
+   "hex": "#27330B",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-12",
+   "name": "J.N. grey",
+   "hex": "#B1CAAD",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-13",
+   "name": "J.A. green",
+   "hex": "#334A1E",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-14",
+   "name": "J.A. grey",
+   "hex": "#B4C98E",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-15",
+   "name": "Flat flesh",
+   "hex": "#FDCD9F",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-16",
+   "name": "Flat aluminum",
+   "hex": "#CDCDCD",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-17",
+   "name": "Sea blue",
+   "hex": "#303A44",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-18",
+   "name": "Medium blue",
+   "hex": "#475A61",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-19",
+   "name": "Sky grey",
+   "hex": "#ADB7C1",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-20",
+   "name": "Medium grey",
+   "hex": "#A3AA98",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-21",
+   "name": "Sky",
+   "hex": "#B7BD77",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-22",
+   "name": "RLM grey",
+   "hex": "#7B8D7D",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-23",
+   "name": "Light blue",
+   "hex": "#90B5AD",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-24",
+   "name": "Dark grey",
+   "hex": "#3D4246",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-25",
+   "name": "Light sea grey",
+   "hex": "#7A8BA9",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-26",
+   "name": "Deep green",
+   "hex": "#004731",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-27",
+   "name": "Black green",
+   "hex": "#032610",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-28",
+   "name": "Dark copper",
+   "hex": "#9B5F3B",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-49",
+   "name": "Khaki",
+   "hex": "#7E7741",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-50",
+   "name": "Field blue",
+   "hex": "#374047",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-51",
+   "name": "Khaki drab",
+   "hex": "#293310",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-52",
+   "name": "Flat earth",
+   "hex": "#734933",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-53",
+   "name": "Neutral grey",
+   "hex": "#6E797B",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-54",
+   "name": "Dark sea grey",
+   "hex": "#5B5F62",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-55",
+   "name": "Deck tan",
+   "hex": "#B7B084",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-56",
+   "name": "Metallic grey",
+   "hex": "#5D6266",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-57",
+   "name": "Buff",
+   "hex": "#B7B36A",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-58",
+   "name": "Olive green",
+   "hex": "#1C3C13",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-59",
+   "name": "Desert yellow",
+   "hex": "#D89D43",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-60",
+   "name": "Dark yellow",
+   "hex": "#C7B141",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-61",
+   "name": "Dark green",
+   "hex": "#1D2D13",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-62",
+   "name": "Olive drab",
+   "hex": "#3E4B15",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-63",
+   "name": "German grey",
+   "hex": "#3D4749",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-64",
+   "name": "Red brown",
+   "hex": "#673709",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-65",
+   "name": "Field grey",
+   "hex": "#67856B",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-66",
+   "name": "Light grey",
+   "hex": "#66757A",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-70",
+   "name": "Dark green 2 (IJN)",
+   "hex": "#032610",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-71",
+   "name": "Cockpit green (IJN)",
+   "hex": "#74925E",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-84",
+   "name": "Dark iron",
+   "hex": "#514434",
+   "src": "warhub"
+  },
+  {
+   "code": "XF-85",
+   "name": "Rubber black",
+   "hex": "#231816",
+   "src": "warhub"
+  }
+ ]
+}

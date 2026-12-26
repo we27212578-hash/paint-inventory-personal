@@ -4,7 +4,7 @@ import {
   findDuplicates, comparePaints, projectsUsing, normCode, paintName,
 } from './store.js';
 import { tonePreset, presetHex } from './presets.js';
-import { loadCatalog, findByCode } from './catalog.js';
+import { loadCatalog, findByCode, findByName } from './catalog.js';
 import {
   ITEM_CLASSES, PAINT_CATEGORIES, AUX_CATEGORIES, ALL_CATEGORIES, CATEGORY_HINTS,
   MEDIUMS, MEDIUM_GROUPS, FINISHES, STATUSES,
@@ -579,36 +579,57 @@ export function openPaintForm({ id, preset = {} } = {}) {
       $('#pf-tone-boxes', el).innerHTML = html;
       $('#pf-tone-hint', el).textContent = editing ? '　這一罐是第幾號' : '　勾選你有的號數，可以一次勾多個';
     };
-    // 官方色表：選了有色表的系列後，輸入色碼會自動帶出名稱（仍可自行修改）
+    // 色表：選了有色表的系列後，輸入色碼會自動帶出名稱與色票（仍可自行修改）
     let catalog = null;
     const nameField = field('name');
-    const applyCode = () => {
+    // 只填空白的、或先前自動帶入的色票，不蓋掉使用者自己選的顏色
+    const applySwatch = (hit) => {
+      const input = $('#pf-hex', el);
+      if (input.dataset.auto !== '1' && input.value.trim()) return;
+      const hex = hit?.hex?.toLowerCase() || '';
+      if (!hex && input.dataset.auto !== '1') return;
+      input.value = hex;
+      input.dataset.auto = hex ? '1' : '';
+      setHex(hex);
+    };
+    const swatchText = (hit) => (hit.hex ? `，近似色票 ${hit.hex}` : '，色表沒有這色的色票');
+    const applyCode = (first = false) => {
       const hit = findByCode(catalog, field('code').value);
       const src = $('#pf-cat-src', el);
       if (!hit) {
-        src.textContent = catalog ? `這個系列有官方色表（${catalog.items.length} 色），輸入色碼會自動帶出名稱。` : '';
+        const named = findByName(catalog, nameField.value);
+        if (!tonedSeries() && !field('code').value.trim() && named) {
+          if (!first || !editing) applySwatch(named);
+          src.textContent = `色表：${named.name}${swatchText(named)}`;
+          return;
+        }
+        if (!first) applySwatch(null);
+        const how = catalog?.byCode.size ? '輸入色碼會自動帶出名稱和色票' : '從名稱選單挑選會自動帶出色票';
+        src.textContent = catalog ? `這個系列有色表（${catalog.items.length} 色），${how}。` : '';
         return;
       }
       if (!nameField.value.trim() || nameField.dataset.auto === '1') {
         nameField.value = hit.name;
         nameField.dataset.auto = '1';
       }
-      src.textContent = `官方色表：${hit.code} ${hit.name}${hit.line ? `（${hit.line}）` : ''}`;
+      if (!first || !editing) applySwatch(hit);
+      src.textContent = `色表：${hit.code} ${hit.name}${hit.line ? `（${hit.line}）` : ''}${swatchText(hit)}`;
     };
     const applyName = () => {
       nameField.dataset.auto = '';
-      const hit = catalog?.byName.get(nameField.value.trim().toLowerCase());
-      if (hit && !field('code').value.trim()) {
+      const hit = findByName(catalog, nameField.value);
+      if (field('code').value.trim()) return;
+      if (hit?.code) {
         field('code').value = hit.code;
-        applyCode();
         syncDup();
       }
-    };
-    const syncCatalog = async () => {
-      catalog = await loadCatalog(brandName(field('brand_id').value), seriesName(field('series_id').value)).catch(() => null);
-      $('#pf-codes', el).innerHTML = catalog ? catalog.items.map((it) => `<option value="${esc(it.code)}">${esc(it.name)}</option>`).join('') : '';
-      if (catalog && !tonedSeries()) $('#pf-families', el).innerHTML = catalog.items.map((it) => `<option value="${esc(it.name)}">${esc(it.code)}</option>`).join('');
       applyCode();
+    };
+    const syncCatalog = async (first = false) => {
+      catalog = await loadCatalog(brandName(field('brand_id').value), seriesName(field('series_id').value)).catch(() => null);
+      $('#pf-codes', el).innerHTML = catalog ? catalog.items.filter((it) => it.code).map((it) => `<option value="${esc(it.code)}">${esc(it.name)}</option>`).join('') : '';
+      if (catalog && !tonedSeries()) $('#pf-families', el).innerHTML = catalog.items.map((it) => `<option value="${esc(it.name)}">${esc(it.code)}</option>`).join('');
+      applyCode(first);
     };
     const syncDup = () => {
       if (tonedSeries() && !field('code').value.trim()) {
@@ -629,10 +650,10 @@ export function openPaintForm({ id, preset = {} } = {}) {
       if (ok) $('#pf-color', el).value = hex.toLowerCase();
     };
 
-    syncClass(); syncOwned(); syncCatHint(); syncTone(); syncDup(); syncCatalog();
+    syncClass(); syncOwned(); syncCatHint(); syncTone(); syncDup(); syncCatalog(true);
     field('name').addEventListener('input', syncTone);
     field('name').addEventListener('input', applyName);
-    field('code').addEventListener('input', applyCode);
+    field('code').addEventListener('input', () => applyCode());
 
     $$('input[name=item_class]', el).forEach((r) =>
       r.addEventListener('change', () => {
@@ -689,15 +710,18 @@ export function openPaintForm({ id, preset = {} } = {}) {
 
     $('#pf-color', el).addEventListener('input', (e) => {
       $('#pf-hex', el).value = e.target.value;
+      $('#pf-hex', el).dataset.auto = '';
       setHex(e.target.value);
     });
     $('#pf-hex', el).addEventListener('input', (e) => {
       let v = e.target.value.trim();
+      e.target.dataset.auto = '';
       if (v && !v.startsWith('#')) v = '#' + v;
       setHex(v);
     });
     $('#pf-hex-clear', el).addEventListener('click', () => {
       $('#pf-hex', el).value = '';
+      $('#pf-hex', el).dataset.auto = '';
       setHex('');
     });
 
@@ -736,6 +760,7 @@ export function openPaintForm({ id, preset = {} } = {}) {
           const hex = colorAt(img, e.clientX, e.clientY);
           if (hex) {
             $('#pf-hex', el).value = hex;
+            $('#pf-hex', el).dataset.auto = '';
             setHex(hex);
             toast(`已取色 ${hex.toUpperCase()}`);
           }

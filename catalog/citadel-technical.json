@@ -1,0 +1,161 @@
+{
+ "brand": "Citadel",
+ "series": "Technical",
+ "source": "WarHub/warhub-catalog（MIT 授權，社群整理）",
+ "source_note": "非原廠直接提供的檔案；名稱與色碼以瓶身為準。",
+ "retrieved": "2026-12-27",
+ "swatch_note": "色票是螢幕近似色，不是原廠公布的數值；沒有 hex 的項目表示找不到可靠資料或本身是透明的。",
+ "swatch_sources": {
+  "warhub": "WarHub/warhub-catalog（MIT；多數取自原廠色表與商品圖，其餘來自 miniature-paints）"
+ },
+ "items": [
+  {
+   "code": "",
+   "name": "Agrellan Badland",
+   "hex": "#B39E80",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Agrellan Earth",
+   "hex": "#B39E80",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Ardcoat Gloss Varnish"
+  },
+  {
+   "code": "",
+   "name": "Armageddon Dunes",
+   "hex": "#E8D36F",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Armageddon Dust",
+   "hex": "#D2AD00",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Astrogranite",
+   "hex": "#767675",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Astrogranite Debris",
+   "hex": "#9D9D9D",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Blood For The Blood God",
+   "hex": "#600106",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Contrast Medium"
+  },
+  {
+   "code": "",
+   "name": "Hexwraith Flame",
+   "hex": "#29A236",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Lahmian Medium"
+  },
+  {
+   "code": "",
+   "name": "Martian Ironcrust",
+   "hex": "#CF705D",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Martian Ironearth",
+   "hex": "#CF705D",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Mordant Earth",
+   "hex": "#171314",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Nighthaunt Gloom",
+   "hex": "#3A686E",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Nihilakh Oxide",
+   "hex": "#66B39A",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Nurgle's Rot",
+   "hex": "#9D8B16",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Soulstone Blue",
+   "hex": "#142758",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Spiritstone Red",
+   "hex": "#8A2A1E",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Stirland Battlemire",
+   "hex": "#70490D",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Stirland Mud",
+   "hex": "#482B00",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Stormshield Satin Varnish"
+  },
+  {
+   "code": "",
+   "name": "Tesseract Glow",
+   "hex": "#65AB46",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Typhus Corrosion",
+   "hex": "#373A22",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Valhallan Blizzard",
+   "hex": "#E1E1E1",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Waystone Green",
+   "hex": "#23513D",
+   "src": "warhub"
+  }
+ ]
+}

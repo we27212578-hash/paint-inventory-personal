@@ -1,0 +1,373 @@
+{
+ "brand": "Vallejo",
+ "series": "Surface Primer",
+ "source": "WarHub/warhub-catalog（MIT 授權，社群整理）",
+ "source_note": "非原廠直接提供的檔案；名稱與色碼以瓶身為準。",
+ "retrieved": "2026-12-27",
+ "swatch_note": "色票是螢幕近似色，不是原廠公布的數值；沒有 hex 的項目表示找不到可靠資料或本身是透明的。",
+ "swatch_sources": {
+  "warhub": "WarHub/warhub-catalog（MIT；多數取自原廠色表與商品圖，其餘來自 miniature-paints）"
+ },
+ "items": [
+  {
+   "code": "70.600",
+   "name": "White",
+   "hex": "#FFFFFF",
+   "src": "warhub"
+  },
+  {
+   "code": "70.601",
+   "name": "Grey",
+   "hex": "#C0C0C2",
+   "src": "warhub"
+  },
+  {
+   "code": "70.602",
+   "name": "Black",
+   "hex": "#060606",
+   "src": "warhub"
+  },
+  {
+   "code": "70.603",
+   "name": "German Panzer Grey",
+   "hex": "#404042",
+   "src": "warhub"
+  },
+  {
+   "code": "70.604",
+   "name": "German Dark Yellow",
+   "hex": "#897461",
+   "src": "warhub"
+  },
+  {
+   "code": "70.605",
+   "name": "German Red Brown",
+   "hex": "#624341",
+   "src": "warhub"
+  },
+  {
+   "code": "70.606",
+   "name": "German Green Brown",
+   "hex": "#7C6448",
+   "src": "warhub"
+  },
+  {
+   "code": "70.607",
+   "name": "UK Bronze Green",
+   "hex": "#3C3E3D",
+   "src": "warhub"
+  },
+  {
+   "code": "70.608",
+   "name": "USA Olive Drab",
+   "hex": "#645D53",
+   "src": "warhub"
+  },
+  {
+   "code": "70.609",
+   "name": "Russian Green 4BO",
+   "hex": "#4B4C44",
+   "src": "warhub"
+  },
+  {
+   "code": "70.610",
+   "name": "Parched Grass (Late)",
+   "hex": "#716859",
+   "src": "warhub"
+  },
+  {
+   "code": "70.611",
+   "name": "Earth Green (Early)",
+   "hex": "#615837",
+   "src": "warhub"
+  },
+  {
+   "code": "70.612",
+   "name": "NATO Green",
+   "hex": "#4A5545",
+   "src": "warhub"
+  },
+  {
+   "code": "70.613",
+   "name": "Desert Tan",
+   "hex": "#D1BE9E",
+   "src": "warhub"
+  },
+  {
+   "code": "70.614",
+   "name": "IDF Israeli Sand Grey (61-73)",
+   "hex": "#796E68",
+   "src": "warhub"
+  },
+  {
+   "code": "70.615",
+   "name": "USN Light Ghost Grey",
+   "hex": "#92999F",
+   "src": "warhub"
+  },
+  {
+   "code": "70.624",
+   "name": "Pure Red",
+   "hex": "#C3322D",
+   "src": "warhub"
+  },
+  {
+   "code": "70.625",
+   "name": "Ultramarine Blue",
+   "hex": "#333657",
+   "src": "warhub"
+  },
+  {
+   "code": "70.626",
+   "name": "Leather Brown",
+   "hex": "#7C6052",
+   "src": "warhub"
+  },
+  {
+   "code": "70.627",
+   "name": "Skeleton Bone",
+   "hex": "#BAA789",
+   "src": "warhub"
+  },
+  {
+   "code": "70.628",
+   "name": "Plate Mail Metal",
+   "hex": "#98999E",
+   "src": "warhub"
+  },
+  {
+   "code": "70.629",
+   "name": "Sun Yellow",
+   "hex": "#F6A201",
+   "src": "warhub"
+  },
+  {
+   "code": "70.630",
+   "name": "Steel Grey",
+   "hex": "#74858C",
+   "src": "warhub"
+  },
+  {
+   "code": "70.631",
+   "name": "Chainmail Silver",
+   "hex": "#959CA4",
+   "src": "warhub"
+  },
+  {
+   "code": "70.632",
+   "name": "Bloody Red",
+   "hex": "#AC2C29",
+   "src": "warhub"
+  },
+  {
+   "code": "73.600",
+   "name": "White 60 ml",
+   "hex": "#FFFFFF",
+   "src": "warhub"
+  },
+  {
+   "code": "73.601",
+   "name": "Grey 60 ml",
+   "hex": "#C0C0C2",
+   "src": "warhub"
+  },
+  {
+   "code": "73.602",
+   "name": "Black 60 ml",
+   "hex": "#060606",
+   "src": "warhub"
+  },
+  {
+   "code": "73.603",
+   "name": "German Panzer Grey 60 ml",
+   "hex": "#404042",
+   "src": "warhub"
+  },
+  {
+   "code": "73.604",
+   "name": "German Dark Yellow 60 ml",
+   "hex": "#897461",
+   "src": "warhub"
+  },
+  {
+   "code": "73.605",
+   "name": "German Red Brown 60 ml",
+   "hex": "#624341",
+   "src": "warhub"
+  },
+  {
+   "code": "73.606",
+   "name": "German Green Brown 60 ml",
+   "hex": "#7C6448",
+   "src": "warhub"
+  },
+  {
+   "code": "73.607",
+   "name": "UK Bronze Green 60 ml",
+   "hex": "#3C3E3D",
+   "src": "warhub"
+  },
+  {
+   "code": "73.608",
+   "name": "USA Olive Drab 60 ml",
+   "hex": "#645D53",
+   "src": "warhub"
+  },
+  {
+   "code": "73.609",
+   "name": "Russian Green 4BO 60 ml",
+   "hex": "#4B4C44",
+   "src": "warhub"
+  },
+  {
+   "code": "73.610",
+   "name": "Parched Grass (Late) 60 ml",
+   "hex": "#716859",
+   "src": "warhub"
+  },
+  {
+   "code": "73.611",
+   "name": "Earth Green (Early) 60 ml",
+   "hex": "#615837",
+   "src": "warhub"
+  },
+  {
+   "code": "73.612",
+   "name": "NATO Green 60 ml",
+   "hex": "#4A5545",
+   "src": "warhub"
+  },
+  {
+   "code": "73.613",
+   "name": "Desert Tan 60 ml",
+   "hex": "#D1BE9E",
+   "src": "warhub"
+  },
+  {
+   "code": "73.614",
+   "name": "IDF Israeli Sand Grey (61-73) 60 ml",
+   "hex": "#796E68",
+   "src": "warhub"
+  },
+  {
+   "code": "73.615",
+   "name": "USN Light Ghost Grey 60 ml",
+   "hex": "#92999F",
+   "src": "warhub"
+  },
+  {
+   "code": "73.660",
+   "name": "Gloss Black 60 ml",
+   "hex": "#060606",
+   "src": "warhub"
+  },
+  {
+   "code": "74.600",
+   "name": "White 200 ml",
+   "hex": "#FFFFFF",
+   "src": "warhub"
+  },
+  {
+   "code": "74.601",
+   "name": "Grey 200 ml",
+   "hex": "#C0C0C2",
+   "src": "warhub"
+  },
+  {
+   "code": "74.602",
+   "name": "Black 200 ml",
+   "hex": "#060606",
+   "src": "warhub"
+  },
+  {
+   "code": "74.603",
+   "name": "German Panzer Grey 200 ml",
+   "hex": "#404042",
+   "src": "warhub"
+  },
+  {
+   "code": "74.604",
+   "name": "German Dark Yellow 200 ml",
+   "hex": "#897461",
+   "src": "warhub"
+  },
+  {
+   "code": "74.605",
+   "name": "German Red Brown 200 ml",
+   "hex": "#624341",
+   "src": "warhub"
+  },
+  {
+   "code": "74.606",
+   "name": "German Green Brown 200 ml",
+   "hex": "#7C6448",
+   "src": "warhub"
+  },
+  {
+   "code": "74.607",
+   "name": "UK Bronze Green 200 ml",
+   "hex": "#3C3E3D",
+   "src": "warhub"
+  },
+  {
+   "code": "74.608",
+   "name": "USA Olive Drab 200 ml",
+   "hex": "#645D53",
+   "src": "warhub"
+  },
+  {
+   "code": "74.609",
+   "name": "Russian Green 4BO 200 ml",
+   "hex": "#4B4C44",
+   "src": "warhub"
+  },
+  {
+   "code": "74.610",
+   "name": "Parched Grass (Late) 200 ml",
+   "hex": "#716859",
+   "src": "warhub"
+  },
+  {
+   "code": "74.611",
+   "name": "Earth Green (Early) 200 ml",
+   "hex": "#615837",
+   "src": "warhub"
+  },
+  {
+   "code": "74.612",
+   "name": "NATO Green 200 ml",
+   "hex": "#4A5545",
+   "src": "warhub"
+  },
+  {
+   "code": "74.613",
+   "name": "Desert Tan 200 ml",
+   "hex": "#D1BE9E",
+   "src": "warhub"
+  },
+  {
+   "code": "74.614",
+   "name": "IDF Israeli Sand Grey (61-73) 200 ml",
+   "hex": "#796E68",
+   "src": "warhub"
+  },
+  {
+   "code": "74.615",
+   "name": "USN Light Ghost Grey 200 ml",
+   "hex": "#92999F",
+   "src": "warhub"
+  },
+  {
+   "code": "74.660",
+   "name": "Gloss Black 200 ml",
+   "hex": "#060606",
+   "src": "warhub"
+  },
+  {
+   "code": "77.660",
+   "name": "Gloss Black",
+   "hex": "#060606",
+   "src": "warhub"
+  }
+ ]
+}

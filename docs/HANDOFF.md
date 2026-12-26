@@ -58,13 +58,13 @@ js/views-projects.js    計畫清單、計畫頁（計畫顏料、部位、塗�
 js/views-misc.js        購物清單、品牌與系列、設定（匯出入、分類、外觀、帳號）
 js/md.js                Markdown 匯出／匯入、JSON 完整備份
 js/migrate.js           從作業版搬資料與圖片（對作業版只讀取）
-js/catalog.js           官方色表的載入與查詢
+js/catalog.js           色表的載入與查詢、補色票
 js/presets.js           色階系列（Citadel Tone Pro）的顏色名稱與色值
 js/app.js               啟動、尚未連線畫面、主框架、路由（#/paints、#/projects/<id>…）
 js/advisor.js           配色助理核心：色差、調色估算、官方色表搜尋、聊天 AI 的提問與回答讀取、驗證
 js/views-assistant.js   配色助理畫面（#/assistant）
 js/sample.js            試用模式的 31 項範例資料（色票為近似色，非原廠數值）
-catalog/                官方色表資料（JSON）
+catalog/                色表資料（JSON）與來源說明
 docs/AI-GUIDE.md        匯出的 md 檔格式說明（給協助改資料的 AI）
 docs/HANDOFF.md         本文件
 ```
@@ -127,29 +127,24 @@ projects（計畫）         category_id、日期、狀態
 - **配色助理**（2026-12-26 改版，不用 API）：「網站配色」由使用者選部位與顏色（可從參考圖點選取色），程式用 ΔE 找庫存、估算兩色調色、用英文色名搜尋官方色表，步驟是固定範本。「聊天 AI」產生含庫存清單的提問，使用者貼到聊天網頁，再把 JSON 回答貼回來。兩者都經過 `validate()`，可加入購物清單、存成計畫。庫存編號（P＋6 位數）由顏料 id 算出，跨裝置固定。
 - 試用模式的空庫存頁與設定頁有「載入範例資料」按鈕。範例刻意沒有金屬色，用來示範購買建議。
 
-### 官方色表（catalog/）
+### 色表（catalog/）
 
-| 品牌｜系列 | 數量 | 來源 |
-| --- | --- | --- |
-| AK｜3rd Generation Acrylics | 476 | 官方 PDF 與色表圖片（一般 236、AFV 80、Figure 40、Air 120），以 `line` 欄位標示子系列 |
-| AK｜Quick Gen | 79 | 官方 Color Guide PDF |
-| Vallejo｜Model Color | 220 | 官方色表 CC329 |
-| Vallejo｜Liquid Metal | 8 | 官方色表 CC329 |
-| Vallejo｜Game Color | 136 | 官方色表 CC266 |
-| Vallejo｜Xpress Color | 60 | 官方色表 CC266 |
+2026-12-27 起共 39 份、約 3,690 項，其中約 3,510 項有近似色票。來源、授權、取捨規則見 `catalog/SOURCES.md`。
 
-- `catalog/index.json` 以「品牌｜系列」（小寫）對應檔案，比對的是使用者帳號裡的**品牌名稱與系列名稱**，名稱必須完全一致。
-- Liquid Metal 和 Quick Gen 不在預設系列裡，使用者要自己新增同名系列。
-- AFV Series 是從低解析度圖片人工判讀的，個別數字可能有誤。
-- 原廠拼字錯誤已修正：AK11163 Intermadiate → Intermediate；Air 色表上印成 AK1104 的那一格，依前後順序判斷為 AK11904。
+- 涵蓋 AK、Vallejo、Citadel、Tamiya、Mr.Hobby 的主要系列。**E7-COLOR、Modo、AirBeast 查不到任何色值**，沒有色表。
+- 每一項：`code`（Citadel 沒有色碼，留空字串）、`name`、`line?`、`hex?`、`src?`（來源代號，對應檔案開頭的 `swatch_sources`）。**沒有 `hex` 代表找不到可靠資料或產品本身透明，不要自己估一個填進去。**
+- `catalog/index.json` 以「品牌｜系列」（小寫）對應檔案，品牌與系列名稱必須和使用者帳號裡的完全一致。
+- 新增顏料時自動帶入色票，不會蓋掉使用者自己選的顏色。「設定 → 補上缺少的色票」替舊資料補色票。
+- 配色助理的「建議購買」優先用色差比對，沒有色票的才用英文色名。
+- 名稱修正：AK11163 Intermadiate → Intermediate；AK11904（色表誤印 AK1104）；AK11307、AK11308 在舊色表圖上是 Dunkelgelb Base、Olivgrün Base，市售產品是 RAL 7009 Hellgrau、RAL 6007 Grün，已改用後者。
 
 **新增色表的流程**：請使用者提供原廠的色表 PDF（PDF 優先於圖片）→ 以程式解析，掃描檔則用文字辨識加人工核對 → 輸出 `{brand, series, source, source_note, retrieved, items:[{code, name, line?}]}` → 在 `index.json` 登記 → 用 `?demo` 測試。
 
 ## 6. 使用者做過的決定（請遵守）
 
-1. **色表只用原廠官方資料**。沒有官方來源的系列先不做，以免公開後違反第三方網站的條款。三家原廠都沒有公布色值，所以官方色表只放色碼與名稱，**不帶色票**。
+1. **2026-12-27 改變決定：色票可以用官方或任何人整理過的資料**（只給自己用，不公開推出）。儲存庫是公開的，所以只收授權允許的來源並註明出處。以下是舊決定，留作背景：色表只用原廠官方資料。沒有官方來源的系列先不做，以免公開後違反第三方網站的條款。三家原廠都沒有公布色值，所以官方色表只放色碼與名稱，**不帶色票**。
 2. **例外：Tone Pro 的 150 個色值暫時保留**。來源是第三方網站 FauxHammer 的整理（非官方）。已向使用者說明：數值與該網站完全相同，加上儲存庫是公開的，有心人比對得出來。使用者決定先留著，公開前再處理。不要用微調數值或刪除註解的方式掩飾來源。
-3. **Citadel 先跳過**：官方沒有可取得的完整清單，而且 Citadel 沒有色碼。
+3. （已被第 1 點取代，Citadel 已有名稱與色票）**Citadel 先跳過**：官方沒有可取得的完整清單，而且 Citadel 沒有色碼。
 4. **「系統預設圖片」先不做**。使用者曾想把自己上傳的圖片當成所有新使用者的預設圖。討論後決定公開前再做，因為已上傳的圖片都綁著品牌＋系列＋色碼，之後可以一次轉換。做的時候，只有使用者**自己拍的照片**能當預設，網路上存的商品圖不行。設計方向是：共用色表搬進資料庫（所有人可讀、管理員可寫）、管理員身分、表單多一個「同時設為系統預設」選項、新使用者引用預設圖而不複製。
 5. **拍照自動辨識**（用 Claude 讀瓶身標籤）延後，要接 Anthropic API，會按次計費。（期末作業版用 Gemini 免費額度；自用版已移除所有 API。）
 6. 預設系列中，E7-COLOR 與 Modo 的系列名稱是從賣場資訊整理的，已請使用者自行核對；AirBeast 查不到可靠資料，沒有系列。
@@ -157,14 +152,14 @@ projects（計畫）         category_id、日期、狀態
 ## 7. 待辦與注意事項
 
 - [ ] 提醒使用者偶爾把 `PaintInventoryData` 複製到別的硬碟或雲端。
-- [ ] 其他系列的官方色表，等使用者提供 PDF（例如 Vallejo Model Air、AK Real Colors、Tamiya、Mr.Hobby）。
+- [ ] 沒有色票的顏色（例如 Citadel 2022 年後的 Contrast／Shade、E7-COLOR、Modo），可以請使用者拍照取色，或等找到授權允許的資料。
 - [ ] 若改變主意要公開，才需要處理：Tone Pro 色值、系統預設圖片、隱私權政策、帳號與雲端資料庫。
 - [ ] 若要上架 App 商店，可以用 Capacitor 包裝同一套程式碼。
 
 ## 8. 接手時的工作流程
 
 1. 取得儲存庫：`git clone https://github.com/we27212578-hash/paint-inventory-personal`
-2. 測試：`npm test` 測伺服器；`PAINT_DATA_DIR=暫存資料夾 PAINT_PORT=8730 node server/server.mjs` 可以用假資料實際跑，**不要用使用者真正的資料夾測試**。
+2. 測試：`npm test` 測伺服器和色表；`PAINT_DATA_DIR=暫存資料夾 PAINT_PORT=8730 node server/server.mjs` 可以用假資料實際跑，**不要用使用者真正的資料夾測試**。
 3. 修改畫面後，在**電腦（約 1360px 寬）與手機（約 390px 寬）**兩種尺寸實際操作，檢查沒有 JavaScript 錯誤，手機畫面也沒有橫向捲動。
 4. 使用者要拿到新版：更新程式資料夾後，重新執行 `start.cmd`。資料在另一個資料夾，不會被影響。
 5. commit 訊息用繁體中文，第一行說明做了什麼，推到 `main`。

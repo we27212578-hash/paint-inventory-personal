@@ -5,7 +5,7 @@
 //   聊天 AI ：buildChatPrompt() 產生提問，使用者自己貼到 Claude、ChatGPT 等聊天網頁，
 //             再把回答貼回來，由 readChatAnswer() 讀取
 //
-// 編號：P = 我的庫存，B = 官方色表（可購買）
+// 編號：P = 我的庫存，B = 色表（可購買）
 import { S, brandName, seriesName, paintName } from './store.js';
 import { ALL_CATEGORIES, MEDIUMS, FINISHES, STATUSES } from './constants.js';
 import { loadAllCatalogs } from './catalog.js';
@@ -51,7 +51,7 @@ export function mixHex(h1, h2, a, b) {
   }));
 }
 
-// 由顏色推測英文色名關鍵字，用來搜尋官方色表（色表只有名稱，沒有色值）。
+// 由顏色推測英文色名關鍵字，用來搜尋色表裡沒有色票的顏色。
 // 這裡的色值是概略的代表色，只用來判斷「大概叫什麼顏色」。
 const COLOR_WORDS = [
   ['#f5f5f2', 'white'], ['#e8dcc0', 'ivory', 'cream', 'bone'], ['#c9ccc9', 'light grey', 'pale grey'], ['#85898b', 'grey', 'neutral grey', 'medium grey'],
@@ -83,6 +83,10 @@ const PROCESS_CATS = new Set(['primer', 'varnish', 'wash', 'ink', 'filter', 'wea
 const NOT_BASE = new Set([...PROCESS_CATS, 'effect', 'terrain', 'pigment']);
 // 「Silver Grey」「Golden Yellow」是一般顏色，不算金屬色
 const METAL_WORDS = /\b(silver|steel|alumin\w*|metal\w*|chrome|gun ?metal|gold|bronze|copper|brass|iron)\b(?! (gr[ea]y|yellow|green|blue|brown))/i;
+// 不是拿來當底色的產品，以及整個系列都是金屬漆的
+const NOT_COLOR = /varnish|medium|primer|thinner|putty|mask|surfacer|clear|\bwash\b|\bink\b|smoke|pearl|fluorescent/i;
+const NOT_COLOR_SERIES = /wash|primer|pigment|shade|contrast|technical|spray|xpress|ink|油畫|噴罐|quick gen/i;
+const METAL_SERIES = /metal/i;
 export const isMetalName = (name) => METAL_WORDS.test(name || '');
 const words = (s) => (s || '').toLowerCase();
 
@@ -123,28 +127,47 @@ function scoreCatalog(it, part, ownedSeries) {
   return s;
 }
 
-// 從官方色表找可以買的顏色，最像的排前面；已經擁有的不列
+// 從色表找可以買的顏色，最像的排前面；已經擁有的不列
+// 有目標色時用色差找，色差夠小的優先；找不到才用英文色名
 async function findToBuy(part, limit = 3) {
   const catalog = await loadAllCatalogs();
-  const owned = new Set(S.paints.filter((p) => p.code && p.owned).map((p) => `${words(brandName(p.brand_id))}|${words(p.code)}`));
+  const key = (brand, series, code, name) => words(code ? `${brand}|${code}` : `${brand}|${series}|${name}`);
+  const owned = new Set(S.paints.filter((p) => p.owned).map((p) => key(brandName(p.brand_id), seriesName(p.series_id), p.code, p.name)));
   const ownedSeries = new Set(S.paints.map((p) => `${brandName(p.brand_id)}|${seriesName(p.series_id)}`.toLowerCase()));
-  return catalog
-    .filter((it) => !owned.has(`${words(it.brand)}|${words(it.code)}`))
+  const pool = catalog.filter((it) => !owned.has(key(it.brand, it.series, it.code, it.name)));
+  const near = !isHex(part.hex) ? [] : pool
+    .filter((it) => it.hex && !NOT_COLOR.test(it.name) && !NOT_COLOR_SERIES.test(it.series) && !/^舊款/.test(it.line || ''))
+    .filter((it) => (isMetalName(it.name) || METAL_SERIES.test(it.series)) === (part.finish === 'metallic'))
+    .map((it) => ({ ...it, d: deltaE(part.hex, it.hex) }))
+    .filter((it) => it.d <= OK)
+    // 已經在用的系列稍微優先，方便混用
+    .map((it) => ({ it, s: it.d - (ownedSeries.has(`${it.brand}|${it.series}`.toLowerCase()) ? 3 : 0) }))
+    .sort((a, b) => a.s - b.s)
+    .map((x) => x.it);
+  if (near.length >= limit) return near.slice(0, limit);
+  const got = new Set(near.map((it) => `${it.brand}|${it.series}|${it.code}|${it.name}`));
+  const byName = pool
+    // 有色票的已經用色差比過了，這裡不再列顏色不像的
+    .filter((it) => !got.has(`${it.brand}|${it.series}|${it.code}|${it.name}`) && !(isHex(part.hex) && it.hex))
     .map((it) => ({ it, score: scoreCatalog(it, part, ownedSeries) }))
     .filter((x) => x.score > 0)
     .sort((a, b) => b.score - a.score)
-    .slice(0, limit)
     .map((x) => x.it);
+  return [...near, ...byName].slice(0, limit);
 }
 
-// 替官方色表的項目編上 B 編號（同一色只編一次）
+// 替色表的項目編上 B 編號（同一色只編一次）
 function buyId(ids, item) {
-  const found = Object.keys(ids).find((id) => ids[id].item && ids[id].item.brand === item.brand && ids[id].item.code === item.code);
+  const found = Object.keys(ids).find((id) => ids[id].item && ids[id].item.brand === item.brand && ids[id].item.series === item.series && ids[id].item.code === item.code && ids[id].item.name === item.name);
   if (found) return found;
   const id = `B${Object.values(ids).filter((c) => c.kind === 'buy').length + 1}`;
   ids[id] = { kind: 'buy', item };
   return id;
 }
+
+const buyReason = (it) => (it.d === undefined
+  ? '依色名挑選，沒有色票可以比對，購買前請先看實際顏色。'
+  : `色票${it.d <= CLOSE ? '很接近' : '同色系'}（色差 ΔE ${it.d.toFixed(0)}）。色票是近似色，購買前請再看實際顏色。`);
 
 // ---------------------------------------------------------------- 網站配色
 const CLOSE = 10; // 色差在這以內：幾乎一樣，直接用
@@ -195,9 +218,9 @@ export async function localAdvice({ subject, parts }) {
       const empty = ranked.find((x) => !usable(x.p) && x.d <= CLOSE);
       const found = (await findToBuy(part, 4)).map((it) => buyId(ids, it));
       if (empty) row.buy.push({ id: idOf(ids, empty.p), reason: '原本就有這個顏色，但已經用完。' });
-      else if (found.length) row.buy.push({ id: found.shift(), reason: '依色名挑選。官方色表沒有色值，購買前請先看實際顏色。' });
-      else row.buy_note = '官方色表裡找不到名稱相符的顏色，請自行挑選接近目標色的顏料。';
-      alts[part.name].buy = found.slice(0, 3);
+      else if (found.length) row.buy.push({ id: found[0], reason: buyReason(ids[found[0]].item) });
+      else row.buy_note = '色表裡找不到夠接近的顏色，請自行挑選。';
+      alts[part.name].buy = found.filter((id) => !row.buy.some((b) => b.id === id)).slice(0, 3);
     }
     advice.parts.push(row);
   }
@@ -261,7 +284,7 @@ const CHAT_RULES = `你是專業的模型塗裝顧問，請根據我「實際擁
 1. 使用庫存顏料時，只能寫「我的庫存」清單裡的編號（P 開頭），編號要照抄。文字中提到顏料也寫編號，例如 [P123456]。
 2. 不要自己寫出任何品牌、色號或顏料名稱。
 3. 優先使用庫存。標示「已用完」的不能當作手上有。
-4. 庫存沒有合適的顏色時，放進 need，描述需要什麼顏色就好，我的系統會去原廠色表找對應的產品。
+4. 庫存沒有合適的顏色時，放進 need，描述需要什麼顏色就好，我的系統會去色表找對應的產品。
 5. 可以用兩、三個庫存色調色，在 mix 寫出比例，例如「[P123456]:[P654321] = 3:1」。
 6. 注意漆性：水性壓克力上面可以疊琺瑯墨線；硝基漆不要直接疊在水性漆上。
 7. 部位 2～6 個。步驟依實際操作順序：清潔、底漆、大面積底色、細部、陰影／高光、墨線、水貼、保護漆。
@@ -341,7 +364,7 @@ export async function readChatAnswer(answer) {
       const nHex = isHex(n.hex) ? n.hex.toLowerCase() : hex;
       const nFin = finishOf(n.finish, finish);
       const given = (Array.isArray(n.keywords_en) ? n.keywords_en : []).map((k) => String(k).toLowerCase().trim()).filter(Boolean).slice(0, 8);
-      const found = (await findToBuy({ finish: nFin, keywords_en: given.length ? given : keywordsFor(nHex, nFin) }, 4)).map((it) => buyId(ids, it));
+      const found = (await findToBuy({ hex: nHex, finish: nFin, keywords_en: given.length ? given : keywordsFor(nHex, nFin) }, 4)).map((it) => buyId(ids, it));
       const what = [n.color_zh, n.reason].filter(Boolean).map(String).join('：');
       const first = found.find((id) => !buy.some((b) => b.id === id));
       if (first) {
@@ -361,7 +384,7 @@ export async function readChatAnswer(answer) {
 export function validate(advice, ids, analysis) {
   const issues = [];
   const known = (id) => Object.prototype.hasOwnProperty.call(ids, id);
-  const nameOf = (id) => (ids[id].kind === 'owned' ? label(ids[id].paint) : `${ids[id].item.brand} ${ids[id].item.code} ${ids[id].item.name}`);
+  const nameOf = (id) => (ids[id].kind === 'owned' ? label(ids[id].paint) : [ids[id].item.brand, ids[id].item.code || ids[id].item.series, ids[id].item.name].join(' '));
   const seenBad = new Set();
   const flag = (id, where) => {
     if (seenBad.has(id)) return;

@@ -60,7 +60,7 @@ const reset = () => {
 
 // ---------------------------------------------------------------- 顯示工具
 const ownedLabel = (p) => [brandName(p.brand_id), p.code, paintName(p)].filter(Boolean).join(' ');
-const buyLabel = (it) => `${it.brand} ${it.code} ${it.name}`;
+const buyLabel = (it) => [it.brand, it.series, it.code, it.name].filter(Boolean).join(' ');
 const textLabel = (id) => {
   const c = st.ids[id];
   if (!c) return id;
@@ -74,7 +74,7 @@ function chip(id) {
     const p = c.paint;
     return `<button type="button" class="pchip ${usable(p) ? '' : 'warn'}" data-act="paint-open" data-id="${p.id}" title="${esc(ownedLabel(p))}">${well(p, 'sm')}<b>${esc(p.code || '')}</b> ${esc(paintName(p))}</button>`;
   }
-  return `<span class="pchip buy" title="${esc(buyLabel(c.item))}"><span class="well none sm"></span><b>${esc(c.item.code)}</b> ${esc(c.item.name)}<i>需購買</i></span>`;
+  return `<span class="pchip buy" title="${esc(buyLabel(c.item))}"><span class="well sm ${c.item.hex ? '' : 'none'}"${c.item.hex ? ` style="--c:${esc(c.item.hex)}"` : ''}></span><b>${esc(c.item.code || c.item.brand)}</b> ${esc(c.item.name)}<i>需購買</i></span>`;
 }
 // 把文字裡的 [P3] 換成顏料標籤
 const rich = (s) => esc(s || '').replace(/\[([PB]\d+)\]/g, (_, id) => chip(id));
@@ -175,7 +175,7 @@ function renderResult() {
   r.steps.forEach((s) => s.ids.forEach((id) => usedIds.add(id)));
   const checkBox = st.issues.length
     ? `<div class="notice warn"><p><b>檢查後有 ${st.issues.length} 個地方要注意</b></p><ul>${st.issues.map((i) => `<li>${esc(i.text)}</li>`).join('')}</ul></div>`
-    : local ? '' : `<div class="notice ok"><p><b>檢查通過：</b>用到的 ${usedIds.size} 種顏料都在你的庫存或官方色表裡。</p></div>`;
+    : local ? '' : `<div class="notice ok"><p><b>檢查通過：</b>用到的 ${usedIds.size} 種顏料都在你的庫存或色表裡。</p></div>`;
 
   const partCards = r.parts.map((p) => {
     const target = a.parts.find((x) => x.name === p.part);
@@ -418,7 +418,7 @@ actions['as-read'] = () => {
   return produce('chat', st.text.trim(), () => readChatAnswer(st.answer));
 };
 
-// 把官方色表的一項加入庫存（標成尚未擁有 → 自動出現在購物清單）
+// 把色表的一項加入庫存（標成尚未擁有 → 自動出現在購物清單）
 async function addCatalogItem(id) {
   if (st.added.has(id)) return byId('paints', st.added.get(id));
   const it = st.ids[id].item;
@@ -426,14 +426,17 @@ async function addCatalogItem(id) {
   if (!brand) brand = await add('brands', { name: it.brand, sort: S.brands.length });
   let series = seriesOf(brand.id).find((s) => s.name.toLowerCase() === it.series.toLowerCase());
   if (!series) series = await add('series', { brand_id: brand.id, name: it.series, default_medium: 'acrylic', sort: seriesOf(brand.id).length });
-  const dup = findDuplicates({ brand_id: brand.id, series_id: series.id, code: it.code, name: it.name })[0];
+  // 沒有色碼的（Citadel）用同系列同名稱判斷重複
+  const dup = it.code
+    ? findDuplicates({ brand_id: brand.id, code: it.code })[0]
+    : S.paints.find((p) => p.series_id === series.id && (p.name || '').trim().toLowerCase() === it.name.toLowerCase());
   if (dup) {
     st.added.set(id, dup.id);
     return dup;
   }
   const metal = isMetalName(it.name);
   const paint = await add('paints', {
-    item_class: 'paint', brand_id: brand.id, series_id: series.id, code: it.code, name: it.name, category: 'general',
+    item_class: 'paint', brand_id: brand.id, series_id: series.id, code: it.code || null, name: it.name, swatch_hex: it.hex?.toLowerCase() || null, category: 'general',
     medium: series.default_medium || 'acrylic', finish: metal ? 'metallic' : null, quantity: 0, status: 'full', owned: false,
     notes: '配色助理建議購買',
   });

@@ -1,0 +1,1103 @@
+{
+ "brand": "Mr.Hobby",
+ "series": "水性 Hobby Color (H)",
+ "source": "WarHub/warhub-catalog（MIT 授權，社群整理）",
+ "source_note": "非原廠直接提供的檔案；名稱與色碼以瓶身為準。",
+ "retrieved": "2026-12-27",
+ "swatch_note": "色票是螢幕近似色，不是原廠公布的數值；沒有 hex 的項目表示找不到可靠資料或本身是透明的。",
+ "swatch_sources": {
+  "warhub": "WarHub/warhub-catalog（MIT；多數取自原廠色表與商品圖，其餘來自 miniature-paints）"
+ },
+ "items": [
+  {
+   "code": "H1",
+   "name": "White",
+   "hex": "#FFFFFF",
+   "src": "warhub"
+  },
+  {
+   "code": "H2",
+   "name": "Black",
+   "hex": "#000000",
+   "src": "warhub"
+  },
+  {
+   "code": "H3",
+   "name": "Red",
+   "hex": "#E60012",
+   "src": "warhub"
+  },
+  {
+   "code": "H4",
+   "name": "Yellow",
+   "hex": "#FFE100",
+   "src": "warhub"
+  },
+  {
+   "code": "H5",
+   "name": "Blue",
+   "hex": "#004EA2",
+   "src": "warhub"
+  },
+  {
+   "code": "H6",
+   "name": "Green",
+   "hex": "#008D46",
+   "src": "warhub"
+  },
+  {
+   "code": "H7",
+   "name": "Brown",
+   "hex": "#CA3A29",
+   "src": "warhub"
+  },
+  {
+   "code": "H8",
+   "name": "Silver",
+   "hex": "#DCDDDD",
+   "src": "warhub"
+  },
+  {
+   "code": "H9",
+   "name": "Gold",
+   "hex": "#DFB603",
+   "src": "warhub"
+  },
+  {
+   "code": "H10",
+   "name": "Copper",
+   "hex": "#CE722A",
+   "src": "warhub"
+  },
+  {
+   "code": "H11",
+   "name": "Flat White",
+   "hex": "#FFFFFF",
+   "src": "warhub"
+  },
+  {
+   "code": "H12",
+   "name": "Flat Black",
+   "hex": "#000000",
+   "src": "warhub"
+  },
+  {
+   "code": "H13",
+   "name": "Flat Red",
+   "hex": "#D80C18",
+   "src": "warhub"
+  },
+  {
+   "code": "H14",
+   "name": "Orange",
+   "hex": "#E8380D",
+   "src": "warhub"
+  },
+  {
+   "code": "H15",
+   "name": "Bright Blue",
+   "hex": "#004098",
+   "src": "warhub"
+  },
+  {
+   "code": "H16",
+   "name": "Yellow Green",
+   "hex": "#009E3B",
+   "src": "warhub"
+  },
+  {
+   "code": "H17",
+   "name": "Cocoa Brown",
+   "hex": "#552E31",
+   "src": "warhub"
+  },
+  {
+   "code": "H18",
+   "name": "Steel",
+   "hex": "#736C6A",
+   "src": "warhub"
+  },
+  {
+   "code": "H19",
+   "name": "Pink",
+   "hex": "#EB6D94",
+   "src": "warhub"
+  },
+  {
+   "code": "H20",
+   "name": "Flat Clear"
+  },
+  {
+   "code": "H21",
+   "name": "Off White",
+   "hex": "#F9F8F4",
+   "src": "warhub"
+  },
+  {
+   "code": "H22",
+   "name": "Gray",
+   "hex": "#546572",
+   "src": "warhub"
+  },
+  {
+   "code": "H23",
+   "name": "Shine Red",
+   "hex": "#E60012",
+   "src": "warhub"
+  },
+  {
+   "code": "H24",
+   "name": "Orange Yellow",
+   "hex": "#EE7800",
+   "src": "warhub"
+  },
+  {
+   "code": "H25",
+   "name": "Sky Blue",
+   "hex": "#008CD6",
+   "src": "warhub"
+  },
+  {
+   "code": "H26",
+   "name": "Bright Green",
+   "hex": "#009944",
+   "src": "warhub"
+  },
+  {
+   "code": "H27",
+   "name": "Tan",
+   "hex": "#C9A965",
+   "src": "warhub"
+  },
+  {
+   "code": "H28",
+   "name": "Metal Black",
+   "hex": "#5D686E",
+   "src": "warhub"
+  },
+  {
+   "code": "H29",
+   "name": "Salmon Pink",
+   "hex": "#EA5541",
+   "src": "warhub"
+  },
+  {
+   "code": "H30",
+   "name": "Clear"
+  },
+  {
+   "code": "H31",
+   "name": "White Green",
+   "hex": "#EBF5EC",
+   "src": "warhub"
+  },
+  {
+   "code": "H32",
+   "name": "Field Gray (1)",
+   "hex": "#113C41",
+   "src": "warhub"
+  },
+  {
+   "code": "H33",
+   "name": "Russet",
+   "hex": "#81292D",
+   "src": "warhub"
+  },
+  {
+   "code": "H34",
+   "name": "Cream Yellow",
+   "hex": "#E6A600",
+   "src": "warhub"
+  },
+  {
+   "code": "H35",
+   "name": "Cobalt Blue",
+   "hex": "#1D2088",
+   "src": "warhub"
+  },
+  {
+   "code": "H36",
+   "name": "Dark Green",
+   "hex": "#314836",
+   "src": "warhub"
+  },
+  {
+   "code": "H37",
+   "name": "Wood Brown",
+   "hex": "#6A4A31",
+   "src": "warhub"
+  },
+  {
+   "code": "H38",
+   "name": "Steel Red",
+   "hex": "#3B3039",
+   "src": "warhub"
+  },
+  {
+   "code": "H39",
+   "name": "Purple",
+   "hex": "#3C2280",
+   "src": "warhub"
+  },
+  {
+   "code": "H40",
+   "name": "Flat Base"
+  },
+  {
+   "code": "H41",
+   "name": "Pale Green",
+   "hex": "#A4D5C1",
+   "src": "warhub"
+  },
+  {
+   "code": "H42",
+   "name": "Blue Gray",
+   "hex": "#326A8B",
+   "src": "warhub"
+  },
+  {
+   "code": "H43",
+   "name": "Wine Red",
+   "hex": "#C8161E",
+   "src": "warhub"
+  },
+  {
+   "code": "H44",
+   "name": "Flesh",
+   "hex": "#E6B378",
+   "src": "warhub"
+  },
+  {
+   "code": "H45",
+   "name": "Light Blue",
+   "hex": "#00B9EF",
+   "src": "warhub"
+  },
+  {
+   "code": "H46",
+   "name": "Emerald Green",
+   "hex": "#00A051",
+   "src": "warhub"
+  },
+  {
+   "code": "H47",
+   "name": "Red Brown",
+   "hex": "#6C2C2F",
+   "src": "warhub"
+  },
+  {
+   "code": "H48",
+   "name": "Field Gray (2)",
+   "hex": "#2B4E49",
+   "src": "warhub"
+  },
+  {
+   "code": "H49",
+   "name": "Violet",
+   "hex": "#7384C1",
+   "src": "warhub"
+  },
+  {
+   "code": "H50",
+   "name": "Lime Green",
+   "hex": "#91B671",
+   "src": "warhub"
+  },
+  {
+   "code": "H51",
+   "name": "Light Gull Gray",
+   "hex": "#BEC3C4",
+   "src": "warhub"
+  },
+  {
+   "code": "H52",
+   "name": "Olive Drab (1)",
+   "hex": "#6A5D28",
+   "src": "warhub"
+  },
+  {
+   "code": "H53",
+   "name": "Neutral Gray",
+   "hex": "#546572",
+   "src": "warhub"
+  },
+  {
+   "code": "H54",
+   "name": "Navy Blue",
+   "hex": "#004652",
+   "src": "warhub"
+  },
+  {
+   "code": "H55",
+   "name": "Midnight Blue",
+   "hex": "#1D1933",
+   "src": "warhub"
+  },
+  {
+   "code": "H56",
+   "name": "Intermediate Blue",
+   "hex": "#0E4D59",
+   "src": "warhub"
+  },
+  {
+   "code": "H57",
+   "name": "Aircraft Gray",
+   "hex": "#729A96",
+   "src": "warhub"
+  },
+  {
+   "code": "H58",
+   "name": "Interior Green",
+   "hex": "#B6A811",
+   "src": "warhub"
+  },
+  {
+   "code": "H59",
+   "name": "IJN Green",
+   "hex": "#00381F",
+   "src": "warhub"
+  },
+  {
+   "code": "H60",
+   "name": "IJA Green",
+   "hex": "#00523A",
+   "src": "warhub"
+  },
+  {
+   "code": "H61",
+   "name": "IJN Gray",
+   "hex": "#748E98",
+   "src": "warhub"
+  },
+  {
+   "code": "H62",
+   "name": "IJA Gray",
+   "hex": "#86A092",
+   "src": "warhub"
+  },
+  {
+   "code": "H63",
+   "name": "Metallic Blue Green",
+   "hex": "#005E5B",
+   "src": "warhub"
+  },
+  {
+   "code": "H64",
+   "name": "RLM71 Dark Green",
+   "hex": "#3D4437",
+   "src": "warhub"
+  },
+  {
+   "code": "H65",
+   "name": "RLM70 Black Green",
+   "hex": "#1F3134",
+   "src": "warhub"
+  },
+  {
+   "code": "H66",
+   "name": "RLM79 Sandy Brown",
+   "hex": "#AA8546",
+   "src": "warhub"
+  },
+  {
+   "code": "H67",
+   "name": "RLM65 Light Blue",
+   "hex": "#7EB4BE",
+   "src": "warhub"
+  },
+  {
+   "code": "H68",
+   "name": "RLM74 Dark Gray",
+   "hex": "#4C4948",
+   "src": "warhub"
+  },
+  {
+   "code": "H69",
+   "name": "RLM75 Gray",
+   "hex": "#656464",
+   "src": "warhub"
+  },
+  {
+   "code": "H70",
+   "name": "RLM02 Gray",
+   "hex": "#898669",
+   "src": "warhub"
+  },
+  {
+   "code": "H71",
+   "name": "Middle Stone",
+   "hex": "#B49241",
+   "src": "warhub"
+  },
+  {
+   "code": "H72",
+   "name": "Dark Earth",
+   "hex": "#8B7844",
+   "src": "warhub"
+  },
+  {
+   "code": "H73",
+   "name": "Dark Green",
+   "hex": "#415D47",
+   "src": "warhub"
+  },
+  {
+   "code": "H74",
+   "name": "Sky (Duck Egg Green)",
+   "hex": "#D7E1AC",
+   "src": "warhub"
+  },
+  {
+   "code": "H75",
+   "name": "Dark Seagray",
+   "hex": "#708168",
+   "src": "warhub"
+  },
+  {
+   "code": "H76",
+   "name": "Burnt Iron",
+   "hex": "#888084",
+   "src": "warhub"
+  },
+  {
+   "code": "H77",
+   "name": "Tire Black",
+   "hex": "#474A4E",
+   "src": "warhub"
+  },
+  {
+   "code": "H78",
+   "name": "Olive Drab (2)",
+   "hex": "#314836",
+   "src": "warhub"
+  },
+  {
+   "code": "H79",
+   "name": "Sandy Yellow (Dark Yellow)",
+   "hex": "#BF9D5A",
+   "src": "warhub"
+  },
+  {
+   "code": "H80",
+   "name": "Khaki Green",
+   "hex": "#004738",
+   "src": "warhub"
+  },
+  {
+   "code": "H81",
+   "name": "Khaki",
+   "hex": "#685932",
+   "src": "warhub"
+  },
+  {
+   "code": "H82",
+   "name": "Dark Gray (1)",
+   "hex": "#9F9F9B",
+   "src": "warhub"
+  },
+  {
+   "code": "H83",
+   "name": "Dark Gray (2)",
+   "hex": "#72706D",
+   "src": "warhub"
+  },
+  {
+   "code": "H84",
+   "name": "Mahogany",
+   "hex": "#3C3032",
+   "src": "warhub"
+  },
+  {
+   "code": "H85",
+   "name": "Sail Color",
+   "hex": "#C0B77F",
+   "src": "warhub"
+  },
+  {
+   "code": "H86",
+   "name": "Red Madder",
+   "hex": "#D80C18",
+   "src": "warhub"
+  },
+  {
+   "code": "H87",
+   "name": "Metallic Red",
+   "hex": "#A7394A",
+   "src": "warhub"
+  },
+  {
+   "code": "H88",
+   "name": "Metallic Blue",
+   "hex": "#004F99",
+   "src": "warhub"
+  },
+  {
+   "code": "H89",
+   "name": "Metallic Green",
+   "hex": "#00895D",
+   "src": "warhub"
+  },
+  {
+   "code": "H90",
+   "name": "Clear Red",
+   "hex": "#E60012",
+   "src": "warhub"
+  },
+  {
+   "code": "H91",
+   "name": "Clear Yellow",
+   "hex": "#FFD900",
+   "src": "warhub"
+  },
+  {
+   "code": "H92",
+   "name": "Clear Orange",
+   "hex": "#EB6100",
+   "src": "warhub"
+  },
+  {
+   "code": "H93",
+   "name": "Clear Blue",
+   "hex": "#00A0E9",
+   "src": "warhub"
+  },
+  {
+   "code": "H94",
+   "name": "Clear Green",
+   "hex": "#009944",
+   "src": "warhub"
+  },
+  {
+   "code": "H95",
+   "name": "Smoke Gray",
+   "hex": "#726254",
+   "src": "warhub"
+  },
+  {
+   "code": "H96",
+   "name": "Smoke Blue",
+   "hex": "#D3EDFB",
+   "src": "warhub"
+  },
+  {
+   "code": "H97",
+   "name": "Fluorescent Yellow",
+   "hex": "#FFF101",
+   "src": "warhub"
+  },
+  {
+   "code": "H98",
+   "name": "Fluorescent Orange",
+   "hex": "#EE2E22",
+   "src": "warhub"
+  },
+  {
+   "code": "H99",
+   "name": "Fluorescent Pink",
+   "hex": "#ED0372",
+   "src": "warhub"
+  },
+  {
+   "code": "H100",
+   "name": "Fluorescent Green",
+   "hex": "#00A54F",
+   "src": "warhub"
+  },
+  {
+   "code": "H101",
+   "name": "Fluorescent Red",
+   "hex": "#EE1D23",
+   "src": "warhub"
+  },
+  {
+   "code": "H110",
+   "name": "Semi-gloss Clear"
+  },
+  {
+   "code": "H151",
+   "name": "White Pearl",
+   "hex": "#EBEBE3",
+   "src": "warhub"
+  },
+  {
+   "code": "H301",
+   "name": "Gray FS36081",
+   "hex": "#17383B",
+   "src": "warhub"
+  },
+  {
+   "code": "H302",
+   "name": "Green FS34092",
+   "hex": "#3A5B58",
+   "src": "warhub"
+  },
+  {
+   "code": "H303",
+   "name": "Green FS34102",
+   "hex": "#295245",
+   "src": "warhub"
+  },
+  {
+   "code": "H304",
+   "name": "Olive Drab FS34087",
+   "hex": "#283A35",
+   "src": "warhub"
+  },
+  {
+   "code": "H305",
+   "name": "Gray FS36118",
+   "hex": "#275D58",
+   "src": "warhub"
+  },
+  {
+   "code": "H306",
+   "name": "Gray FS36270",
+   "hex": "#6E7173",
+   "src": "warhub"
+  },
+  {
+   "code": "H307",
+   "name": "Gray FS36320",
+   "hex": "#698890",
+   "src": "warhub"
+  },
+  {
+   "code": "H308",
+   "name": "Gray FS36375",
+   "hex": "#46A0A9",
+   "src": "warhub"
+  },
+  {
+   "code": "H309",
+   "name": "Green FS34079",
+   "hex": "#0D4440",
+   "src": "warhub"
+  },
+  {
+   "code": "H310",
+   "name": "Brown FS30219",
+   "hex": "#494B3C",
+   "src": "warhub"
+  },
+  {
+   "code": "H311",
+   "name": "Gray FS36622",
+   "hex": "#F8FBED",
+   "src": "warhub"
+  },
+  {
+   "code": "H312",
+   "name": "Green FS34227",
+   "hex": "#00804C",
+   "src": "warhub"
+  },
+  {
+   "code": "H313",
+   "name": "Yellow FS33531"
+  },
+  {
+   "code": "H314",
+   "name": "Blue FS35622",
+   "hex": "#E6F4F3",
+   "src": "warhub"
+  },
+  {
+   "code": "H315",
+   "name": "Gray FS16440",
+   "hex": "#AEC2AE",
+   "src": "warhub"
+  },
+  {
+   "code": "H316",
+   "name": "White FS17875",
+   "hex": "#FFFFFF",
+   "src": "warhub"
+  },
+  {
+   "code": "H317",
+   "name": "Gray FS36231",
+   "hex": "#3E5C54",
+   "src": "warhub"
+  },
+  {
+   "code": "H318",
+   "name": "Radome",
+   "hex": "#FFE174",
+   "src": "warhub"
+  },
+  {
+   "code": "H319",
+   "name": "Light Green",
+   "hex": "#004D40",
+   "src": "warhub"
+  },
+  {
+   "code": "H320",
+   "name": "Dark Green",
+   "hex": "#0A4038",
+   "src": "warhub"
+  },
+  {
+   "code": "H321",
+   "name": "Light Brown"
+  },
+  {
+   "code": "H322",
+   "name": "Phthalo Cyanine Blue",
+   "hex": "#1E2D56",
+   "src": "warhub"
+  },
+  {
+   "code": "H323",
+   "name": "Light Blue",
+   "hex": "#00A8EB",
+   "src": "warhub"
+  },
+  {
+   "code": "H324",
+   "name": "Light Gray",
+   "hex": "#8CB0A2",
+   "src": "warhub"
+  },
+  {
+   "code": "H325",
+   "name": "Gray FS26440",
+   "hex": "#AABBA4",
+   "src": "warhub"
+  },
+  {
+   "code": "H326",
+   "name": "Blue FS15044",
+   "hex": "#1F3134",
+   "src": "warhub"
+  },
+  {
+   "code": "H327",
+   "name": "Red FS11136",
+   "hex": "#A22327",
+   "src": "warhub"
+  },
+  {
+   "code": "H328",
+   "name": "Blue FS15050",
+   "hex": "#1E3042",
+   "src": "warhub"
+  },
+  {
+   "code": "H329",
+   "name": "Yellow FS13538",
+   "hex": "#F6A800",
+   "src": "warhub"
+  },
+  {
+   "code": "H330",
+   "name": "Dark Green BS381C/641",
+   "hex": "#193737",
+   "src": "warhub"
+  },
+  {
+   "code": "H331",
+   "name": "Dark Seagray BS381C/638",
+   "hex": "#0A3F43",
+   "src": "warhub"
+  },
+  {
+   "code": "H332",
+   "name": "Light Aircraft Gray BS381C/627",
+   "hex": "#5B918B",
+   "src": "warhub"
+  },
+  {
+   "code": "H333",
+   "name": "Extra Dark Seagray BS381C/640",
+   "hex": "#0C3E45",
+   "src": "warhub"
+  },
+  {
+   "code": "H334",
+   "name": "Barley Gray BS4800/18B21",
+   "hex": "#4D919A",
+   "src": "warhub"
+  },
+  {
+   "code": "H335",
+   "name": "Medium Seagray BS381C/637",
+   "hex": "#365D55",
+   "src": "warhub"
+  },
+  {
+   "code": "H336",
+   "name": "Hemp BS4800/10B21",
+   "hex": "#4D8452",
+   "src": "warhub"
+  },
+  {
+   "code": "H337",
+   "name": "Grayish Blue FS35237"
+  },
+  {
+   "code": "H338",
+   "name": "Light Gray FS36495",
+   "hex": "#BECFC4",
+   "src": "warhub"
+  },
+  {
+   "code": "H339",
+   "name": "Engine Gray FS16081",
+   "hex": "#18373A",
+   "src": "warhub"
+  },
+  {
+   "code": "H340",
+   "name": "Field Green FS34097",
+   "hex": "#074239",
+   "src": "warhub"
+  },
+  {
+   "code": "H341",
+   "name": "Mud",
+   "hex": "#543532",
+   "src": "warhub"
+  },
+  {
+   "code": "H342",
+   "name": "Oil",
+   "hex": "#4C4948",
+   "src": "warhub"
+  },
+  {
+   "code": "H343",
+   "name": "Soot",
+   "hex": "#000000",
+   "src": "warhub"
+  },
+  {
+   "code": "H345",
+   "name": "Rough Gray",
+   "hex": "#595757",
+   "src": "warhub"
+  },
+  {
+   "code": "H346",
+   "name": "Rough Sand",
+   "hex": "#BE8B5E",
+   "src": "warhub"
+  },
+  {
+   "code": "H367",
+   "name": "Carmine Red",
+   "hex": "#A82C29",
+   "src": "warhub"
+  },
+  {
+   "code": "H401",
+   "name": "Dark Gray",
+   "hex": "#113C41",
+   "src": "warhub"
+  },
+  {
+   "code": "H402",
+   "name": "Green Brown",
+   "hex": "#BF9D5A",
+   "src": "warhub"
+  },
+  {
+   "code": "H403",
+   "name": "Dark Yellow",
+   "hex": "#CBB047",
+   "src": "warhub"
+  },
+  {
+   "code": "H404",
+   "name": "Khaki Brown",
+   "hex": "#9F8237",
+   "src": "warhub"
+  },
+  {
+   "code": "H405",
+   "name": "Olive Green",
+   "hex": "#415D47",
+   "src": "warhub"
+  },
+  {
+   "code": "H406",
+   "name": "Chocolate Brown",
+   "hex": "#492F32",
+   "src": "warhub"
+  },
+  {
+   "code": "H413",
+   "name": "RLM04 Yellow",
+   "hex": "#F7AB00",
+   "src": "warhub"
+  },
+  {
+   "code": "H414",
+   "name": "RLM23 Red",
+   "hex": "#C8113D",
+   "src": "warhub"
+  },
+  {
+   "code": "H416",
+   "name": "RLM66 Black Gray",
+   "hex": "#1F1E1D",
+   "src": "warhub"
+  },
+  {
+   "code": "H417",
+   "name": "RLM76 Light Blue",
+   "hex": "#C6DEE4",
+   "src": "warhub"
+  },
+  {
+   "code": "H418",
+   "name": "RLM78 Light Blue",
+   "hex": "#78AEC6",
+   "src": "warhub"
+  },
+  {
+   "code": "H420",
+   "name": "RLM80 Olive Green",
+   "hex": "#4C5635",
+   "src": "warhub"
+  },
+  {
+   "code": "H421",
+   "name": "RLM81 Brown Violet",
+   "hex": "#4B5649",
+   "src": "warhub"
+  },
+  {
+   "code": "H422",
+   "name": "RLM82 Light Green",
+   "hex": "#407038",
+   "src": "warhub"
+  },
+  {
+   "code": "H423",
+   "name": "RLM83 Dark Green",
+   "hex": "#15614E",
+   "src": "warhub"
+  },
+  {
+   "code": "H451",
+   "name": "Chalky White",
+   "hex": "#FFFFFF",
+   "src": "warhub"
+  },
+  {
+   "code": "H452",
+   "name": "Soot Black",
+   "hex": "#000000",
+   "src": "warhub"
+  },
+  {
+   "code": "H453",
+   "name": "Rust Red",
+   "hex": "#C4641F",
+   "src": "warhub"
+  },
+  {
+   "code": "H455",
+   "name": "Cement Gray",
+   "hex": "#B1A991",
+   "src": "warhub"
+  },
+  {
+   "code": "H456",
+   "name": "Dust Brown",
+   "hex": "#6A4832",
+   "src": "warhub"
+  },
+  {
+   "code": "H457",
+   "name": "Earth Brown",
+   "hex": "#765730",
+   "src": "warhub"
+  },
+  {
+   "code": "H458",
+   "name": "Machine Gray",
+   "hex": "#484B44",
+   "src": "warhub"
+  },
+  {
+   "code": "H459",
+   "name": "Sand Yellow",
+   "hex": "#D6AE58",
+   "src": "warhub"
+  },
+  {
+   "code": "H460",
+   "name": "Red Brown (1)",
+   "hex": "#8C412B",
+   "src": "warhub"
+  },
+  {
+   "code": "H461",
+   "name": "Oxide Green",
+   "hex": "#E0F1EF",
+   "src": "warhub"
+  },
+  {
+   "code": "H462",
+   "name": "Black Brown",
+   "hex": "#4E3C33",
+   "src": "warhub"
+  },
+  {
+   "code": "H463",
+   "name": "Red Brown (2)",
+   "hex": "#7C422F",
+   "src": "warhub"
+  },
+  {
+   "code": "H464",
+   "name": "Chrome Green",
+   "hex": "#56673A",
+   "src": "warhub"
+  },
+  {
+   "code": "H465",
+   "name": "Cobalt Blue",
+   "hex": "#003559",
+   "src": "warhub"
+  },
+  {
+   "code": "H466",
+   "name": "Purple Red",
+   "hex": "#9B080A",
+   "src": "warhub"
+  },
+  {
+   "code": "H511",
+   "name": "Russian Green \"4BO\"",
+   "hex": "#4C5E35",
+   "src": "warhub"
+  },
+  {
+   "code": "H512",
+   "name": "Russian Green \"4BO\" 1947",
+   "hex": "#5D6136",
+   "src": "warhub"
+  },
+  {
+   "code": "H513",
+   "name": "Dark Gray \"Dunkel Grau\"",
+   "hex": "#3A4B59",
+   "src": "warhub"
+  },
+  {
+   "code": "H514",
+   "name": "Gray \"Grau\"",
+   "hex": "#496C78",
+   "src": "warhub"
+  },
+  {
+   "code": "H515",
+   "name": "Faded Gray \"Blassgrau\"",
+   "hex": "#55757D",
+   "src": "warhub"
+  }
+ ]
+}

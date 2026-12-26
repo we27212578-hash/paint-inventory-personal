@@ -1,0 +1,79 @@
+{
+ "brand": "Mr.Hobby",
+ "series": "Super Metallic",
+ "source": "WarHub/warhub-catalog（MIT 授權，社群整理）",
+ "source_note": "非原廠直接提供的檔案；名稱與色碼以瓶身為準。",
+ "retrieved": "2026-12-27",
+ "swatch_note": "色票是螢幕近似色，不是原廠公布的數值；沒有 hex 的項目表示找不到可靠資料或本身是透明的。",
+ "swatch_sources": {
+  "warhub": "WarHub/warhub-catalog（MIT；多數取自原廠色表與商品圖，其餘來自 miniature-paints）"
+ },
+ "items": [
+  {
+   "code": "SM08",
+   "name": "Plate Silver Next",
+   "hex": "#E8E7E7",
+   "src": "warhub"
+  },
+  {
+   "code": "SM201",
+   "name": "Super Fine Silver 2",
+   "hex": "#DBDADB",
+   "src": "warhub"
+  },
+  {
+   "code": "SM202",
+   "name": "Super Gold 2",
+   "hex": "#CFB16E",
+   "src": "warhub"
+  },
+  {
+   "code": "SM203",
+   "name": "Super Iron 2",
+   "hex": "#C4C3C3",
+   "src": "warhub"
+  },
+  {
+   "code": "SM204",
+   "name": "Super Stainless 2",
+   "hex": "#C9C9C8",
+   "src": "warhub"
+  },
+  {
+   "code": "SM205",
+   "name": "Super Titanium 2",
+   "hex": "#DEDADC",
+   "src": "warhub"
+  },
+  {
+   "code": "SM206",
+   "name": "Super Chrome Silver 2",
+   "hex": "#D7D6D7",
+   "src": "warhub"
+  },
+  {
+   "code": "SM207",
+   "name": "Super Rich Gold"
+  },
+  {
+   "code": "SM208",
+   "name": "Super Duralumin"
+  },
+  {
+   "code": "SM209",
+   "name": "Super Copper"
+  },
+  {
+   "code": "SM210",
+   "name": "Super Pink Gold"
+  },
+  {
+   "code": "SM211",
+   "name": "Super Red Gold"
+  },
+  {
+   "code": "SM212",
+   "name": "Super Matt Aluminum"
+  }
+ ]
+}

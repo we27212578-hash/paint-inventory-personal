@@ -1,0 +1,511 @@
+{
+ "brand": "Tamiya",
+ "series": "硝基 LP",
+ "source": "WarHub/warhub-catalog（MIT 授權，社群整理）",
+ "source_note": "非原廠直接提供的檔案；名稱與色碼以瓶身為準。",
+ "retrieved": "2026-12-27",
+ "swatch_note": "色票是螢幕近似色，不是原廠公布的數值；沒有 hex 的項目表示找不到可靠資料或本身是透明的。",
+ "swatch_sources": {
+  "warhub": "WarHub/warhub-catalog（MIT；多數取自原廠色表與商品圖，其餘來自 miniature-paints）"
+ },
+ "items": [
+  {
+   "code": "LP-1",
+   "name": "Black",
+   "hex": "#040000",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-2",
+   "name": "White",
+   "hex": "#FFFFFF",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-3",
+   "name": "Flat black",
+   "hex": "#040000",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-4",
+   "name": "Flat white",
+   "hex": "#FFFFFF",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-5",
+   "name": "Semi-gloss black",
+   "hex": "#040000",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-6",
+   "name": "Pure blue",
+   "hex": "#005BAC",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-7",
+   "name": "Pure red",
+   "hex": "#E70012",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-8",
+   "name": "Pure yellow",
+   "hex": "#FFF001",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-9",
+   "name": "Clear"
+  },
+  {
+   "code": "LP-10",
+   "name": "Lacquer thinner"
+  },
+  {
+   "code": "LP-11",
+   "name": "Silver",
+   "hex": "#DFDFDF",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-12",
+   "name": "IJN gray (Kure Arsenal)",
+   "hex": "#717B85",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-13",
+   "name": "IJN gray (Sasebo Arsenal)",
+   "hex": "#535760",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-14",
+   "name": "IJN gray (Maizuru Arsenal)",
+   "hex": "#7D8087",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-15",
+   "name": "IJN gray (Yokosuka Arsenal)",
+   "hex": "#646B75",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-16",
+   "name": "Wooden deck tan",
+   "hex": "#ACA184",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-17",
+   "name": "Linoleum deck brown",
+   "hex": "#564A3A",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-18",
+   "name": "Dull red",
+   "hex": "#7B4538",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-19",
+   "name": "Gun metal",
+   "hex": "#4D4E4D",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-20",
+   "name": "Light gun metal",
+   "hex": "#777776",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-21",
+   "name": "Italian red",
+   "hex": "#C63834",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-22",
+   "name": "Flat base"
+  },
+  {
+   "code": "LP-23",
+   "name": "Flat clear"
+  },
+  {
+   "code": "LP-24",
+   "name": "Semi-gloss clear"
+  },
+  {
+   "code": "LP-25",
+   "name": "Brown (JGSDF)",
+   "hex": "#715A3D",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-26",
+   "name": "Dark green (JGSDF)",
+   "hex": "#3D593F",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-27",
+   "name": "German gray",
+   "hex": "#415862",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-28",
+   "name": "Olive drab",
+   "hex": "#4D5641",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-29",
+   "name": "Olive drab 2",
+   "hex": "#47573E",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-30",
+   "name": "Light sand",
+   "hex": "#D1AB7C",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-31",
+   "name": "Dark green 2 (IJN)",
+   "hex": "#004234",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-32",
+   "name": "Light gray (IJN)",
+   "hex": "#C9D1C2",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-33",
+   "name": "Gray green (IJN)",
+   "hex": "#B9C4A6",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-34",
+   "name": "Light gray",
+   "hex": "#D0CCC0",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-35",
+   "name": "Insignia white",
+   "hex": "#DDDCD7",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-36",
+   "name": "Dark ghost gray",
+   "hex": "#80A1B0",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-37",
+   "name": "Light ghost gray",
+   "hex": "#98B4C0",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-38",
+   "name": "Flat aluminum",
+   "hex": "#DCDEDD",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-39",
+   "name": "Racing white",
+   "hex": "#FFFFFF",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-40",
+   "name": "Metallic black",
+   "hex": "#3F3B3A",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-41",
+   "name": "Mica blue",
+   "hex": "#01398E",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-42",
+   "name": "Mica red",
+   "hex": "#C8171D",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-43",
+   "name": "Pearl white",
+   "hex": "#FFFFFF",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-44",
+   "name": "Metallic orange",
+   "hex": "#EF7800",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-45",
+   "name": "Racing blue",
+   "hex": "#013B8F",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-46",
+   "name": "Pure metallic red",
+   "hex": "#DF0012",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-47",
+   "name": "Pearl blue",
+   "hex": "#013B8F",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-48",
+   "name": "Sparkling silver",
+   "hex": "#DEE0DF",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-49",
+   "name": "Pearl clear"
+  },
+  {
+   "code": "LP-50",
+   "name": "Bright red",
+   "hex": "#E50014",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-51",
+   "name": "Pure orange",
+   "hex": "#F18D01",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-52",
+   "name": "Clear red",
+   "hex": "#E40031",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-53",
+   "name": "Clear orange",
+   "hex": "#F08900",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-54",
+   "name": "Dark iron",
+   "hex": "#534334",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-55",
+   "name": "Dark yellow 2",
+   "hex": "#C9B44B",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-56",
+   "name": "Dark green 2",
+   "hex": "#5B8361",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-57",
+   "name": "Red brown 2",
+   "hex": "#4F3733",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-58",
+   "name": "NATO green",
+   "hex": "#295438",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-59",
+   "name": "NATO brown",
+   "hex": "#6A4A31",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-60",
+   "name": "NATO black",
+   "hex": "#000000",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-61",
+   "name": "Metallic gray",
+   "hex": "#727071",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-62",
+   "name": "Titanium gold",
+   "hex": "#DAC993",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-63",
+   "name": "Titanium silver",
+   "hex": "#DBDCCE",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-64",
+   "name": "Olive drab (JGSDF)",
+   "hex": "#295438",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-65",
+   "name": "Rubber black",
+   "hex": "#000000",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-66",
+   "name": "Flat flesh",
+   "hex": "#FACC8E",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-67",
+   "name": "Smoke",
+   "hex": "#C7C9C8",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-68",
+   "name": "Clear blue",
+   "hex": "#00A6EA",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-69",
+   "name": "Clear yellow",
+   "hex": "#FFE500",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-70",
+   "name": "Gloss aluminum",
+   "hex": "#DCDEDD",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-71",
+   "name": "Champagne gold",
+   "hex": "#D2C79A",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-72",
+   "name": "Mica silver",
+   "hex": "#D4D9DC",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-73",
+   "name": "Khaki",
+   "hex": "#9A8F33",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-74",
+   "name": "Flat earth",
+   "hex": "#99472F",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-75",
+   "name": "Buff",
+   "hex": "#CCA77B",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-76",
+   "name": "Yellow-brown (DAK 1941)",
+   "hex": "#B18150",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-77",
+   "name": "Light brown (DAK 1942)",
+   "hex": "#E5B36E",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-78",
+   "name": "Flat blue",
+   "hex": "#006A94",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-79",
+   "name": "Flat red",
+   "hex": "#E6001C",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-80",
+   "name": "Flat yellow",
+   "hex": "#FEE101",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-81",
+   "name": "Mixing blue",
+   "hex": "#202A67",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-82",
+   "name": "Mixing red",
+   "hex": "#C8113D",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-83",
+   "name": "Mixing yellow",
+   "hex": "#FED700",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-84",
+   "name": "Camouflage gray",
+   "hex": "#6F6F6F",
+   "src": "warhub"
+  },
+  {
+   "code": "LP-85",
+   "name": "Medium air gray",
+   "hex": "#848484",
+   "src": "warhub"
+  }
+ ]
+}

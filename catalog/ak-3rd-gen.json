@@ -4,878 +4,1320 @@
  "source": "AK Interactive 官方色表",
  "source_note": "一般系列 236 色、Air Series 120 色取自官方 PDF；AFV Series 80 色、Figure Series 40 色取自官方色表圖片（人工判讀）。AK11102–AK11129 另與官方網站商品列表核對。",
  "retrieved": "2026-11-17",
+ "swatch_note": "色票是螢幕近似色，不是原廠公布的數值；沒有 hex 的項目表示找不到可靠資料或本身是透明的。",
+ "swatch_sources": {
+  "warhub": "WarHub/warhub-catalog（MIT；多數取自原廠色表與商品圖，其餘來自 miniature-paints）",
+  "arcturus": "Arcturus5404/miniature-paints（MIT；Miniature Painter Pro 整理）",
+  "equiv": "PauloSalum/paint-equivalents（MIT；AK 官網商品圖的底色）"
+ },
  "items": [
   {
    "code": "AK11001",
-   "name": "White"
+   "name": "White",
+   "hex": "#FFFFFF",
+   "src": "arcturus"
   },
   {
    "code": "AK11002",
-   "name": "Offwhite"
+   "name": "Offwhite",
+   "hex": "#ECEBE6",
+   "src": "equiv"
   },
   {
    "code": "AK11003",
-   "name": "White Grey"
+   "name": "White Grey",
+   "hex": "#E5E5E5",
+   "src": "equiv"
   },
   {
    "code": "AK11004",
-   "name": "Ivory"
+   "name": "Ivory",
+   "hex": "#FFF9DF",
+   "src": "equiv"
   },
   {
    "code": "AK11005",
-   "name": "Greenish White"
+   "name": "Greenish White",
+   "hex": "#E1EBD3",
+   "src": "equiv"
   },
   {
    "code": "AK11006",
-   "name": "Silver Grey"
+   "name": "Silver Grey",
+   "hex": "#D4D1C0",
+   "src": "equiv"
   },
   {
    "code": "AK11007",
-   "name": "Rock Grey"
+   "name": "Rock Grey",
+   "hex": "#B1ADA1",
+   "src": "equiv"
   },
   {
    "code": "AK11008",
-   "name": "Grimy Grey"
+   "name": "Grimy Grey",
+   "hex": "#D9C5AC",
+   "src": "equiv"
   },
   {
    "code": "AK11009",
-   "name": "Warm Grey"
+   "name": "Warm Grey",
+   "hex": "#9D9389",
+   "src": "equiv"
   },
   {
    "code": "AK11010",
-   "name": "Medium Grey"
+   "name": "Medium Grey",
+   "hex": "#BFC8C5",
+   "src": "equiv"
   },
   {
    "code": "AK11011",
-   "name": "Blue Grey"
+   "name": "Blue Grey",
+   "hex": "#C7D0CF",
+   "src": "equiv"
   },
   {
    "code": "AK11012",
-   "name": "Sky Grey"
+   "name": "Sky Grey",
+   "hex": "#CCCBC7",
+   "src": "equiv"
   },
   {
    "code": "AK11013",
-   "name": "Pale Grey"
+   "name": "Pale Grey",
+   "hex": "#BABFC2",
+   "src": "equiv"
   },
   {
    "code": "AK11014",
-   "name": "Medium Sea Grey"
+   "name": "Medium Sea Grey",
+   "hex": "#8D9183",
+   "src": "equiv"
   },
   {
    "code": "AK11015",
-   "name": "Dark Sea Grey"
+   "name": "Dark Sea Grey",
+   "hex": "#7C7B79",
+   "src": "equiv"
   },
   {
    "code": "AK11016",
-   "name": "Grey-Green"
+   "name": "Grey-Green",
+   "hex": "#787765",
+   "src": "equiv"
   },
   {
    "code": "AK11017",
-   "name": "Reddish Grey"
+   "name": "Reddish Grey",
+   "hex": "#635C54",
+   "src": "equiv"
   },
   {
    "code": "AK11018",
-   "name": "Neutral Grey"
+   "name": "Neutral Grey",
+   "hex": "#676767",
+   "src": "equiv"
   },
   {
    "code": "AK11019",
-   "name": "Graphite"
+   "name": "Graphite",
+   "hex": "#676B6A",
+   "src": "equiv"
   },
   {
    "code": "AK11020",
-   "name": "English Grey"
+   "name": "English Grey",
+   "hex": "#61696C",
+   "src": "equiv"
   },
   {
    "code": "AK11021",
-   "name": "Basalt Grey"
+   "name": "Basalt Grey",
+   "hex": "#535B5E",
+   "src": "equiv"
   },
   {
    "code": "AK11022",
-   "name": "Dark Grey"
+   "name": "Dark Grey",
+   "hex": "#3D4144",
+   "src": "equiv"
   },
   {
    "code": "AK11023",
-   "name": "Lead Grey"
+   "name": "Lead Grey",
+   "hex": "#2E3235",
+   "src": "equiv"
   },
   {
    "code": "AK11024",
-   "name": "Ash Grey"
+   "name": "Ash Grey",
+   "hex": "#3A3E41",
+   "src": "equiv"
   },
   {
    "code": "AK11025",
-   "name": "German Grey"
+   "name": "German Grey",
+   "hex": "#272727",
+   "src": "equiv"
   },
   {
    "code": "AK11026",
-   "name": "Tenebrous Grey"
+   "name": "Tenebrous Grey",
+   "hex": "#1E2225",
+   "src": "equiv"
   },
   {
    "code": "AK11027",
-   "name": "Rubber Black"
+   "name": "Rubber Black",
+   "hex": "#1D1D1B",
+   "src": "equiv"
   },
   {
    "code": "AK11028",
-   "name": "Smoke Black"
+   "name": "Smoke Black",
+   "hex": "#1C1D17",
+   "src": "equiv"
   },
   {
    "code": "AK11029",
-   "name": "Black"
+   "name": "Black",
+   "hex": "#010302",
+   "src": "equiv"
   },
   {
    "code": "AK11030",
-   "name": "Beige"
+   "name": "Beige",
+   "hex": "#E4C78F",
+   "src": "equiv"
   },
   {
    "code": "AK11031",
-   "name": "Buff"
+   "name": "Buff",
+   "hex": "#CEB072",
+   "src": "equiv"
   },
   {
    "code": "AK11032",
-   "name": "Pale Sand"
+   "name": "Pale Sand",
+   "hex": "#EDD9B4",
+   "src": "equiv"
   },
   {
    "code": "AK11033",
-   "name": "Dark Sand"
+   "name": "Dark Sand",
+   "hex": "#C0A472",
+   "src": "equiv"
   },
   {
    "code": "AK11034",
-   "name": "Medium Sand"
+   "name": "Medium Sand",
+   "hex": "#A68041",
+   "src": "equiv"
   },
   {
    "code": "AK11035",
-   "name": "Sand Yellow"
+   "name": "Sand Yellow",
+   "hex": "#E5BC6D",
+   "src": "equiv"
   },
   {
    "code": "AK11036",
-   "name": "Ice Yellow"
+   "name": "Ice Yellow",
+   "hex": "#FFF1B8",
+   "src": "equiv"
   },
   {
    "code": "AK11037",
-   "name": "Pastel Yellow"
+   "name": "Pastel Yellow",
+   "hex": "#F3E396",
+   "src": "equiv"
   },
   {
    "code": "AK11038",
-   "name": "Pale Yellow"
+   "name": "Pale Yellow",
+   "hex": "#FCDC89",
+   "src": "equiv"
   },
   {
    "code": "AK11039",
-   "name": "Purulent Yellow"
+   "name": "Purulent Yellow",
+   "hex": "#D3C471",
+   "src": "equiv"
   },
   {
    "code": "AK11040",
-   "name": "Sahara Yellow"
+   "name": "Sahara Yellow",
+   "hex": "#B38643",
+   "src": "equiv"
   },
   {
    "code": "AK11041",
-   "name": "Golden Yellow"
+   "name": "Golden Yellow",
+   "hex": "#F8B55A",
+   "src": "equiv"
   },
   {
    "code": "AK11042",
-   "name": "Volcanic Yellow"
+   "name": "Volcanic Yellow",
+   "hex": "#F7A40A",
+   "src": "equiv"
   },
   {
    "code": "AK11043",
-   "name": "Dirty Yellow"
+   "name": "Dirty Yellow",
+   "hex": "#F6A323",
+   "src": "equiv"
   },
   {
    "code": "AK11044",
-   "name": "Yellow"
+   "name": "Yellow",
+   "hex": "#FCC11F",
+   "src": "equiv"
   },
   {
    "code": "AK11045",
-   "name": "Deep Yellow"
+   "name": "Deep Yellow",
+   "hex": "#FDC703",
+   "src": "equiv"
   },
   {
    "code": "AK11046",
-   "name": "Radiant Yellow"
+   "name": "Radiant Yellow",
+   "hex": "#FFD62E",
+   "src": "equiv"
   },
   {
    "code": "AK11047",
-   "name": "Lemon Yellow"
+   "name": "Lemon Yellow",
+   "hex": "#F4E100",
+   "src": "equiv"
   },
   {
    "code": "AK11048",
-   "name": "Laser Yellow"
+   "name": "Laser Yellow",
+   "hex": "#E6E45D",
+   "src": "equiv"
   },
   {
    "code": "AK11049",
-   "name": "Fluorescent Yellow"
+   "name": "Fluorescent Yellow",
+   "hex": "#F3E601",
+   "src": "equiv"
   },
   {
    "code": "AK11050",
-   "name": "Light Flesh"
+   "name": "Light Flesh",
+   "hex": "#FBE6D5",
+   "src": "equiv"
   },
   {
    "code": "AK11051",
-   "name": "Luminous Flesh"
+   "name": "Luminous Flesh",
+   "hex": "#F5D1AF",
+   "src": "equiv"
   },
   {
    "code": "AK11052",
-   "name": "Basic Skin Tone"
+   "name": "Basic Skin Tone",
+   "hex": "#FACCAB",
+   "src": "equiv"
   },
   {
    "code": "AK11053",
-   "name": "Radiant Flesh"
+   "name": "Radiant Flesh",
+   "hex": "#EFB77E",
+   "src": "equiv"
   },
   {
    "code": "AK11054",
-   "name": "Medium Flesh Tone"
+   "name": "Medium Flesh Tone",
+   "hex": "#BF8249",
+   "src": "equiv"
   },
   {
    "code": "AK11055",
-   "name": "Sunny Skin Tone"
+   "name": "Sunny Skin Tone",
+   "hex": "#EDAA75",
+   "src": "equiv"
   },
   {
    "code": "AK11056",
-   "name": "Dark Flesh"
+   "name": "Dark Flesh",
+   "hex": "#D99A4A",
+   "src": "equiv"
   },
   {
    "code": "AK11057",
-   "name": "Vampiric Flesh"
+   "name": "Vampiric Flesh",
+   "hex": "#C2B193",
+   "src": "equiv"
   },
   {
    "code": "AK11058",
-   "name": "Decomposed Flesh"
+   "name": "Decomposed Flesh",
+   "hex": "#B4996C",
+   "src": "equiv"
   },
   {
    "code": "AK11059",
-   "name": "Pastel Pink"
+   "name": "Pastel Pink",
+   "hex": "#F9CAC2",
+   "src": "equiv"
   },
   {
    "code": "AK11060",
-   "name": "Sickly Pink"
+   "name": "Sickly Pink",
+   "hex": "#F4A5A8",
+   "src": "equiv"
   },
   {
    "code": "AK11061",
-   "name": "Salmon"
+   "name": "Salmon",
+   "hex": "#F0A389",
+   "src": "equiv"
   },
   {
    "code": "AK11062",
-   "name": "Old Rose"
+   "name": "Old Rose",
+   "hex": "#C4868B",
+   "src": "equiv"
   },
   {
    "code": "AK11063",
-   "name": "Brown Rose"
+   "name": "Brown Rose",
+   "hex": "#9D6C68",
+   "src": "equiv"
   },
   {
    "code": "AK11064",
-   "name": "Beige Red"
+   "name": "Beige Red",
+   "hex": "#B06F5D",
+   "src": "equiv"
   },
   {
    "code": "AK11065",
-   "name": "Intense Pink"
+   "name": "Intense Pink",
+   "hex": "#CC639E",
+   "src": "equiv"
   },
   {
    "code": "AK11066",
-   "name": "Laser Magenta"
+   "name": "Laser Magenta",
+   "hex": "#72113A",
+   "src": "equiv"
   },
   {
    "code": "AK11067",
-   "name": "Magenta"
+   "name": "Magenta",
+   "hex": "#9D1749",
+   "src": "equiv"
   },
   {
    "code": "AK11068",
-   "name": "Fluorescent Magenta"
+   "name": "Fluorescent Magenta",
+   "hex": "#E72267",
+   "src": "equiv"
   },
   {
    "code": "AK11069",
-   "name": "Pastel Violet"
+   "name": "Pastel Violet",
+   "hex": "#D6C8DF",
+   "src": "equiv"
   },
   {
    "code": "AK11070",
-   "name": "Blue Violet"
+   "name": "Blue Violet",
+   "hex": "#545595",
+   "src": "equiv"
   },
   {
    "code": "AK11071",
-   "name": "Lilac"
+   "name": "Lilac",
+   "hex": "#4B66AB",
+   "src": "equiv"
   },
   {
    "code": "AK11072",
-   "name": "Deep Violet"
+   "name": "Deep Violet",
+   "hex": "#5A3D8D",
+   "src": "equiv"
   },
   {
    "code": "AK11073",
-   "name": "Purple"
+   "name": "Purple",
+   "hex": "#513851",
+   "src": "arcturus"
   },
   {
    "code": "AK11074",
-   "name": "Deep Purple"
+   "name": "Deep Purple",
+   "hex": "#8C3C81",
+   "src": "equiv"
   },
   {
    "code": "AK11075",
-   "name": "Violet Red"
+   "name": "Violet Red",
+   "hex": "#531B36",
+   "src": "equiv"
   },
   {
    "code": "AK11076",
-   "name": "Pastel Peach"
+   "name": "Pastel Peach",
+   "hex": "#F2A571",
+   "src": "equiv"
   },
   {
    "code": "AK11077",
-   "name": "Light Orange"
+   "name": "Light Orange",
+   "hex": "#F18429",
+   "src": "equiv"
   },
   {
    "code": "AK11078",
-   "name": "Medium Orange"
+   "name": "Medium Orange",
+   "hex": "#EB5731",
+   "src": "equiv"
   },
   {
    "code": "AK11079",
-   "name": "Burn Orange"
+   "name": "Burn Orange",
+   "hex": "#C74126",
+   "src": "equiv"
   },
   {
    "code": "AK11080",
-   "name": "Deep Orange"
+   "name": "Deep Orange",
+   "hex": "#E95925",
+   "src": "equiv"
   },
   {
    "code": "AK11081",
-   "name": "Fluorescent Orange"
+   "name": "Fluorescent Orange",
+   "hex": "#EB601B",
+   "src": "equiv"
   },
   {
    "code": "AK11082",
-   "name": "Luminous Orange"
+   "name": "Luminous Orange",
+   "hex": "#F18918",
+   "src": "equiv"
   },
   {
    "code": "AK11083",
-   "name": "Dead Red"
+   "name": "Dead Red",
+   "hex": "#E94B4C",
+   "src": "equiv"
   },
   {
    "code": "AK11084",
-   "name": "Ruby"
+   "name": "Ruby",
+   "hex": "#BC3152",
+   "src": "equiv"
   },
   {
    "code": "AK11085",
-   "name": "Cadmium Red"
+   "name": "Cadmium Red",
+   "hex": "#EA5131",
+   "src": "equiv"
   },
   {
    "code": "AK11086",
-   "name": "Amaranth Red"
+   "name": "Amaranth Red",
+   "hex": "#CF4E27",
+   "src": "arcturus"
   },
   {
    "code": "AK11087",
-   "name": "Scarlet Red"
+   "name": "Scarlet Red",
+   "hex": "#D03B27",
+   "src": "arcturus"
   },
   {
    "code": "AK11088",
-   "name": "Deep Red"
+   "name": "Deep Red",
+   "hex": "#E3201A",
+   "src": "equiv"
   },
   {
    "code": "AK11089",
-   "name": "Blood Red"
+   "name": "Blood Red",
+   "hex": "#B51D1A",
+   "src": "equiv"
   },
   {
    "code": "AK11090",
-   "name": "Vermillion"
+   "name": "Vermillion",
+   "hex": "#AF2E19",
+   "src": "equiv"
   },
   {
    "code": "AK11091",
-   "name": "Carmine"
+   "name": "Carmine",
+   "hex": "#A7371F",
+   "src": "equiv"
   },
   {
    "code": "AK11092",
-   "name": "Matt Red"
+   "name": "Matt Red",
+   "hex": "#B5331B",
+   "src": "equiv"
   },
   {
    "code": "AK11093",
-   "name": "Brick Red"
+   "name": "Brick Red",
+   "hex": "#A12C25",
+   "src": "equiv"
   },
   {
    "code": "AK11094",
-   "name": "Bordeaux Red"
+   "name": "Bordeaux Red",
+   "hex": "#9B4143",
+   "src": "equiv"
   },
   {
    "code": "AK11095",
-   "name": "Dirty Red"
+   "name": "Dirty Red",
+   "hex": "#7F1A10",
+   "src": "equiv"
   },
   {
    "code": "AK11096",
-   "name": "Wine Red"
+   "name": "Wine Red",
+   "hex": "#68150F",
+   "src": "equiv"
   },
   {
    "code": "AK11097",
-   "name": "Burnt Red"
+   "name": "Burnt Red",
+   "hex": "#533125",
+   "src": "arcturus"
   },
   {
    "code": "AK11098",
-   "name": "Black Red"
+   "name": "Black Red",
+   "hex": "#42271E",
+   "src": "arcturus"
   },
   {
    "code": "AK11099",
-   "name": "Ocher Orange"
+   "name": "Ocher Orange",
+   "hex": "#E9A262",
+   "src": "equiv"
   },
   {
    "code": "AK11100",
-   "name": "Light Brown"
+   "name": "Light Brown",
+   "hex": "#B76734",
+   "src": "equiv"
   },
   {
    "code": "AK11101",
-   "name": "Orange Brown"
+   "name": "Orange Brown",
+   "hex": "#A4531B",
+   "src": "equiv"
   },
   {
    "code": "AK11102",
-   "name": "Deep Brown"
+   "name": "Deep Brown",
+   "hex": "#864B29",
+   "src": "equiv"
   },
   {
    "code": "AK11103",
-   "name": "Medium Rust"
+   "name": "Medium Rust",
+   "hex": "#9E4A2E",
+   "src": "equiv"
   },
   {
    "code": "AK11104",
-   "name": "Saddle Brown"
+   "name": "Saddle Brown",
+   "hex": "#7A4535",
+   "src": "equiv"
   },
   {
    "code": "AK11105",
-   "name": "Light Rust"
+   "name": "Light Rust",
+   "hex": "#C65722",
+   "src": "equiv"
   },
   {
    "code": "AK11106",
-   "name": "Mahogany Brown"
+   "name": "Mahogany Brown",
+   "hex": "#633212",
+   "src": "equiv"
   },
   {
    "code": "AK11107",
-   "name": "Dark Rust"
+   "name": "Dark Rust",
+   "hex": "#4C2915",
+   "src": "equiv"
   },
   {
    "code": "AK11108",
-   "name": "Hull Red"
+   "name": "Hull Red",
+   "hex": "#382312",
+   "src": "equiv"
   },
   {
    "code": "AK11109",
-   "name": "Dark Brown"
+   "name": "Dark Brown",
+   "hex": "#3E2A12",
+   "src": "equiv"
   },
   {
    "code": "AK11110",
-   "name": "Leather Brown"
+   "name": "Leather Brown",
+   "hex": "#382B1A",
+   "src": "equiv"
   },
   {
    "code": "AK11111",
-   "name": "Burnt Umber"
+   "name": "Burnt Umber",
+   "hex": "#262719",
+   "src": "equiv"
   },
   {
    "code": "AK11112",
-   "name": "Grim Brown"
+   "name": "Grim Brown",
+   "hex": "#1D1F12",
+   "src": "equiv"
   },
   {
    "code": "AK11113",
-   "name": "Chocolate (Chipping)"
+   "name": "Chocolate (Chipping)",
+   "hex": "#2D2319",
+   "src": "equiv"
   },
   {
    "code": "AK11114",
-   "name": "Deck Tan"
+   "name": "Deck Tan",
+   "hex": "#CDC5AE",
+   "src": "equiv"
   },
   {
    "code": "AK11115",
-   "name": "Light Earth"
+   "name": "Light Earth",
+   "hex": "#C6A47E",
+   "src": "equiv"
   },
   {
    "code": "AK11116",
-   "name": "Tan Yellow"
+   "name": "Tan Yellow",
+   "hex": "#C29252",
+   "src": "equiv"
   },
   {
    "code": "AK11117",
-   "name": "Golden Brown"
+   "name": "Golden Brown",
+   "hex": "#AC7612",
+   "src": "equiv"
   },
   {
    "code": "AK11118",
-   "name": "Ochre"
+   "name": "Ochre",
+   "hex": "#C38E42",
+   "src": "equiv"
   },
   {
    "code": "AK11119",
-   "name": "Cork"
+   "name": "Cork",
+   "hex": "#8E6949",
+   "src": "arcturus"
   },
   {
    "code": "AK11120",
-   "name": "Mud Brown"
+   "name": "Mud Brown",
+   "hex": "#624229",
+   "src": "equiv"
   },
   {
    "code": "AK11121",
-   "name": "Tan Earth"
+   "name": "Tan Earth",
+   "hex": "#7D5C31",
+   "src": "equiv"
   },
   {
    "code": "AK11122",
-   "name": "Green Ochre"
+   "name": "Green Ochre",
+   "hex": "#8C6E3C",
+   "src": "equiv"
   },
   {
    "code": "AK11123",
-   "name": "Japanese Brown"
+   "name": "Japanese Brown",
+   "hex": "#8B6119",
+   "src": "equiv"
   },
   {
    "code": "AK11124",
-   "name": "Middle Stone"
+   "name": "Middle Stone",
+   "hex": "#8B713E",
+   "src": "equiv"
   },
   {
    "code": "AK11125",
-   "name": "Grey-Brown"
+   "name": "Grey-Brown",
+   "hex": "#5B4935",
+   "src": "equiv"
   },
   {
    "code": "AK11126",
-   "name": "Green-Brown"
+   "name": "Green-Brown",
+   "hex": "#705A21",
+   "src": "equiv"
   },
   {
    "code": "AK11127",
-   "name": "British Khaki"
+   "name": "British Khaki",
+   "hex": "#66491D",
+   "src": "equiv"
   },
   {
    "code": "AK11128",
-   "name": "Luminous Green"
+   "name": "Luminous Green",
+   "hex": "#D7D533",
+   "src": "equiv"
   },
   {
    "code": "AK11129",
-   "name": "Fluorescent Green"
+   "name": "Fluorescent Green",
+   "hex": "#5BB02F",
+   "src": "equiv"
   },
   {
    "code": "AK11130",
-   "name": "Pistachio"
+   "name": "Pistachio",
+   "hex": "#BFC443",
+   "src": "equiv"
   },
   {
    "code": "AK11131",
-   "name": "Pastel Green"
+   "name": "Pastel Green",
+   "hex": "#A3D2C0",
+   "src": "equiv"
   },
   {
    "code": "AK11132",
-   "name": "Green Grey"
+   "name": "Green Grey",
+   "hex": "#D3D5BD",
+   "src": "equiv"
   },
   {
    "code": "AK11133",
-   "name": "Dark Green Grey"
+   "name": "Dark Green Grey",
+   "hex": "#2C4944",
+   "src": "equiv"
   },
   {
    "code": "AK11134",
-   "name": "Green Sky"
+   "name": "Green Sky",
+   "hex": "#88AF76",
+   "src": "equiv"
   },
   {
    "code": "AK11135",
-   "name": "Faded Green"
+   "name": "Faded Green",
+   "hex": "#6D775F",
+   "src": "equiv"
   },
   {
    "code": "AK11136",
-   "name": "Frog Green"
+   "name": "Frog Green",
+   "hex": "#7F942D",
+   "src": "equiv"
   },
   {
    "code": "AK11137",
-   "name": "Lime Green"
+   "name": "Lime Green",
+   "hex": "#83A22A",
+   "src": "equiv"
   },
   {
    "code": "AK11138",
-   "name": "Interior Yellow Green"
+   "name": "Interior Yellow Green",
+   "hex": "#C0AA06",
+   "src": "equiv"
   },
   {
    "code": "AK11139",
-   "name": "Golden Olive"
+   "name": "Golden Olive",
+   "hex": "#788128",
+   "src": "equiv"
   },
   {
    "code": "AK11140",
-   "name": "Grass Green"
+   "name": "Grass Green",
+   "hex": "#63842D",
+   "src": "equiv"
   },
   {
    "code": "AK11141",
-   "name": "Light Green"
+   "name": "Light Green",
+   "hex": "#509032",
+   "src": "equiv"
   },
   {
    "code": "AK11142",
-   "name": "Deep Green"
+   "name": "Deep Green",
+   "hex": "#04622D",
+   "src": "equiv"
   },
   {
    "code": "AK11143",
-   "name": "Mint Green"
+   "name": "Mint Green",
+   "hex": "#008B6E",
+   "src": "equiv"
   },
   {
    "code": "AK11144",
-   "name": "Emerald"
+   "name": "Emerald",
+   "hex": "#006452",
+   "src": "equiv"
   },
   {
    "code": "AK11145",
-   "name": "Lizard Green"
+   "name": "Lizard Green",
+   "hex": "#11613E",
+   "src": "equiv"
   },
   {
    "code": "AK11146",
-   "name": "Dark Green"
+   "name": "Dark Green",
+   "hex": "#1E522C",
+   "src": "equiv"
   },
   {
    "code": "AK11147",
-   "name": "Olive Green"
+   "name": "Olive Green",
+   "hex": "#4D6124",
+   "src": "equiv"
   },
   {
    "code": "AK11148",
-   "name": "Medium Olive Green"
+   "name": "Medium Olive Green",
+   "hex": "#435434",
+   "src": "equiv"
   },
   {
    "code": "AK11149",
-   "name": "Intermediate Green"
+   "name": "Intermediate Green",
+   "hex": "#4A6144",
+   "src": "equiv"
   },
   {
    "code": "AK11150",
-   "name": "Gunship Green"
+   "name": "Gunship Green",
+   "hex": "#43503F",
+   "src": "equiv"
   },
   {
    "code": "AK11151",
-   "name": "Brownish Green"
+   "name": "Brownish Green",
+   "hex": "#564E27",
+   "src": "equiv"
   },
   {
    "code": "AK11152",
-   "name": "Alga Green"
+   "name": "Alga Green",
+   "hex": "#495A30",
+   "src": "equiv"
   },
   {
    "code": "AK11153",
-   "name": "Extra Dark Green"
+   "name": "Extra Dark Green",
+   "hex": "#243024",
+   "src": "equiv"
   },
   {
    "code": "AK11154",
-   "name": "German Field Grey"
+   "name": "German Field Grey",
+   "hex": "#474433",
+   "src": "equiv"
   },
   {
    "code": "AK11155",
-   "name": "Command Green"
+   "name": "Command Green",
+   "hex": "#39341E",
+   "src": "equiv"
   },
   {
    "code": "AK11156",
-   "name": "Camouflage Green"
+   "name": "Camouflage Green",
+   "hex": "#4E472D",
+   "src": "equiv"
   },
   {
    "code": "AK11157",
-   "name": "US Dark Green"
+   "name": "US Dark Green",
+   "hex": "#38331F",
+   "src": "equiv"
   },
   {
    "code": "AK11158",
-   "name": "Reflective Green"
+   "name": "Reflective Green",
+   "hex": "#36311B",
+   "src": "equiv"
   },
   {
    "code": "AK11159",
-   "name": "Russian Green"
+   "name": "Russian Green",
+   "hex": "#302D24",
+   "src": "equiv"
   },
   {
    "code": "AK11160",
-   "name": "Black Green"
+   "name": "Black Green",
+   "hex": "#27302D",
+   "src": "equiv"
   },
   {
    "code": "AK11161",
-   "name": "Pale Blue"
+   "name": "Pale Blue",
+   "hex": "#A9BCBA",
+   "src": "equiv"
   },
   {
    "code": "AK11162",
-   "name": "Spectrum Blue"
+   "name": "Spectrum Blue",
+   "hex": "#8AA9AC",
+   "src": "equiv"
   },
   {
    "code": "AK11163",
-   "name": "Intermediate Blue"
+   "name": "Intermediate Blue",
+   "hex": "#5B666C",
+   "src": "equiv"
   },
   {
    "code": "AK11164",
-   "name": "Dark Blue-Grey"
+   "name": "Dark Blue-Grey",
+   "hex": "#46585A",
+   "src": "equiv"
   },
   {
    "code": "AK11165",
-   "name": "Grey-Blue"
+   "name": "Grey-Blue",
+   "hex": "#505B61",
+   "src": "equiv"
   },
   {
    "code": "AK11166",
-   "name": "French Blue"
+   "name": "French Blue",
+   "hex": "#434D4F",
+   "src": "equiv"
   },
   {
    "code": "AK11167",
-   "name": "Anthracite Grey"
+   "name": "Anthracite Grey",
+   "hex": "#293A41",
+   "src": "equiv"
   },
   {
    "code": "AK11168",
-   "name": "Pastel Blue"
+   "name": "Pastel Blue",
+   "hex": "#B8E0EA",
+   "src": "equiv"
   },
   {
    "code": "AK11169",
-   "name": "Blue Green"
+   "name": "Blue Green",
+   "hex": "#038F8E",
+   "src": "equiv"
   },
   {
    "code": "AK11170",
-   "name": "Aquatic Turquoise"
+   "name": "Aquatic Turquoise",
+   "hex": "#00666B",
+   "src": "equiv"
   },
   {
    "code": "AK11171",
-   "name": "Turquoise"
+   "name": "Turquoise",
+   "hex": "#01565B",
+   "src": "equiv"
   },
   {
    "code": "AK11172",
-   "name": "Archaic Turquoise"
+   "name": "Archaic Turquoise",
+   "hex": "#026373",
+   "src": "equiv"
   },
   {
    "code": "AK11173",
-   "name": "Ocean Blue"
+   "name": "Ocean Blue",
+   "hex": "#123B3D",
+   "src": "equiv"
   },
   {
    "code": "AK11174",
-   "name": "Snow Blue"
+   "name": "Snow Blue",
+   "hex": "#B3CBCF",
+   "src": "equiv"
   },
   {
    "code": "AK11175",
-   "name": "Sky Blue"
+   "name": "Sky Blue",
+   "hex": "#97CFEA",
+   "src": "equiv"
   },
   {
    "code": "AK11176",
-   "name": "Deep Sky Blue"
+   "name": "Deep Sky Blue",
+   "hex": "#4EC2F1",
+   "src": "equiv"
   },
   {
    "code": "AK11177",
-   "name": "Ducat Blue"
+   "name": "Ducat Blue",
+   "hex": "#0F97D1",
+   "src": "equiv"
   },
   {
    "code": "AK11178",
-   "name": "Fluorescent Blue"
+   "name": "Fluorescent Blue",
+   "hex": "#233985",
+   "src": "equiv"
   },
   {
    "code": "AK11179",
-   "name": "Ultramarine"
+   "name": "Ultramarine",
+   "hex": "#104392",
+   "src": "equiv"
   },
   {
    "code": "AK11180",
-   "name": "Imperial Blue"
+   "name": "Imperial Blue",
+   "hex": "#252958",
+   "src": "equiv"
   },
   {
    "code": "AK11181",
-   "name": "Dark Blue"
+   "name": "Dark Blue",
+   "hex": "#263368",
+   "src": "equiv"
   },
   {
    "code": "AK11182",
-   "name": "Deep Blue"
+   "name": "Deep Blue",
+   "hex": "#233972",
+   "src": "equiv"
   },
   {
    "code": "AK11183",
-   "name": "Amethyst Blue"
+   "name": "Amethyst Blue",
+   "hex": "#212443",
+   "src": "equiv"
   },
   {
    "code": "AK11184",
-   "name": "Medium Blue"
+   "name": "Medium Blue",
+   "hex": "#144071",
+   "src": "equiv"
   },
   {
    "code": "AK11185",
-   "name": "Star Blue"
+   "name": "Star Blue",
+   "hex": "#004A87",
+   "src": "equiv"
   },
   {
    "code": "AK11186",
-   "name": "Light Prussian Blue"
+   "name": "Light Prussian Blue",
+   "hex": "#173442",
+   "src": "equiv"
   },
   {
    "code": "AK11187",
-   "name": "Strong Dark Blue"
+   "name": "Strong Dark Blue",
+   "hex": "#102030",
+   "src": "equiv"
   },
   {
    "code": "AK11188",
-   "name": "Oxford"
+   "name": "Oxford",
+   "hex": "#12192C",
+   "src": "equiv"
   },
   {
    "code": "AK11189",
-   "name": "Dark Prussian Blue"
+   "name": "Dark Prussian Blue",
+   "hex": "#0A202E",
+   "src": "equiv"
   },
   {
    "code": "AK11190",
-   "name": "Dark Sea Blue"
+   "name": "Dark Sea Blue",
+   "hex": "#0B1C16",
+   "src": "equiv"
   },
   {
    "code": "AK11191",
-   "name": "Gold"
+   "name": "Gold",
+   "hex": "#9E6806",
+   "src": "arcturus"
   },
   {
    "code": "AK11192",
-   "name": "Old Gold"
+   "name": "Old Gold",
+   "hex": "#B89402",
+   "src": "arcturus"
   },
   {
    "code": "AK11193",
-   "name": "Rusty Gold"
+   "name": "Rusty Gold",
+   "hex": "#734B03",
+   "src": "arcturus"
   },
   {
    "code": "AK11194",
-   "name": "Brass"
+   "name": "Brass",
+   "hex": "#A55D09",
+   "src": "arcturus"
   },
   {
    "code": "AK11195",
-   "name": "Rusty Brass"
+   "name": "Rusty Brass",
+   "hex": "#A04D0B",
+   "src": "arcturus"
   },
   {
    "code": "AK11196",
-   "name": "Bronze"
+   "name": "Bronze",
+   "hex": "#7F5405",
+   "src": "arcturus"
   },
   {
    "code": "AK11197",
-   "name": "Copper"
+   "name": "Copper",
+   "hex": "#BD500B",
+   "src": "arcturus"
   },
   {
    "code": "AK11198",
-   "name": "Burnt Tin"
+   "name": "Burnt Tin",
+   "hex": "#331702",
+   "src": "arcturus"
   },
   {
    "code": "AK11199",
-   "name": "Metallic Blue"
+   "name": "Metallic Blue",
+   "hex": "#829C99",
+   "src": "arcturus"
   },
   {
    "code": "AK11200",
-   "name": "Astral Beryllium"
+   "name": "Astral Beryllium",
+   "hex": "#799E8D",
+   "src": "arcturus"
   },
   {
    "code": "AK11201",
-   "name": "Cobalt Blue"
+   "name": "Cobalt Blue",
+   "hex": "#012136",
+   "src": "arcturus"
   },
   {
    "code": "AK11202",
-   "name": "Anodized Violet"
+   "name": "Anodized Violet",
+   "hex": "#9D8696",
+   "src": "arcturus"
   },
   {
    "code": "AK11203",
-   "name": "Foundry Red"
+   "name": "Foundry Red",
+   "hex": "#C53733",
+   "src": "arcturus"
   },
   {
    "code": "AK11204",
-   "name": "Emerald Metallic Green"
+   "name": "Emerald Metallic Green",
+   "hex": "#21753A",
+   "src": "arcturus"
   },
   {
    "code": "AK11205",
-   "name": "Metallic Green"
+   "name": "Metallic Green",
+   "hex": "#84A694",
+   "src": "arcturus"
   },
   {
    "code": "AK11206",
-   "name": "Pearl"
+   "name": "Pearl",
+   "hex": "#F5EFD5",
+   "src": "arcturus"
   },
   {
    "code": "AK11207",
-   "name": "Aluminium"
+   "name": "Aluminium",
+   "hex": "#AFAFAF",
+   "src": "arcturus"
   },
   {
    "code": "AK11208",
-   "name": "Dark Aluminium"
+   "name": "Dark Aluminium",
+   "hex": "#787878",
+   "src": "arcturus"
   },
   {
    "code": "AK11209",
-   "name": "Silver"
+   "name": "Silver",
+   "hex": "#A0AAAC",
+   "src": "arcturus"
   },
   {
    "code": "AK11210",
-   "name": "Natural Steel"
+   "name": "Natural Steel",
+   "hex": "#A7A6A1",
+   "src": "arcturus"
   },
   {
    "code": "AK11211",
-   "name": "Oily Steel"
+   "name": "Oily Steel",
+   "hex": "#A7A491",
+   "src": "arcturus"
   },
   {
    "code": "AK11212",
-   "name": "Gun Metal"
+   "name": "Gun Metal",
+   "hex": "#4E4E4C",
+   "src": "arcturus"
   },
   {
    "code": "AK11213",
-   "name": "Clear Red"
+   "name": "Clear Red",
+   "hex": "#C61215",
+   "src": "arcturus"
   },
   {
    "code": "AK11214",
-   "name": "Clear Blue"
+   "name": "Clear Blue",
+   "hex": "#0D265C",
+   "src": "arcturus"
   },
   {
    "code": "AK11215",
-   "name": "Clear Smoke"
+   "name": "Clear Smoke",
+   "hex": "#734C21",
+   "src": "arcturus"
   },
   {
    "code": "AK11216",
-   "name": "Clear Green"
+   "name": "Clear Green",
+   "hex": "#029837",
+   "src": "arcturus"
   },
   {
    "code": "AK11217",
-   "name": "Clear Yellow"
+   "name": "Clear Yellow",
+   "hex": "#F49401",
+   "src": "arcturus"
   },
   {
    "code": "AK11218",
-   "name": "Clear Orange"
+   "name": "Clear Orange",
+   "hex": "#EB5D0B",
+   "src": "arcturus"
   },
   {
    "code": "AK11231",
@@ -899,1255 +1341,1761 @@
   },
   {
    "code": "AK11260",
-   "name": "Blood Effect"
+   "name": "Blood Effect",
+   "hex": "#403129",
+   "src": "warhub"
   },
   {
    "code": "AK11261",
-   "name": "Viscera Effect"
+   "name": "Viscera Effect",
+   "hex": "#B73527",
+   "src": "warhub"
   },
   {
    "code": "AK11262",
-   "name": "Chipping Effect"
+   "name": "Chipping Effect",
+   "hex": "#272A25",
+   "src": "warhub"
   },
   {
    "code": "AK11270",
-   "name": "Black Purple"
+   "name": "Black Purple",
+   "hex": "#1F152C",
+   "src": "arcturus"
   },
   {
    "code": "AK11271",
-   "name": "King Purple"
+   "name": "King Purple",
+   "hex": "#1E1F3C",
+   "src": "arcturus"
   },
   {
    "code": "AK11272",
-   "name": "Dragon Blood"
+   "name": "Dragon Blood",
+   "hex": "#361835",
+   "src": "arcturus"
   },
   {
    "code": "AK11273",
-   "name": "Cold Green"
+   "name": "Cold Green",
+   "hex": "#12312F",
+   "src": "arcturus"
   },
   {
    "code": "AK11274",
-   "name": "Greenskin Punch"
+   "name": "Greenskin Punch",
+   "hex": "#173E26",
+   "src": "arcturus"
   },
   {
    "code": "AK11275",
-   "name": "Slime Green"
+   "name": "Slime Green",
+   "hex": "#75A045",
+   "src": "arcturus"
   },
   {
    "code": "AK11276",
-   "name": "Afro Shadow"
+   "name": "Afro Shadow",
+   "hex": "#24161B",
+   "src": "arcturus"
   },
   {
    "code": "AK11277",
-   "name": "Redskin Shadow"
+   "name": "Redskin Shadow",
+   "hex": "#321C12",
+   "src": "arcturus"
   },
   {
    "code": "AK11278",
-   "name": "Beast Brown"
+   "name": "Beast Brown",
+   "hex": "#643121",
+   "src": "arcturus"
   },
   {
    "code": "AK11279",
-   "name": "Sun Red"
+   "name": "Sun Red",
+   "hex": "#C25744",
+   "src": "arcturus"
   },
   {
    "code": "AK11301",
    "name": "WWI British Khaki Brown Base",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#544331",
+   "src": "equiv"
   },
   {
    "code": "AK11302",
    "name": "WWI French Milky Coffee",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#9E866A",
+   "src": "equiv"
   },
   {
    "code": "AK11303",
    "name": "WWI French Artillery Grey",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#68717A",
+   "src": "equiv"
   },
   {
    "code": "AK11304",
    "name": "WWI French Brown",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#5F3E2B",
+   "src": "equiv"
   },
   {
    "code": "AK11305",
    "name": "WWI French Green 1",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#373A29",
+   "src": "equiv"
   },
   {
    "code": "AK11306",
    "name": "WWI French Green 2",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#23291D",
+   "src": "equiv"
   },
   {
    "code": "AK11307",
-   "name": "Dunkelgelb Base",
-   "line": "AFV Series"
+   "name": "RAL 7009 Hellgrau",
+   "line": "AFV Series",
+   "hex": "#606058",
+   "src": "equiv"
   },
   {
    "code": "AK11308",
-   "name": "Olivgrün Base",
-   "line": "AFV Series"
+   "name": "RAL 6007 Grün",
+   "line": "AFV Series",
+   "hex": "#2A2C21",
+   "src": "equiv"
   },
   {
    "code": "AK11309",
    "name": "RAL 6003 Olivgrün Opt. 1",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#3A3F2B",
+   "src": "equiv"
   },
   {
    "code": "AK11310",
    "name": "RAL 6003 Olivgrün Opt. 2",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#433E2A",
+   "src": "equiv"
   },
   {
    "code": "AK11311",
    "name": "RAL 6011 Resedagrün",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#656D58",
+   "src": "equiv"
   },
   {
    "code": "AK11312",
    "name": "RAL 6011B Resedagrün",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#50512F",
+   "src": "equiv"
   },
   {
    "code": "AK11313",
    "name": "RAL 7008 Graugrün",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#817136",
+   "src": "arcturus"
   },
   {
    "code": "AK11314",
    "name": "RAL 7008 Graugrün Opt. 2",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#5D633D",
+   "src": "equiv"
   },
   {
    "code": "AK11315",
    "name": "RAL 7017 Dunkelbraun",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#4E3D2D",
+   "src": "arcturus"
   },
   {
    "code": "AK11316",
    "name": "RAL 7021 Dunkelgrau",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#192420",
+   "src": "equiv"
   },
   {
    "code": "AK11317",
    "name": "RAL 7027 Grau",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#827C66",
+   "src": "equiv"
   },
   {
    "code": "AK11318",
    "name": "RAL 7028 Dunkelgelb (Initial)",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#9B874A",
+   "src": "equiv"
   },
   {
    "code": "AK11319",
    "name": "RAL 7028 Dunkelgelb Ausgabe 1944",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#967B36",
+   "src": "arcturus"
   },
   {
    "code": "AK11320",
    "name": "RAL 7028 Dunkelgelb (Variant)",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#C6B089",
+   "src": "equiv"
   },
   {
    "code": "AK11323",
    "name": "RAL 6040 F9 Helloliv",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#716348",
+   "src": "equiv"
   },
   {
    "code": "AK11325",
    "name": "RAL 1039 F9 Sandbeige",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#B6A184",
+   "src": "equiv"
   },
   {
    "code": "AK11326",
    "name": "RAL 8031 F9 Sandbraun",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#7B6B4A",
+   "src": "equiv"
   },
   {
    "code": "AK11327",
    "name": "RAL 8000 Gelbbraun",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#83622D",
+   "src": "equiv"
   },
   {
    "code": "AK11328",
    "name": "RAL 8012 Rotbraun",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#6D2114",
+   "src": "arcturus"
   },
   {
    "code": "AK11329",
    "name": "RAL 8013 Rotbraun",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#531A13",
+   "src": "equiv"
   },
   {
    "code": "AK11330",
    "name": "RAL 8017 Rotbraun",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#3C251D",
+   "src": "arcturus"
   },
   {
    "code": "AK11331",
    "name": "RAL 8020 Braun",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#A88F71",
+   "src": "equiv"
   },
   {
    "code": "AK11333",
    "name": "Cremeweiss",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#E7D3B2",
+   "src": "equiv"
   },
   {
    "code": "AK11334",
    "name": "Olive Drab Base",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#424125",
+   "src": "equiv"
   },
   {
    "code": "AK11335",
    "name": "Nº1 Light Green (FS34151)",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#53512B",
+   "src": "equiv"
   },
   {
    "code": "AK11336",
    "name": "Nº5 Earth Brown (FS30099)",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#3C2F1E",
+   "src": "equiv"
   },
   {
    "code": "AK11337",
    "name": "Nº6 Earth Yellow (FS30257)",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#AA7D46",
+   "src": "equiv"
   },
   {
    "code": "AK11338",
    "name": "Nº8 Earth Red (FS30117)",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#71432B",
+   "src": "equiv"
   },
   {
    "code": "AK11339",
    "name": "Nº9 Olive Drab (FS33070)",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#352F21",
+   "src": "equiv"
   },
   {
    "code": "AK11340",
    "name": "Nº13 Desert Sand (FS30279)",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#AC8D6E",
+   "src": "equiv"
   },
   {
    "code": "AK11341",
    "name": "Ocean Gray (FS35164)",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#414F58",
+   "src": "equiv"
   },
   {
    "code": "AK11342",
    "name": "Dark Green (FS34102)",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#34371C",
+   "src": "equiv"
   },
   {
    "code": "AK11343",
    "name": "MERDC Sand (FS30277)",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#6D6759",
+   "src": "equiv"
   },
   {
    "code": "AK11344",
    "name": "Field Drab (FS30118)",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#5B4722",
+   "src": "equiv"
   },
   {
    "code": "AK11345",
    "name": "APC Interior Light Green (FS24533)",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#CBC8A9",
+   "src": "equiv"
   },
   {
    "code": "AK11346",
    "name": "USMC Forest Green (FS34079)",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#37321E",
+   "src": "equiv"
   },
   {
    "code": "AK11347",
    "name": "Australian Camouflage Brown",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#AD997E",
+   "src": "equiv"
   },
   {
    "code": "AK11348",
    "name": "Australian Camouflage Green",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#5D5936",
+   "src": "equiv"
   },
   {
    "code": "AK11349",
    "name": "CARC Tan 686A (FS33446)",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#AA9270",
+   "src": "equiv"
   },
   {
    "code": "AK11350",
    "name": "Spanish Green",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#363A2B",
+   "src": "equiv"
   },
   {
    "code": "AK11351",
    "name": "Wood Base",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#A4997B",
+   "src": "equiv"
   },
   {
    "code": "AK11352",
    "name": "IDF Modern Grey",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#83775D",
+   "src": "equiv"
   },
   {
    "code": "AK11353",
    "name": "IDF Sand Grey 1970s-1980s",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#756543",
+   "src": "equiv"
   },
   {
    "code": "AK11354",
    "name": "IDF Early Sand Yellow",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#97815C",
+   "src": "equiv"
   },
   {
    "code": "AK11355",
    "name": "IDF Green",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#43391E",
+   "src": "equiv"
   },
   {
    "code": "AK11356",
    "name": "SLA Blue",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#5B6D6D",
+   "src": "equiv"
   },
   {
    "code": "AK11357",
    "name": "LAF Green",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#2E3022",
+   "src": "arcturus"
   },
   {
    "code": "AK11358",
    "name": "NATO Green",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#403E25",
+   "src": "equiv"
   },
   {
    "code": "AK11359",
    "name": "NATO Brown",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#463324",
+   "src": "equiv"
   },
   {
    "code": "AK11360",
    "name": "NATO Black",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#262425",
+   "src": "arcturus"
   },
   {
    "code": "AK11361",
    "name": "New Iraqi Army Sand",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#C8AD80",
+   "src": "equiv"
   },
   {
    "code": "AK11362",
    "name": "British Sand Yellow",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#E1A43A",
+   "src": "arcturus"
   },
   {
    "code": "AK11363",
    "name": "French Army Desert Sand",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#C9A17E",
+   "src": "equiv"
   },
   {
    "code": "AK11364",
    "name": "French Army Green",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#313A29",
+   "src": "equiv"
   },
   {
    "code": "AK11365",
    "name": "French Army Grey-Blue",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#2F4747",
+   "src": "arcturus"
   },
   {
    "code": "AK11366",
    "name": "Mustard Yellow",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#BA9A43",
+   "src": "equiv"
   },
   {
    "code": "AK11367",
    "name": "Base Green (Protective)",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#303426",
+   "src": "equiv"
   },
   {
    "code": "AK11368",
    "name": "Russian Green 4BO",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#4D4E24",
+   "src": "equiv"
   },
   {
    "code": "AK11369",
    "name": "Russian Dark Brown 6K",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#262014",
+   "src": "equiv"
   },
   {
    "code": "AK11370",
    "name": "Russian Sand 7K",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#7C6C52",
+   "src": "equiv"
   },
   {
    "code": "AK11371",
    "name": "Protective Green 1920s-1930s",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#393C1F",
+   "src": "equiv"
   },
   {
    "code": "AK11372",
    "name": "Washable White Paint",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#FFFFFF",
+   "src": "arcturus"
   },
   {
    "code": "AK11373",
    "name": "Khaki Green No.3",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#4F422F",
+   "src": "equiv"
   },
   {
    "code": "AK11374",
    "name": "Silver Grey No.28",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#9F9E68",
+   "src": "equiv"
   },
   {
    "code": "AK11375",
    "name": "Slate No.34",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#4E4E2C",
+   "src": "equiv"
   },
   {
    "code": "AK11377",
    "name": "Light Stone No.61",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#D1B458",
+   "src": "equiv"
   },
   {
    "code": "AK11378",
    "name": "Portland Stone No.64",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#F1DFA1",
+   "src": "arcturus"
   },
   {
    "code": "AK11381",
    "name": "British Dark Olive Green PFI",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#49442E",
+   "src": "arcturus"
   },
   {
    "code": "AK11382",
    "name": "British Desert Pink ZI",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#F09060",
+   "src": "arcturus"
   },
   {
    "code": "AK11383",
    "name": "British Light Mud",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#91825B",
+   "src": "equiv"
   },
   {
    "code": "AK11384",
    "name": "S.C.C. No.1A Very Dark Brown",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#27140D",
+   "src": "equiv"
   },
   {
    "code": "AK11385",
    "name": "S.C.C. No.2 Brown",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#5B4329",
+   "src": "equiv"
   },
   {
    "code": "AK11386",
    "name": "S.C.C. No.15 Olive Drab",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#4D4B32",
+   "src": "arcturus"
   },
   {
    "code": "AK11387",
    "name": "3B AU/ZB AU",
-   "line": "AFV Series"
+   "line": "AFV Series",
+   "hex": "#1F2114",
+   "src": "equiv"
   },
   {
    "code": "AK11401",
    "name": "Base Flesh",
-   "line": "Figure Series"
+   "line": "Figure Series",
+   "hex": "#613E2B",
+   "src": "equiv"
   },
   {
    "code": "AK11402",
    "name": "Light Flesh",
-   "line": "Figure Series"
+   "line": "Figure Series",
+   "hex": "#AA7D66",
+   "src": "equiv"
   },
   {
    "code": "AK11403",
    "name": "Highlight Flesh",
-   "line": "Figure Series"
+   "line": "Figure Series",
+   "hex": "#F9C39F",
+   "src": "equiv"
   },
   {
    "code": "AK11404",
    "name": "Shadow Flesh",
-   "line": "Figure Series"
+   "line": "Figure Series",
+   "hex": "#713127",
+   "src": "equiv"
   },
   {
    "code": "AK11405",
    "name": "Dark Shadow Flesh",
-   "line": "Figure Series"
+   "line": "Figure Series",
+   "hex": "#3C251F",
+   "src": "equiv"
   },
   {
    "code": "AK11406",
    "name": "Reddish Black",
-   "line": "Figure Series"
+   "line": "Figure Series",
+   "hex": "#2B140C",
+   "src": "equiv"
   },
   {
    "code": "AK11407",
    "name": "Black Uniform Base",
-   "line": "Figure Series"
+   "line": "Figure Series",
+   "hex": "#1C1F18",
+   "src": "equiv"
   },
   {
    "code": "AK11408",
    "name": "DOT44 Brown Base",
-   "line": "Figure Series"
+   "line": "Figure Series",
+   "hex": "#543F24",
+   "src": "equiv"
   },
   {
    "code": "AK11409",
    "name": "Orange Tan",
-   "line": "Figure Series"
+   "line": "Figure Series",
+   "hex": "#B48857",
+   "src": "equiv"
   },
   {
    "code": "AK11410",
    "name": "Dark Green",
-   "line": "Figure Series"
+   "line": "Figure Series",
+   "hex": "#19291C",
+   "src": "equiv"
   },
   {
    "code": "AK11411",
    "name": "Light Green",
-   "line": "Figure Series"
+   "line": "Figure Series",
+   "hex": "#72794F",
+   "src": "equiv"
   },
   {
    "code": "AK11412",
    "name": "Medium Green",
-   "line": "Figure Series"
+   "line": "Figure Series",
+   "hex": "#2C3425",
+   "src": "equiv"
   },
   {
    "code": "AK11413",
    "name": "Denison Tan Base",
-   "line": "Figure Series"
+   "line": "Figure Series",
+   "hex": "#9F7952",
+   "src": "equiv"
   },
   {
    "code": "AK11414",
    "name": "Splittermuster Base",
-   "line": "Figure Series"
+   "line": "Figure Series",
+   "hex": "#6E6641",
+   "src": "equiv"
   },
   {
    "code": "AK11415",
    "name": "Splittermuster Green Spots",
-   "line": "Figure Series"
+   "line": "Figure Series",
+   "hex": "#32442C",
+   "src": "equiv"
   },
   {
    "code": "AK11416",
    "name": "Waffen Brown Grey",
-   "line": "Figure Series"
+   "line": "Figure Series",
+   "hex": "#453B39",
+   "src": "equiv"
   },
   {
    "code": "AK11417",
    "name": "Waffen Brown",
-   "line": "Figure Series"
+   "line": "Figure Series",
+   "hex": "#4F3524",
+   "src": "equiv"
   },
   {
    "code": "AK11418",
    "name": "Brown Black",
-   "line": "Figure Series"
+   "line": "Figure Series",
+   "hex": "#23110D",
+   "src": "equiv"
   },
   {
    "code": "AK11419",
    "name": "Waffen Red Brown",
-   "line": "Figure Series"
+   "line": "Figure Series",
+   "hex": "#463022",
+   "src": "equiv"
   },
   {
    "code": "AK11420",
    "name": "Waffen Green",
-   "line": "Figure Series"
+   "line": "Figure Series",
+   "hex": "#383820",
+   "src": "equiv"
   },
   {
    "code": "AK11421",
    "name": "Dark Olive Green",
-   "line": "Figure Series"
+   "line": "Figure Series",
+   "hex": "#262D1B",
+   "src": "equiv"
   },
   {
    "code": "AK11422",
    "name": "Ocher Khaki",
-   "line": "Figure Series"
+   "line": "Figure Series",
+   "hex": "#9B7B55",
+   "src": "equiv"
   },
   {
    "code": "AK11423",
    "name": "Field Grey Base #2 (Grey Uniform)",
-   "line": "Figure Series"
+   "line": "Figure Series",
+   "hex": "#2C2D1F",
+   "src": "equiv"
   },
   {
    "code": "AK11424",
    "name": "Grey Green",
-   "line": "Figure Series"
+   "line": "Figure Series",
+   "hex": "#9B9352",
+   "src": "arcturus"
   },
   {
    "code": "AK11425",
    "name": "Field Grey Base #1 (Green Uniform)",
-   "line": "Figure Series"
+   "line": "Figure Series",
+   "hex": "#3D3E30",
+   "src": "equiv"
   },
   {
    "code": "AK11426",
    "name": "Grey Blue",
-   "line": "Figure Series"
+   "line": "Figure Series",
+   "hex": "#6C7477",
+   "src": "equiv"
   },
   {
    "code": "AK11427",
    "name": "Green Uniform Base",
-   "line": "Figure Series"
+   "line": "Figure Series",
+   "hex": "#2F3920",
+   "src": "equiv"
   },
   {
    "code": "AK11428",
    "name": "Light Green Uniform",
-   "line": "Figure Series"
+   "line": "Figure Series",
+   "hex": "#5F614B",
+   "src": "equiv"
   },
   {
    "code": "AK11429",
    "name": "Russian Uniform Lights",
-   "line": "Figure Series"
+   "line": "Figure Series",
+   "hex": "#6E7321",
+   "src": "arcturus"
   },
   {
    "code": "AK11430",
    "name": "Russian Uniform Base",
-   "line": "Figure Series"
+   "line": "Figure Series",
+   "hex": "#45482B",
+   "src": "equiv"
   },
   {
    "code": "AK11431",
    "name": "Russian Blue Lights",
-   "line": "Figure Series"
+   "line": "Figure Series",
+   "hex": "#153242",
+   "src": "equiv"
   },
   {
    "code": "AK11432",
    "name": "Russian Blue Base",
-   "line": "Figure Series"
+   "line": "Figure Series",
+   "hex": "#08222F",
+   "src": "equiv"
   },
   {
    "code": "AK11433",
    "name": "US Olive Base Uniform",
-   "line": "Figure Series"
+   "line": "Figure Series",
+   "hex": "#534C32",
+   "src": "equiv"
   },
   {
    "code": "AK11434",
    "name": "Red Brown",
-   "line": "Figure Series"
+   "line": "Figure Series",
+   "hex": "#7A4231",
+   "src": "arcturus"
   },
   {
    "code": "AK11435",
    "name": "Field Drab",
-   "line": "Figure Series"
+   "line": "Figure Series",
+   "hex": "#69583A",
+   "src": "equiv"
   },
   {
    "code": "AK11436",
    "name": "Canvas Tone",
-   "line": "Figure Series"
+   "line": "Figure Series",
+   "hex": "#5D563A",
+   "src": "equiv"
   },
   {
    "code": "AK11437",
    "name": "British Uniform Base",
-   "line": "Figure Series"
+   "line": "Figure Series",
+   "hex": "#4D3D26",
+   "src": "equiv"
   },
   {
    "code": "AK11438",
    "name": "British Uniform Lights",
-   "line": "Figure Series"
+   "line": "Figure Series",
+   "hex": "#806842",
+   "src": "equiv"
   },
   {
    "code": "AK11439",
    "name": "French Greyish Blue",
-   "line": "Figure Series"
+   "line": "Figure Series",
+   "hex": "#2E4C54",
+   "src": "equiv"
   },
   {
    "code": "AK11440",
    "name": "Desert Uniform Base",
-   "line": "Figure Series"
+   "line": "Figure Series",
+   "hex": "#927442",
+   "src": "equiv"
   },
   {
    "code": "AK11801",
    "name": "WWI German Fokker Grey",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#7A8C7C",
+   "src": "arcturus"
   },
   {
    "code": "AK11802",
    "name": "WWI German Light Green",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#71925B",
+   "src": "arcturus"
   },
   {
    "code": "AK11803",
    "name": "WWI German Dark Green",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#282B1A",
+   "src": "equiv"
   },
   {
    "code": "AK11804",
    "name": "WWI German Mauve",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#80667F",
+   "src": "arcturus"
   },
   {
    "code": "AK11805",
    "name": "WWI German Red Brown",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#673512",
+   "src": "arcturus"
   },
   {
    "code": "AK11806",
    "name": "WWI German Light Blue",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#C8DEEC",
+   "src": "arcturus"
   },
   {
    "code": "AK11807",
    "name": "WWI German Lilac",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#B193AF",
+   "src": "arcturus"
   },
   {
    "code": "AK11808",
    "name": "WWI German Grey-Green Primer",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#BAC4A9",
+   "src": "arcturus"
   },
   {
    "code": "AK11809",
    "name": "PC10 Late",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#322C20",
+   "src": "equiv"
   },
   {
    "code": "AK11810",
    "name": "PC12",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#40312A",
+   "src": "equiv"
   },
   {
    "code": "AK11811",
    "name": "RLM 02 RLM-Grau (1938)",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#757367",
+   "src": "equiv"
   },
   {
    "code": "AK11812",
    "name": "RLM 02 RLM-Grau (1941)",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#6E694B",
+   "src": "equiv"
   },
   {
    "code": "AK11813",
    "name": "RLM 04",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#CA8E1C",
+   "src": "equiv"
   },
   {
    "code": "AK11814",
    "name": "RLM 61",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#59514E",
+   "src": "equiv"
   },
   {
    "code": "AK11815",
    "name": "RLM 62",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#49492D",
+   "src": "equiv"
   },
   {
    "code": "AK11816",
    "name": "RLM 63",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#787661",
+   "src": "equiv"
   },
   {
    "code": "AK11817",
    "name": "RLM 65 (1938)",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#6A7B82",
+   "src": "equiv"
   },
   {
    "code": "AK11818",
    "name": "RLM 65 (1941)",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#6B7B70",
+   "src": "equiv"
   },
   {
    "code": "AK11819",
    "name": "RLM 66 (1938)",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#2F3437",
+   "src": "equiv"
   },
   {
    "code": "AK11820",
    "name": "RLM 66 (1941)",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#2F3533",
+   "src": "equiv"
   },
   {
    "code": "AK11821",
    "name": "RLM 70",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#37342D",
+   "src": "equiv"
   },
   {
    "code": "AK11822",
    "name": "RLM 71",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#2C301F",
+   "src": "equiv"
   },
   {
    "code": "AK11823",
    "name": "RLM 72",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#262418",
+   "src": "equiv"
   },
   {
    "code": "AK11824",
    "name": "RLM 73",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#272C25",
+   "src": "equiv"
   },
   {
    "code": "AK11825",
    "name": "RLM 74",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#373737",
+   "src": "equiv"
   },
   {
    "code": "AK11826",
    "name": "RLM 75",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#474747",
+   "src": "equiv"
   },
   {
    "code": "AK11827",
    "name": "RLM 76 Version 1",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#ADB7AC",
+   "src": "equiv"
   },
   {
    "code": "AK11828",
    "name": "RLM 76 Version 2",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#A4B3B0",
+   "src": "equiv"
   },
   {
    "code": "AK11829",
    "name": "RLM 76 Late War Variation",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#B3B79E",
+   "src": "equiv"
   },
   {
    "code": "AK11830",
    "name": "RLM 78 (1941)",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#617D81",
+   "src": "equiv"
   },
   {
    "code": "AK11831",
    "name": "RLM 78 (1942)",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#62716C",
+   "src": "equiv"
   },
   {
    "code": "AK11832",
    "name": "RLM 79 (1941)",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#E6A058",
+   "src": "arcturus"
   },
   {
    "code": "AK11833",
    "name": "RLM 79 (1942)",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#845D3E",
+   "src": "equiv"
   },
   {
    "code": "AK11834",
    "name": "RLM 80",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#323226",
+   "src": "equiv"
   },
   {
    "code": "AK11835",
    "name": "RLM 81 Version 1",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#3C3731",
+   "src": "equiv"
   },
   {
    "code": "AK11836",
    "name": "RLM 81 Version 2",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#363227",
+   "src": "equiv"
   },
   {
    "code": "AK11837",
    "name": "RLM 81 Version 3",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#3B342A",
+   "src": "equiv"
   },
   {
    "code": "AK11838",
    "name": "RLM 82",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#2F3221",
+   "src": "equiv"
   },
   {
    "code": "AK11839",
    "name": "RLM 83",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#161C34",
+   "src": "equiv"
   },
   {
    "code": "AK11840",
    "name": "RAF Dark Green",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#322F1C",
+   "src": "equiv"
   },
   {
    "code": "AK11841",
    "name": "RAF Dark Earth",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#473727",
+   "src": "equiv"
   },
   {
    "code": "AK11842",
    "name": "RAF Ocean Grey",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#5C6769",
+   "src": "arcturus"
   },
   {
    "code": "AK11843",
    "name": "RAF Medium Sea Grey BS381C/637",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#6C7A7D",
+   "src": "equiv"
   },
   {
    "code": "AK11844",
    "name": "RAF Sky / FS 34424",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#A1A48F",
+   "src": "equiv"
   },
   {
    "code": "AK11845",
    "name": "RAF Azure Blue",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#939DB8",
+   "src": "equiv"
   },
   {
    "code": "AK11846",
    "name": "RAF Middle Stone",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#7D612F",
+   "src": "equiv"
   },
   {
    "code": "AK11847",
    "name": "RAF Cockpit Grey-Green",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#707668",
+   "src": "equiv"
   },
   {
    "code": "AK11848",
    "name": "RAF Sky Grey",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#969A9D",
+   "src": "equiv"
   },
   {
    "code": "AK11849",
    "name": "RAF Dark Slate Grey",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#4E4B42",
+   "src": "equiv"
   },
   {
    "code": "AK11850",
    "name": "RAF Extra Dark Sea Grey BS381C/640",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#484C4D",
+   "src": "equiv"
   },
   {
    "code": "AK11851",
    "name": "RAF Dark Sea Grey BS381C/638",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#727272",
+   "src": "equiv"
   },
   {
    "code": "AK11852",
    "name": "RAF PRU Blue BS381C/636",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#374047",
+   "src": "equiv"
   },
   {
    "code": "AK11853",
    "name": "RAF Light Aircraft Grey BS381C/627",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#ABA599",
+   "src": "equiv"
   },
   {
    "code": "AK11854",
    "name": "RAF Camouflage (Barley) Grey BS381C/626",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#949C9E",
+   "src": "arcturus"
   },
   {
    "code": "AK11855",
    "name": "RAF Dark Camouflage Grey BS381C/629",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#717A81",
+   "src": "equiv"
   },
   {
    "code": "AK11856",
    "name": "RAF Camouflage Beige (Hemp) BS381C/389",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#9A968B",
+   "src": "equiv"
   },
   {
    "code": "AK11857",
    "name": "Bronze Green",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#26332A",
+   "src": "equiv"
   },
   {
    "code": "AK11858",
    "name": "Zinc Chromate Yellow",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#E2D000",
+   "src": "arcturus"
   },
   {
    "code": "AK11859",
    "name": "US Interior Yellow Green",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#858465",
+   "src": "equiv"
   },
   {
    "code": "AK11860",
    "name": "Dark Olive Drab 41",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#524F40",
+   "src": "arcturus"
   },
   {
    "code": "AK11861",
    "name": "Medium Green 42",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#2E3629",
+   "src": "equiv"
   },
   {
    "code": "AK11862",
    "name": "Neutral Grey 43",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#6B6C67",
+   "src": "equiv"
   },
   {
    "code": "AK11863",
    "name": "ANA 613 Olive Drab",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#4A4C41",
+   "src": "equiv"
   },
   {
    "code": "AK11864",
    "name": "Deep Sea Blue",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#1B2830",
+   "src": "equiv"
   },
   {
    "code": "AK11865",
    "name": "M-485 Blue-Grey",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#70848B",
+   "src": "arcturus"
   },
   {
    "code": "AK11866",
    "name": "Light Gull Grey FS 16440",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#97978F",
+   "src": "equiv"
   },
   {
    "code": "AK11867",
    "name": "ADC Grey FS 16473",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#98A8A8",
+   "src": "equiv"
   },
   {
    "code": "AK11868",
    "name": "Insignia White FS 17875",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#E6E8DB",
+   "src": "equiv"
   },
   {
    "code": "AK11869",
    "name": "Sand FS 33531",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#CFB9A1",
+   "src": "equiv"
   },
   {
    "code": "AK11870",
    "name": "Radome Tan FS 33613",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#EDCEAF",
+   "src": "equiv"
   },
   {
    "code": "AK11871",
    "name": "USMC Sand FS 33711",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#F7E5BF",
+   "src": "equiv"
   },
   {
    "code": "AK11872",
    "name": "US Army Helo Drab FS 34031",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#464741",
+   "src": "equiv"
   },
   {
    "code": "AK11873",
    "name": "Dull Dark Green FS 34092",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#495851",
+   "src": "equiv"
   },
   {
    "code": "AK11874",
    "name": "USMC Green FS 34095",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#575B20",
+   "src": "equiv"
   },
   {
    "code": "AK11875",
    "name": "Field Green FS 34097",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#686D2A",
+   "src": "arcturus"
   },
   {
    "code": "AK11876",
    "name": "Green FS 34258",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#868453",
+   "src": "equiv"
   },
   {
    "code": "AK11877",
    "name": "Aggressor Blue FS 35109",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#3B6C70",
+   "src": "equiv"
   },
   {
    "code": "AK11878",
    "name": "Blue FS 35190",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#5B969E",
+   "src": "equiv"
   },
   {
    "code": "AK11879",
    "name": "Air Superiority Blue FS 35450",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#88B1C3",
+   "src": "equiv"
   },
   {
    "code": "AK11880",
    "name": "Duck Egg Blue FS 35622",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#C4D0C6",
+   "src": "equiv"
   },
   {
    "code": "AK11881",
    "name": "Medium Gunship Grey FS 36118",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#5E626B",
+   "src": "equiv"
   },
   {
    "code": "AK11882",
    "name": "Have Glass Grey FS 36170",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#6F6E6C",
+   "src": "equiv"
   },
   {
    "code": "AK11883",
    "name": "F-15 Dark Grey (Mod Eagle) FS 36176",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#6E7881",
+   "src": "arcturus"
   },
   {
    "code": "AK11884",
    "name": "Dark Gull Grey FS 36231",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#727878",
+   "src": "equiv"
   },
   {
    "code": "AK11885",
    "name": "Aggressor Grey FS 36251",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#5E605F",
+   "src": "equiv"
   },
   {
    "code": "AK11886",
    "name": "Medium Grey FS 36270",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#898987",
+   "src": "equiv"
   },
   {
    "code": "AK11887",
    "name": "Dark Ghost Grey FS 36320",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#87949C",
+   "src": "equiv"
   },
   {
    "code": "AK11888",
    "name": "Light Ghost Grey FS 36375",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#96A0A2",
+   "src": "equiv"
   },
   {
    "code": "AK11889",
    "name": "Light Grey FS 36495",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#C8CAC7",
+   "src": "equiv"
   },
   {
    "code": "AK11890",
    "name": "Camouflage Grey FS 36622",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#B9B6AF",
+   "src": "equiv"
   },
   {
    "code": "AK11891",
    "name": "IJN J3 HAI-Iro (Grey)",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#8D8F82",
+   "src": "equiv"
   },
   {
    "code": "AK11892",
    "name": "IJN J3 SP (Amber Grey)",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#8D826E",
+   "src": "equiv"
   },
   {
    "code": "AK11893",
    "name": "IJN D1 Deep Green Black",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#14342F",
+   "src": "equiv"
   },
   {
    "code": "AK11894",
    "name": "IJN D2 Green Black",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#113126",
+   "src": "equiv"
   },
   {
    "code": "AK11895",
    "name": "IJN Q1 Anti-Glare Blue-Black",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#08222F",
+   "src": "equiv"
   },
   {
    "code": "AK11896",
    "name": "IJN M3 (M) Mitsubishi Interior Green",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#636138",
+   "src": "equiv"
   },
   {
    "code": "AK11897",
    "name": "IJN M3 (N) Nakajima Interior Green",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#4C4E38",
+   "src": "equiv"
   },
   {
    "code": "AK11898",
    "name": "IJN/IJA Aotake",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#015E70",
+   "src": "arcturus"
   },
   {
    "code": "AK11899",
    "name": "IJA #1 Hairyokushoku (Grey-Green)",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#9A9F99",
+   "src": "equiv"
   },
   {
    "code": "AK11900",
    "name": "IJA #3 Hairanshoku (Grey Indigo)",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#2A3C40",
+   "src": "equiv"
   },
   {
    "code": "AK11901",
    "name": "IJA #7 Ohryuko Nana Go Shoku (Olive Brown)",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#504726",
+   "src": "equiv"
   },
   {
    "code": "AK11902",
    "name": "IJA #21 Midori Iro (Green)",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#354A3B",
+   "src": "equiv"
   },
   {
    "code": "AK11903",
    "name": "IJA #27 Ao Midori Iro (Blue-Green)",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#014038",
+   "src": "equiv"
   },
   {
    "code": "AK11904",
    "name": "IJA #29 Ki Midori Iro (Yellow-Green)",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#76753F",
+   "src": "equiv"
   },
   {
    "code": "AK11905",
    "name": "IJA #30 Karekusa Iro (Dry Grass)",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#8A7E64",
+   "src": "equiv"
   },
   {
    "code": "AK11906",
    "name": "IJA #31 Cha Kasshoku (Tea Colour)",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#543D2F",
+   "src": "equiv"
   },
   {
    "code": "AK11907",
    "name": "Grey-Blue 1920S-1930S",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#959F96",
+   "src": "equiv"
   },
   {
    "code": "AK11908",
    "name": "AE-9/AII Light Grey",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#E4DFD9",
+   "src": "equiv"
   },
   {
    "code": "AK11909",
    "name": "AII Green",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#363B1D",
+   "src": "equiv"
   },
   {
    "code": "AK11910",
    "name": "AII Light Blue",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#8CA1A4",
+   "src": "equiv"
   },
   {
    "code": "AK11911",
    "name": "A-14 Interior Steel Grey",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#647275",
+   "src": "equiv"
   },
   {
    "code": "AK11912",
    "name": "A-18F Light Grey-Blue",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#85968C",
+   "src": "equiv"
   },
   {
    "code": "AK11913",
    "name": "A-19F Grass Green",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#3C3F20",
+   "src": "equiv"
   },
   {
    "code": "AK11914",
    "name": "A-21M Light Yellowish Brown",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#8D8572",
+   "src": "equiv"
   },
   {
    "code": "AK11915",
    "name": "AMT-4 (A-24M) Green",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#4A4726",
+   "src": "equiv"
   },
   {
    "code": "AK11916",
    "name": "AMT-7 Light Blue",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#688D95",
+   "src": "equiv"
   },
   {
    "code": "AK11917",
    "name": "AMT-11 Blue-Grey",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#3A484B",
+   "src": "equiv"
   },
   {
    "code": "AK11918",
    "name": "AMT-12 Dark Grey",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#2A2B2D",
+   "src": "equiv"
   },
   {
    "code": "AK11919",
    "name": "Radome & Wheel Hub Green",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#2C652E",
+   "src": "arcturus"
   },
   {
    "code": "AK11920",
    "name": "MIG-25/MIG-31 Grey",
-   "line": "Air Series"
+   "line": "Air Series",
+   "hex": "#BFC0BB",
+   "src": "arcturus"
   }
  ]
 }

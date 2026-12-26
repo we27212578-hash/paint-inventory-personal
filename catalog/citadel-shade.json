@@ -1,0 +1,137 @@
+{
+ "brand": "Citadel",
+ "series": "Shade",
+ "source": "WarHub/warhub-catalog（MIT 授權，社群整理）",
+ "source_note": "非原廠直接提供的檔案；名稱與色碼以瓶身為準。",
+ "retrieved": "2026-12-27",
+ "swatch_note": "色票是螢幕近似色，不是原廠公布的數值；沒有 hex 的項目表示找不到可靠資料或本身是透明的。",
+ "swatch_sources": {
+  "warhub": "WarHub/warhub-catalog（MIT；多數取自原廠色表與商品圖，其餘來自 miniature-paints）"
+ },
+ "items": [
+  {
+   "code": "",
+   "name": "Agrax Earthshade",
+   "hex": "#A99D8D",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Agrax Earthshade Gloss",
+   "hex": "#B4AA9E",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Athonian Camoshade",
+   "hex": "#B6B788",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Berserker Bloodshade"
+  },
+  {
+   "code": "",
+   "name": "Biel-Tan Green",
+   "hex": "#7DA57A",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Carroburg Crimson",
+   "hex": "#BE80A4",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Casandora Yellow",
+   "hex": "#F5CC92",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Coelia Greenshade",
+   "hex": "#1B8F85",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Cryptek Armourshade Gloss",
+   "hex": "#856A67",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Drakenhof Nightshade",
+   "hex": "#A1A5AF",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Druchii Violet",
+   "hex": "#8F6592",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Fuegan Orange",
+   "hex": "#BB7648",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Kroak Green"
+  },
+  {
+   "code": "",
+   "name": "Mortarion Grime"
+  },
+  {
+   "code": "",
+   "name": "Nuln Oil",
+   "hex": "#9E9A98",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Nuln Oil Gloss",
+   "hex": "#B3AFAE",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Poxwalker"
+  },
+  {
+   "code": "",
+   "name": "Reikland Fleshshade",
+   "hex": "#BE9A80",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Reikland Fleshshade Gloss",
+   "hex": "#C2A896",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Seraphim Sepia",
+   "hex": "#AE8158",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Soulblight Grey"
+  },
+  {
+   "code": "",
+   "name": "Targor Rageshade"
+  },
+  {
+   "code": "",
+   "name": "Tyran Blue"
+  }
+ ]
+}

@@ -1,0 +1,269 @@
+{
+ "brand": "Mr.Hobby",
+ "series": "Mr.Color GX",
+ "source": "WarHub/warhub-catalog（MIT 授權，社群整理）",
+ "source_note": "非原廠直接提供的檔案；名稱與色碼以瓶身為準。",
+ "retrieved": "2026-12-27",
+ "swatch_note": "色票是螢幕近似色，不是原廠公布的數值；沒有 hex 的項目表示找不到可靠資料或本身是透明的。",
+ "swatch_sources": {
+  "warhub": "WarHub/warhub-catalog（MIT；多數取自原廠色表與商品圖，其餘來自 miniature-paints）"
+ },
+ "items": [
+  {
+   "code": "GX1",
+   "name": "Cool White",
+   "hex": "#FFFFFF",
+   "src": "warhub"
+  },
+  {
+   "code": "GX2",
+   "name": "Ueno Black",
+   "hex": "#000000",
+   "src": "warhub"
+  },
+  {
+   "code": "GX3",
+   "name": "Harmann Red",
+   "hex": "#E60012",
+   "src": "warhub"
+  },
+  {
+   "code": "GX4",
+   "name": "Chiara Yellow",
+   "hex": "#FFE100",
+   "src": "warhub"
+  },
+  {
+   "code": "GX5",
+   "name": "Susie Blue",
+   "hex": "#004EA2",
+   "src": "warhub"
+  },
+  {
+   "code": "GX6",
+   "name": "Morrie Green",
+   "hex": "#006830",
+   "src": "warhub"
+  },
+  {
+   "code": "GX100",
+   "name": "Super Clear III"
+  },
+  {
+   "code": "GX101",
+   "name": "Clear Black",
+   "hex": "#758399",
+   "src": "warhub"
+  },
+  {
+   "code": "GX102",
+   "name": "Deep Clear Red",
+   "hex": "#CB232F",
+   "src": "warhub"
+  },
+  {
+   "code": "GX103",
+   "name": "Deep Clear Blue",
+   "hex": "#0077C6",
+   "src": "warhub"
+  },
+  {
+   "code": "GX104",
+   "name": "Clear Green",
+   "hex": "#02A861",
+   "src": "warhub"
+  },
+  {
+   "code": "GX105",
+   "name": "Clear Pink",
+   "hex": "#DF5492",
+   "src": "warhub"
+  },
+  {
+   "code": "GX106",
+   "name": "Clear Orange",
+   "hex": "#EC5B00",
+   "src": "warhub"
+  },
+  {
+   "code": "GX107",
+   "name": "Clear Purple",
+   "hex": "#5B4EA3",
+   "src": "warhub"
+  },
+  {
+   "code": "GX108",
+   "name": "Clear Violet",
+   "hex": "#45258A",
+   "src": "warhub"
+  },
+  {
+   "code": "GX109",
+   "name": "Clear Brown",
+   "hex": "#D49D31",
+   "src": "warhub"
+  },
+  {
+   "code": "GX110",
+   "name": "Clear Silver",
+   "hex": "#BFBAAF",
+   "src": "warhub"
+  },
+  {
+   "code": "GX111",
+   "name": "Clear Gold",
+   "hex": "#B7831E",
+   "src": "warhub"
+  },
+  {
+   "code": "GX112",
+   "name": "Super Clear III UV Cut Gloss"
+  },
+  {
+   "code": "GX113",
+   "name": "Super Clear III UV Cut Flat"
+  },
+  {
+   "code": "GX114",
+   "name": "Super Smooth Clear"
+  },
+  {
+   "code": "GX121",
+   "name": "Clear Rouge"
+  },
+  {
+   "code": "GX122",
+   "name": "Clear Peacock Green"
+  },
+  {
+   "code": "GX201",
+   "name": "Metal Black",
+   "hex": "#605F65",
+   "src": "warhub"
+  },
+  {
+   "code": "GX202",
+   "name": "Metal Red",
+   "hex": "#CF5F5E",
+   "src": "warhub"
+  },
+  {
+   "code": "GX203",
+   "name": "Metal Yellow",
+   "hex": "#B1A846",
+   "src": "warhub"
+  },
+  {
+   "code": "GX204",
+   "name": "Metal Blue",
+   "hex": "#377EBD",
+   "src": "warhub"
+  },
+  {
+   "code": "GX205",
+   "name": "Metal Green",
+   "hex": "#3CA7A2",
+   "src": "warhub"
+  },
+  {
+   "code": "GX206",
+   "name": "Metal Purple",
+   "hex": "#A17C9F",
+   "src": "warhub"
+  },
+  {
+   "code": "GX207",
+   "name": "Metal Violet",
+   "hex": "#7F5AA7",
+   "src": "warhub"
+  },
+  {
+   "code": "GX208",
+   "name": "Rough Silver",
+   "hex": "#B5B5B5",
+   "src": "warhub"
+  },
+  {
+   "code": "GX209",
+   "name": "Red Gold",
+   "hex": "#B9905E",
+   "src": "warhub"
+  },
+  {
+   "code": "GX210",
+   "name": "Blue Gold",
+   "hex": "#B59858",
+   "src": "warhub"
+  },
+  {
+   "code": "GX211",
+   "name": "Metal Yellow Green",
+   "hex": "#919D6D",
+   "src": "warhub"
+  },
+  {
+   "code": "GX212",
+   "name": "Metal Peach",
+   "hex": "#B06164",
+   "src": "warhub"
+  },
+  {
+   "code": "GX213",
+   "name": "White Silver",
+   "hex": "#A3A0B1",
+   "src": "warhub"
+  },
+  {
+   "code": "GX214",
+   "name": "Ice Silver",
+   "hex": "#747A92",
+   "src": "warhub"
+  },
+  {
+   "code": "GX215",
+   "name": "Metal Bloody Red",
+   "hex": "#752935",
+   "src": "warhub"
+  },
+  {
+   "code": "GX216",
+   "name": "Metal Dark Blue",
+   "hex": "#253F72",
+   "src": "warhub"
+  },
+  {
+   "code": "GX217",
+   "name": "Rough Gold",
+   "hex": "#BB9A4C",
+   "src": "warhub"
+  },
+  {
+   "code": "GX218",
+   "name": "Graphite Black"
+  },
+  {
+   "code": "LG1",
+   "name": "GGX White",
+   "hex": "#FFFFFF",
+   "src": "warhub"
+  },
+  {
+   "code": "LG2",
+   "name": "GGX Black",
+   "hex": "#231F20",
+   "src": "warhub"
+  },
+  {
+   "code": "LG112",
+   "name": "GGX Clear UV Cut Gloss"
+  },
+  {
+   "code": "LG113",
+   "name": "GGX Clear UV Cut Matt"
+  },
+  {
+   "code": "LG115",
+   "name": "GGX Clear UV Cut Semi-Gloss"
+  }
+ ]
+}

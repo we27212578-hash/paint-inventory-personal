@@ -1,0 +1,131 @@
+{
+ "brand": "Mr.Hobby",
+ "series": "Mr.Color LASCIVUS",
+ "source": "WarHub/warhub-catalog（MIT 授權，社群整理）",
+ "source_note": "非原廠直接提供的檔案；名稱與色碼以瓶身為準。",
+ "retrieved": "2026-12-27",
+ "swatch_note": "色票是螢幕近似色，不是原廠公布的數值；沒有 hex 的項目表示找不到可靠資料或本身是透明的。",
+ "swatch_sources": {
+  "warhub": "WarHub/warhub-catalog（MIT；多數取自原廠色表與商品圖，其餘來自 miniature-paints）"
+ },
+ "items": [
+  {
+   "code": "CL01",
+   "name": "White Peach",
+   "hex": "#FBD7BE",
+   "src": "warhub"
+  },
+  {
+   "code": "CL02",
+   "name": "Cocoa Milk",
+   "hex": "#A98071",
+   "src": "warhub"
+  },
+  {
+   "code": "CL03",
+   "name": "Clear Pale Red",
+   "hex": "#FACFC7",
+   "src": "warhub"
+  },
+  {
+   "code": "CL04",
+   "name": "Clear Pale Orange",
+   "hex": "#FBD3A0",
+   "src": "warhub"
+  },
+  {
+   "code": "CL05",
+   "name": "Clear Pale Brown",
+   "hex": "#F4A26A",
+   "src": "warhub"
+  },
+  {
+   "code": "CL06",
+   "name": "Clear White",
+   "hex": "#FFFFFF",
+   "src": "warhub"
+  },
+  {
+   "code": "CL07",
+   "name": "Rosy Peach",
+   "hex": "#F9B4AD",
+   "src": "warhub"
+  },
+  {
+   "code": "CL08",
+   "name": "Nuts White",
+   "hex": "#FEFBF5",
+   "src": "warhub"
+  },
+  {
+   "code": "CL09",
+   "name": "Smooth Pearl Coat"
+  },
+  {
+   "code": "CL101",
+   "name": "Blonde",
+   "hex": "#F0F099",
+   "src": "warhub"
+  },
+  {
+   "code": "CL102",
+   "name": "Copper Brown",
+   "hex": "#C45738",
+   "src": "warhub"
+  },
+  {
+   "code": "CL103",
+   "name": "Black Hair",
+   "hex": "#3D3D3E",
+   "src": "warhub"
+  },
+  {
+   "code": "CL104",
+   "name": "Pink Purple",
+   "hex": "#E794C0",
+   "src": "warhub"
+  },
+  {
+   "code": "CL105",
+   "name": "Lilac",
+   "hex": "#C099C6",
+   "src": "warhub"
+  },
+  {
+   "code": "CL106",
+   "name": "Icy White",
+   "hex": "#FFFFFF",
+   "src": "warhub"
+  },
+  {
+   "code": "CL107",
+   "name": "Flaxen",
+   "hex": "#A4A091",
+   "src": "warhub"
+  },
+  {
+   "code": "CL108",
+   "name": "Pale Blue-Green",
+   "hex": "#00A6AF",
+   "src": "warhub"
+  },
+  {
+   "code": "CL109",
+   "name": "Lime Green",
+   "hex": "#94CC6E",
+   "src": "warhub"
+  },
+  {
+   "code": "CL110",
+   "name": "Scarlet",
+   "hex": "#EE336C",
+   "src": "warhub"
+  },
+  {
+   "code": "CL111",
+   "name": "Azure",
+   "hex": "#5BC3EF",
+   "src": "warhub"
+  }
+ ]
+}

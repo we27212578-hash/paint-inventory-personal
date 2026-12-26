@@ -1,0 +1,327 @@
+{
+ "brand": "Citadel",
+ "series": "Contrast",
+ "source": "WarHub/warhub-catalog（MIT 授權，社群整理）",
+ "source_note": "非原廠直接提供的檔案；名稱與色碼以瓶身為準。",
+ "retrieved": "2026-12-27",
+ "swatch_note": "色票是螢幕近似色，不是原廠公布的數值；沒有 hex 的項目表示找不到可靠資料或本身是透明的。",
+ "swatch_sources": {
+  "warhub": "WarHub/warhub-catalog（MIT；多數取自原廠色表與商品圖，其餘來自 miniature-paints）"
+ },
+ "items": [
+  {
+   "code": "",
+   "name": "Aeldari Emerald"
+  },
+  {
+   "code": "",
+   "name": "Aethermatic Blue",
+   "hex": "#1C7E92",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Aggaros Dunes",
+   "hex": "#706542",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Akhelian Green",
+   "hex": "#004F63",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Apothecary White",
+   "hex": "#A5BED4",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Asurmen Blue"
+  },
+  {
+   "code": "",
+   "name": "Baal Red"
+  },
+  {
+   "code": "",
+   "name": "Bad Moon Yellow"
+  },
+  {
+   "code": "",
+   "name": "Basilicanum Grey",
+   "hex": "#212121",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Black Legion",
+   "hex": "#232324",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Black Templar",
+   "hex": "#171717",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Blood Angels Red",
+   "hex": "#860B0E",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Briar Queen Chill"
+  },
+  {
+   "code": "",
+   "name": "Celestium Blue"
+  },
+  {
+   "code": "",
+   "name": "Creed Camo",
+   "hex": "#145D2E",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Cygor Brown",
+   "hex": "#3E1A17",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Dark Angels Green",
+   "hex": "#00110F",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Darkoath Flesh",
+   "hex": "#98615B",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Doomfire Magenta"
+  },
+  {
+   "code": "",
+   "name": "Dreadful Visage"
+  },
+  {
+   "code": "",
+   "name": "Flesh Tearers Red",
+   "hex": "#4B0402",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Frostheart"
+  },
+  {
+   "code": "",
+   "name": "Fyreslayer Flesh",
+   "hex": "#724E3C",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Garaghak's Sewer"
+  },
+  {
+   "code": "",
+   "name": "Gore-Grunta Fur",
+   "hex": "#613B1F",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Gryph-Charger Grey",
+   "hex": "#25698A",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Gryph-Hound Orange",
+   "hex": "#94300E",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Guilliman Flesh",
+   "hex": "#9F4639",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Gutrippa Flesh"
+  },
+  {
+   "code": "",
+   "name": "Hexwraith Flame"
+  },
+  {
+   "code": "",
+   "name": "Imperial Fist"
+  },
+  {
+   "code": "",
+   "name": "Ironjawz Yellow"
+  },
+  {
+   "code": "",
+   "name": "Iyanden Yellow",
+   "hex": "#DB7F0C",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Karandras Green"
+  },
+  {
+   "code": "",
+   "name": "Kroxigor Scales"
+  },
+  {
+   "code": "",
+   "name": "Leviadon Blue",
+   "hex": "#000A13",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Leviathan Purple"
+  },
+  {
+   "code": "",
+   "name": "Luxion Purple"
+  },
+  {
+   "code": "",
+   "name": "Magmadroth Flame"
+  },
+  {
+   "code": "",
+   "name": "Magos Purple",
+   "hex": "#7A3F6E",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Mantis Warriors Green"
+  },
+  {
+   "code": "",
+   "name": "Militarum Green",
+   "hex": "#6B7711",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Nazdreg Yellow",
+   "hex": "#6C4C00",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Nighthaunt Gloom"
+  },
+  {
+   "code": "",
+   "name": "Ork Flesh",
+   "hex": "#00591E",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Plaguebearer Flesh",
+   "hex": "#718025",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Pylar Glacier"
+  },
+  {
+   "code": "",
+   "name": "Ratling Grime"
+  },
+  {
+   "code": "",
+   "name": "Shyish Purple",
+   "hex": "#2B0E42",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Sigvald Burgundy"
+  },
+  {
+   "code": "",
+   "name": "Skeleton Horde",
+   "hex": "#A4966F",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Snakebite Leather",
+   "hex": "#694C29",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Space Wolves Grey",
+   "hex": "#1F486B",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Stormfiend"
+  },
+  {
+   "code": "",
+   "name": "Striking Scorpion Green"
+  },
+  {
+   "code": "",
+   "name": "Talassar Blue",
+   "hex": "#003B70",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Terradon Turquoise",
+   "hex": "#005862",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Ultramarines Blue",
+   "hex": "#091948",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Volupus Pink",
+   "hex": "#60001C",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Warp Lightning",
+   "hex": "#005E26",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Wyldwood",
+   "hex": "#432822",
+   "src": "warhub"
+  }
+ ]
+}

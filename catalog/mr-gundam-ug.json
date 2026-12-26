@@ -1,0 +1,187 @@
+{
+ "brand": "Mr.Hobby",
+ "series": "鋼彈漆 Gundam Color (UG)",
+ "source": "WarHub/warhub-catalog（MIT 授權，社群整理）",
+ "source_note": "非原廠直接提供的檔案；名稱與色碼以瓶身為準。",
+ "retrieved": "2026-12-27",
+ "swatch_note": "色票是螢幕近似色，不是原廠公布的數值；沒有 hex 的項目表示找不到可靠資料或本身是透明的。",
+ "swatch_sources": {
+  "warhub": "WarHub/warhub-catalog（MIT；多數取自原廠色表與商品圖，其餘來自 miniature-paints）"
+ },
+ "items": [
+  {
+   "code": "UG1",
+   "name": "MS White",
+   "hex": "#F1F7FA",
+   "src": "warhub"
+  },
+  {
+   "code": "UG2",
+   "name": "MS Blue",
+   "hex": "#00489B",
+   "src": "warhub"
+  },
+  {
+   "code": "UG3",
+   "name": "MS Yellow",
+   "hex": "#FAC000",
+   "src": "warhub"
+  },
+  {
+   "code": "UG4",
+   "name": "MS Red",
+   "hex": "#C92220",
+   "src": "warhub"
+  },
+  {
+   "code": "UG5",
+   "name": "U.N.T.'s MS Gray",
+   "hex": "#323232",
+   "src": "warhub"
+  },
+  {
+   "code": "UG6",
+   "name": "MS Green",
+   "hex": "#8EAF8C",
+   "src": "warhub"
+  },
+  {
+   "code": "UG7",
+   "name": "MS Deep Green",
+   "hex": "#426A4E",
+   "src": "warhub"
+  },
+  {
+   "code": "UG8",
+   "name": "MS Purple",
+   "hex": "#A688BD",
+   "src": "warhub"
+  },
+  {
+   "code": "UG9",
+   "name": "Zeon's MS Gray",
+   "hex": "#585B69",
+   "src": "warhub"
+  },
+  {
+   "code": "UG10",
+   "name": "MS Char's Pink",
+   "hex": "#DD6B69",
+   "src": "warhub"
+  },
+  {
+   "code": "UG11",
+   "name": "MS Char's Red",
+   "hex": "#862544",
+   "src": "warhub"
+  },
+  {
+   "code": "UG12",
+   "name": "MS Sazabi Red",
+   "hex": "#D0121B",
+   "src": "warhub"
+  },
+  {
+   "code": "UG13",
+   "name": "A.E.U.G.'s MS Blue",
+   "hex": "#003E97",
+   "src": "warhub"
+  },
+  {
+   "code": "UG14",
+   "name": "MS Light Blue",
+   "hex": "#427BBF",
+   "src": "warhub"
+  },
+  {
+   "code": "UG15",
+   "name": "MS Phantom Gray",
+   "hex": "#000011",
+   "src": "warhub"
+  },
+  {
+   "code": "UG16",
+   "name": "MS Titans Blue 1",
+   "hex": "#080118",
+   "src": "warhub"
+  },
+  {
+   "code": "UG17",
+   "name": "MS Titans Blue 2",
+   "hex": "#020758",
+   "src": "warhub"
+  },
+  {
+   "code": "UG18",
+   "name": "RX-78 White",
+   "hex": "#DEEFE0",
+   "src": "warhub"
+  },
+  {
+   "code": "UG19",
+   "name": "RX-78 Blue",
+   "hex": "#0098D6",
+   "src": "warhub"
+  },
+  {
+   "code": "UG20",
+   "name": "RX-78 Red",
+   "hex": "#E72D1C",
+   "src": "warhub"
+  },
+  {
+   "code": "UG21",
+   "name": "RX-78 Yellow",
+   "hex": "#F9B700",
+   "src": "warhub"
+  },
+  {
+   "code": "UG22",
+   "name": "MS-06S Red",
+   "hex": "#723236",
+   "src": "warhub"
+  },
+  {
+   "code": "UG23",
+   "name": "MS-06S Pink",
+   "hex": "#F05970",
+   "src": "warhub"
+  },
+  {
+   "code": "UG24",
+   "name": "Trans-Am Red Pearl",
+   "hex": "#D91D4E",
+   "src": "warhub"
+  },
+  {
+   "code": "UG25",
+   "name": "Trans-Am Highlight Red",
+   "hex": "#EF3875",
+   "src": "warhub"
+  },
+  {
+   "code": "UG26",
+   "name": "Nu Dark Blue",
+   "hex": "#000037",
+   "src": "warhub"
+  },
+  {
+   "code": "UG27",
+   "name": "Hi-Nu Blue",
+   "hex": "#3663AF",
+   "src": "warhub"
+  },
+  {
+   "code": "UG28",
+   "name": "Hi-Nu Violet",
+   "hex": "#3E3F99",
+   "src": "warhub"
+  },
+  {
+   "code": "UG29",
+   "name": "Hi-Nu Purple",
+   "hex": "#5B2E91",
+   "src": "warhub"
+  }
+ ]
+}

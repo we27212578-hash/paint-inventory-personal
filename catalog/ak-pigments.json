@@ -1,0 +1,145 @@
+{
+ "brand": "AK Interactive",
+ "series": "Pigments",
+ "source": "WarHub/warhub-catalog（MIT 授權，社群整理）",
+ "source_note": "非原廠直接提供的檔案；名稱與色碼以瓶身為準。",
+ "retrieved": "2026-12-27",
+ "swatch_note": "色票是螢幕近似色，不是原廠公布的數值；沒有 hex 的項目表示找不到可靠資料或本身是透明的。",
+ "swatch_sources": {
+  "warhub": "WarHub/warhub-catalog（MIT；多數取自原廠色表與商品圖，其餘來自 miniature-paints）"
+ },
+ "items": [
+  {
+   "code": "AK039",
+   "name": "Black",
+   "hex": "#151515",
+   "src": "warhub"
+  },
+  {
+   "code": "AK040",
+   "name": "Light Dust",
+   "hex": "#B9A179",
+   "src": "warhub"
+  },
+  {
+   "code": "AK041",
+   "name": "North Africa Dust",
+   "hex": "#D9A560",
+   "src": "warhub"
+  },
+  {
+   "code": "AK042",
+   "name": "European Earth",
+   "hex": "#A38A7A",
+   "src": "warhub"
+  },
+  {
+   "code": "AK043",
+   "name": "Medium Rust",
+   "hex": "#722C0F",
+   "src": "warhub"
+  },
+  {
+   "code": "AK044",
+   "name": "Light Rust",
+   "hex": "#97330E",
+   "src": "warhub"
+  },
+  {
+   "code": "AK081",
+   "name": "Dark Earth",
+   "hex": "#552910",
+   "src": "warhub"
+  },
+  {
+   "code": "AK085",
+   "name": "Track Rust",
+   "hex": "#6B220B",
+   "src": "warhub"
+  },
+  {
+   "code": "AK086",
+   "name": "Dark Steel",
+   "hex": "#2C2C2C",
+   "src": "warhub"
+  },
+  {
+   "code": "AK140",
+   "name": "Sienna Soil",
+   "hex": "#CC711B",
+   "src": "warhub"
+  },
+  {
+   "code": "AK141",
+   "name": "Vietnam Earth",
+   "hex": "#BC4717",
+   "src": "warhub"
+  },
+  {
+   "code": "AK142",
+   "name": "White Ashes",
+   "hex": "#BDBDBD",
+   "src": "warhub"
+  },
+  {
+   "code": "AK143",
+   "name": "Burnt Umber",
+   "hex": "#4A200E",
+   "src": "warhub"
+  },
+  {
+   "code": "AK144",
+   "name": "Burnt Rust Red",
+   "hex": "#5B1510",
+   "src": "warhub"
+  },
+  {
+   "code": "AK145",
+   "name": "City Dirt",
+   "hex": "#A79368",
+   "src": "warhub"
+  },
+  {
+   "code": "AK146",
+   "name": "Asphalt Road Dirt",
+   "hex": "#45302F",
+   "src": "warhub"
+  },
+  {
+   "code": "AK147",
+   "name": "Middle East Soil",
+   "hex": "#C59567",
+   "src": "warhub"
+  },
+  {
+   "code": "AK148",
+   "name": "Faded Green",
+   "hex": "#74893E",
+   "src": "warhub"
+  },
+  {
+   "code": "AK2038",
+   "name": "Smoke",
+   "hex": "#190C09",
+   "src": "warhub"
+  },
+  {
+   "code": "AK2041",
+   "name": "Burnt Jet Engine",
+   "hex": "#1E1E1E",
+   "src": "warhub"
+  },
+  {
+   "code": "AK2042",
+   "name": "Dark Rust",
+   "hex": "#5D2B17",
+   "src": "warhub"
+  },
+  {
+   "code": "AK2043",
+   "name": "Ocher Rust",
+   "hex": "#E08309",
+   "src": "warhub"
+  }
+ ]
+}

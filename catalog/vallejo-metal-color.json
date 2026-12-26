@@ -1,0 +1,123 @@
+{
+ "brand": "Vallejo",
+ "series": "Metal Color",
+ "source": "WarHub/warhub-catalog（MIT 授權，社群整理）",
+ "source_note": "非原廠直接提供的檔案；名稱與色碼以瓶身為準。",
+ "retrieved": "2026-12-27",
+ "swatch_note": "色票是螢幕近似色，不是原廠公布的數值；沒有 hex 的項目表示找不到可靠資料或本身是透明的。",
+ "swatch_sources": {
+  "warhub": "WarHub/warhub-catalog（MIT；多數取自原廠色表與商品圖，其餘來自 miniature-paints）"
+ },
+ "items": [
+  {
+   "code": "26.657",
+   "name": "Gloss Metal Varnish 60 ml"
+  },
+  {
+   "code": "77.657",
+   "name": "Gloss Metal Varnish"
+  },
+  {
+   "code": "77.701",
+   "name": "Aluminium",
+   "hex": "#AEAEAE",
+   "src": "warhub"
+  },
+  {
+   "code": "77.702",
+   "name": "Duraluminium",
+   "hex": "#A4A4A4",
+   "src": "warhub"
+  },
+  {
+   "code": "77.703",
+   "name": "Dark Aluminium",
+   "hex": "#949496",
+   "src": "warhub"
+  },
+  {
+   "code": "77.704",
+   "name": "Pale Burnt Metal",
+   "hex": "#A9A9A9",
+   "src": "warhub"
+  },
+  {
+   "code": "77.706",
+   "name": "White Aluminium",
+   "hex": "#BAB9BE",
+   "src": "warhub"
+  },
+  {
+   "code": "77.707",
+   "name": "Chrome",
+   "hex": "#AFAFAF",
+   "src": "warhub"
+  },
+  {
+   "code": "77.710",
+   "name": "Copper",
+   "hex": "#9C8F87",
+   "src": "warhub"
+  },
+  {
+   "code": "77.711",
+   "name": "Magnesium",
+   "hex": "#858585",
+   "src": "warhub"
+  },
+  {
+   "code": "77.712",
+   "name": "Steel",
+   "hex": "#757573",
+   "src": "warhub"
+  },
+  {
+   "code": "77.713",
+   "name": "Jet Exhaust",
+   "hex": "#797979",
+   "src": "warhub"
+  },
+  {
+   "code": "77.716",
+   "name": "Semi Matt Aluminium",
+   "hex": "#C0C1C3",
+   "src": "warhub"
+  },
+  {
+   "code": "77.717",
+   "name": "Dull Aluminium",
+   "hex": "#BBBBBB",
+   "src": "warhub"
+  },
+  {
+   "code": "77.720",
+   "name": "Gunmetal Grey",
+   "hex": "#737373",
+   "src": "warhub"
+  },
+  {
+   "code": "77.721",
+   "name": "Burnt Iron",
+   "hex": "#7D7D7B",
+   "src": "warhub"
+  },
+  {
+   "code": "77.723",
+   "name": "Exhaust Manifold",
+   "hex": "#7D7D7B",
+   "src": "warhub"
+  },
+  {
+   "code": "77.724",
+   "name": "Silver",
+   "hex": "#A0A0A0",
+   "src": "warhub"
+  },
+  {
+   "code": "77.725",
+   "name": "Gold",
+   "hex": "#AAA184",
+   "src": "warhub"
+  }
+ ]
+}

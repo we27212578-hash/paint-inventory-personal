@@ -1,0 +1,251 @@
+{
+ "brand": "AK Interactive",
+ "series": "The Inks",
+ "source": "WarHub/warhub-catalog（MIT 授權，社群整理）",
+ "source_note": "非原廠直接提供的檔案；名稱與色碼以瓶身為準。",
+ "retrieved": "2026-12-27",
+ "swatch_note": "色票是螢幕近似色，不是原廠公布的數值；沒有 hex 的項目表示找不到可靠資料或本身是透明的。",
+ "swatch_sources": {
+  "warhub": "WarHub/warhub-catalog（MIT；多數取自原廠色表與商品圖，其餘來自 miniature-paints）"
+ },
+ "items": [
+  {
+   "code": "AK11219",
+   "name": "Sepia",
+   "hex": "#230D00",
+   "src": "warhub"
+  },
+  {
+   "code": "AK11220",
+   "name": "Turquoise",
+   "hex": "#005E5E",
+   "src": "warhub"
+  },
+  {
+   "code": "AK11221",
+   "name": "Skin",
+   "hex": "#943718",
+   "src": "warhub"
+  },
+  {
+   "code": "AK11222",
+   "name": "Sooty Black",
+   "hex": "#5F5D48",
+   "src": "warhub"
+  },
+  {
+   "code": "AK11223",
+   "name": "Carbon Black",
+   "hex": "#110801",
+   "src": "warhub"
+  },
+  {
+   "code": "AK11224",
+   "name": "Purple",
+   "hex": "#B47C89",
+   "src": "warhub"
+  },
+  {
+   "code": "AK11225",
+   "name": "Luminous Green",
+   "hex": "#73B72C",
+   "src": "warhub"
+  },
+  {
+   "code": "AK11226",
+   "name": "Dark Green",
+   "hex": "#01663E",
+   "src": "warhub"
+  },
+  {
+   "code": "AK11227",
+   "name": "Penetrating Red",
+   "hex": "#B64026",
+   "src": "warhub"
+  },
+  {
+   "code": "AK11228",
+   "name": "Night Blue",
+   "hex": "#0B1C26",
+   "src": "warhub"
+  },
+  {
+   "code": "AK11229",
+   "name": "Burnt Umber",
+   "hex": "#1D1405",
+   "src": "warhub"
+  },
+  {
+   "code": "AK11230",
+   "name": "Titanium White",
+   "hex": "#FFFFFF",
+   "src": "warhub"
+  },
+  {
+   "code": "AK16001",
+   "name": "Wood Brown",
+   "hex": "#2A140F",
+   "src": "warhub"
+  },
+  {
+   "code": "AK16002",
+   "name": "Deep Blue",
+   "hex": "#001B40",
+   "src": "warhub"
+  },
+  {
+   "code": "AK16003",
+   "name": "Pure Magenta",
+   "hex": "#7D1D2D",
+   "src": "warhub"
+  },
+  {
+   "code": "AK16004",
+   "name": "Night Purple",
+   "hex": "#170537",
+   "src": "warhub"
+  },
+  {
+   "code": "AK16005",
+   "name": "Black",
+   "hex": "#241F1F",
+   "src": "warhub"
+  },
+  {
+   "code": "AK16006",
+   "name": "Primary Yellow",
+   "hex": "#FFD100",
+   "src": "warhub"
+  },
+  {
+   "code": "AK16007",
+   "name": "Camo Green",
+   "hex": "#1C311E",
+   "src": "warhub"
+  },
+  {
+   "code": "AK16008",
+   "name": "Nature Green",
+   "hex": "#00823A",
+   "src": "warhub"
+  },
+  {
+   "code": "AK16009",
+   "name": "Blood Scarlet",
+   "hex": "#C6271E",
+   "src": "warhub"
+  },
+  {
+   "code": "AK16010",
+   "name": "Intense Sienna",
+   "hex": "#592217",
+   "src": "warhub"
+  },
+  {
+   "code": "AK16011",
+   "name": "Brown Black",
+   "hex": "#2C281F",
+   "src": "warhub"
+  },
+  {
+   "code": "AK16012",
+   "name": "Fire Orange",
+   "hex": "#EA5A0B",
+   "src": "warhub"
+  },
+  {
+   "code": "AK16013",
+   "name": "Inmaculate White"
+  },
+  {
+   "code": "AK16014",
+   "name": "Ocean Blue",
+   "hex": "#133C6B",
+   "src": "warhub"
+  },
+  {
+   "code": "AK16041",
+   "name": "Fluor Magenta",
+   "hex": "#E50068",
+   "src": "warhub"
+  },
+  {
+   "code": "AK16042",
+   "name": "Fluor Red",
+   "hex": "#E40134",
+   "src": "warhub"
+  },
+  {
+   "code": "AK16043",
+   "name": "Fluor Orange",
+   "hex": "#ED6F03",
+   "src": "warhub"
+  },
+  {
+   "code": "AK16044",
+   "name": "Fluor Yellow",
+   "hex": "#FFED00",
+   "src": "warhub"
+  },
+  {
+   "code": "AK16045",
+   "name": "Fluor Green",
+   "hex": "#AFCA13",
+   "src": "warhub"
+  },
+  {
+   "code": "AK16046",
+   "name": "Fluor Blue",
+   "hex": "#024B98",
+   "src": "warhub"
+  },
+  {
+   "code": "AK16047",
+   "name": "Mahogani",
+   "hex": "#4F3212",
+   "src": "warhub"
+  },
+  {
+   "code": "AK16048",
+   "name": "Crimson",
+   "hex": "#651B20",
+   "src": "warhub"
+  },
+  {
+   "code": "AK16049",
+   "name": "Lime Green",
+   "hex": "#8CBE22",
+   "src": "warhub"
+  },
+  {
+   "code": "AK16050",
+   "name": "Toad Green",
+   "hex": "#1D421E",
+   "src": "warhub"
+  },
+  {
+   "code": "AK16051",
+   "name": "Forge Red",
+   "hex": "#E53B2C",
+   "src": "warhub"
+  },
+  {
+   "code": "AK16052",
+   "name": "Eggplant",
+   "hex": "#392266",
+   "src": "warhub"
+  },
+  {
+   "code": "AK16053",
+   "name": "Light Wood",
+   "hex": "#EAB426",
+   "src": "warhub"
+  },
+  {
+   "code": "AK16054",
+   "name": "Cyan",
+   "hex": "#009EE3",
+   "src": "warhub"
+  }
+ ]
+}

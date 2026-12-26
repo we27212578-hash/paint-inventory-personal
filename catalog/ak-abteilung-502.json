@@ -1,0 +1,325 @@
+{
+ "brand": "AK Interactive",
+ "series": "Abteilung 502 油畫顏料",
+ "source": "WarHub/warhub-catalog（MIT 授權，社群整理）",
+ "source_note": "非原廠直接提供的檔案；名稱與色碼以瓶身為準。",
+ "retrieved": "2026-12-27",
+ "swatch_note": "色票是螢幕近似色，不是原廠公布的數值；沒有 hex 的項目表示找不到可靠資料或本身是透明的。",
+ "swatch_sources": {
+  "warhub": "WarHub/warhub-catalog（MIT；多數取自原廠色表與商品圖，其餘來自 miniature-paints）"
+ },
+ "items": [
+  {
+   "code": "AKABT001",
+   "name": "Titanium White/Snow White",
+   "hex": "#FFFFFF",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT002",
+   "name": "Sepia",
+   "hex": "#1D1612",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT003",
+   "name": "Dust",
+   "hex": "#A9978F",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT004",
+   "name": "Bitume",
+   "hex": "#160A09",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT005",
+   "name": "Smoke",
+   "hex": "#111619",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT006",
+   "name": "Burnt Umber/Brown Wash",
+   "hex": "#452314",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT007",
+   "name": "Raw Umber/Industrial Earth",
+   "hex": "#332313",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT010",
+   "name": "Royal Yellow",
+   "hex": "#F6A81C",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT015",
+   "name": "Cassel Earth/Shadow Brown",
+   "hex": "#1C150F",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT020",
+   "name": "Indian Yellow/Faded Dark Yellow",
+   "hex": "#E7680A",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT025",
+   "name": "Warm Red",
+   "hex": "#A31F16",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT030",
+   "name": "Cobalt Blue/Faded Navy Blue",
+   "hex": "#15172D",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT035",
+   "name": "Buff",
+   "hex": "#D4BB98",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT040",
+   "name": "Sap Green/Faded Green",
+   "hex": "#112218",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT050",
+   "name": "Cinnabar Green",
+   "hex": "#4A511D",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT060",
+   "name": "Red Ochre/Light Rust",
+   "hex": "#9E3E16",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT070",
+   "name": "Burnt Sienna/Dark Rust",
+   "hex": "#47261C",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT092",
+   "name": "Flesh Ocher",
+   "hex": "#BD7619",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT093",
+   "name": "Raw Sienna/Earth",
+   "hex": "#955B18",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT094",
+   "name": "Green Grass",
+   "hex": "#387931",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT100",
+   "name": "Neutral Grey",
+   "hex": "#7C786F",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT110",
+   "name": "Ivory Black",
+   "hex": "#020303",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT120",
+   "name": "Red",
+   "hex": "#CE1C2F",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT125",
+   "name": "Light Mud",
+   "hex": "#BD9F82",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT130",
+   "name": "Dark Mud",
+   "hex": "#422D1D",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT135",
+   "name": "Light Flesh Tone",
+   "hex": "#FBD5BA",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT140",
+   "name": "Basic Flesh Tone",
+   "hex": "#F7C0A0",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT145",
+   "name": "Sunny Flesh Tone",
+   "hex": "#F3BD79",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT155",
+   "name": "Naples Yellow/Light Sand",
+   "hex": "#FDEE68",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT165",
+   "name": "Faded White",
+   "hex": "#B4B3B0",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT170",
+   "name": "Light Grey",
+   "hex": "#ADC1BE",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT190",
+   "name": "Faded Flesh",
+   "hex": "#DF6D76",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT215",
+   "name": "Flesh Shadow",
+   "hex": "#602618",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT235",
+   "name": "Intense Blue",
+   "hex": "#0B4977",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT240",
+   "name": "Cream Brown",
+   "hex": "#908680",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT250",
+   "name": "Magenta",
+   "hex": "#9E1259",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT255",
+   "name": "Paynes Grey",
+   "hex": "#0A1620",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT505",
+   "name": "Madder Carmin",
+   "hex": "#781422",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT510",
+   "name": "Starship Filth",
+   "hex": "#1F1F1C",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT515",
+   "name": "Turquoise Lights",
+   "hex": "#00927B",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT530",
+   "name": "Lemon Yellow",
+   "hex": "#FEEB33",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT535",
+   "name": "Primary Yellow",
+   "hex": "#FEE00A",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT540",
+   "name": "Cyan",
+   "hex": "#006BAF",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT545",
+   "name": "Prussian Blue",
+   "hex": "#090C18",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT550",
+   "name": "Emerald Green",
+   "hex": "#002C24",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT555",
+   "name": "Permanent Violet",
+   "hex": "#311334",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT560",
+   "name": "Cadmium Red",
+   "hex": "#851715",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT605",
+   "name": "Vermilion",
+   "hex": "#E1231B",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT610",
+   "name": "Ochre",
+   "hex": "#C27D18",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT615",
+   "name": "Olive Green",
+   "hex": "#292E0C",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT620",
+   "name": "Purple",
+   "hex": "#49257F",
+   "src": "warhub"
+  },
+  {
+   "code": "AKABT625",
+   "name": "Orange",
+   "hex": "#E74515",
+   "src": "warhub"
+  }
+ ]
+}

@@ -1,0 +1,623 @@
+{
+ "brand": "Vallejo",
+ "series": "Game Air",
+ "source": "WarHub/warhub-catalog（MIT 授權，社群整理）",
+ "source_note": "非原廠直接提供的檔案；名稱與色碼以瓶身為準。",
+ "retrieved": "2026-12-27",
+ "swatch_note": "色票是螢幕近似色，不是原廠公布的數值；沒有 hex 的項目表示找不到可靠資料或本身是透明的。",
+ "swatch_sources": {
+  "warhub": "WarHub/warhub-catalog（MIT；多數取自原廠色表與商品圖，其餘來自 miniature-paints）"
+ },
+ "items": [
+  {
+   "code": "72.701",
+   "name": "Dead White",
+   "hex": "#FFFFFF",
+   "src": "warhub"
+  },
+  {
+   "code": "72.703",
+   "name": "Pale Flesh",
+   "hex": "#FADACF",
+   "src": "warhub"
+  },
+  {
+   "code": "72.704",
+   "name": "Elf Skin Tone",
+   "hex": "#E7AE81",
+   "src": "warhub"
+  },
+  {
+   "code": "72.705",
+   "name": "Moon Yellow",
+   "hex": "#FCBC02",
+   "src": "warhub"
+  },
+  {
+   "code": "72.706",
+   "name": "Sun Yellow",
+   "hex": "#F6B422",
+   "src": "warhub"
+  },
+  {
+   "code": "72.707",
+   "name": "Gold Yellow",
+   "hex": "#F19A00",
+   "src": "warhub"
+  },
+  {
+   "code": "72.708",
+   "name": "Orange Fire",
+   "hex": "#EA632B",
+   "src": "warhub"
+  },
+  {
+   "code": "72.709",
+   "name": "Hot Orange",
+   "hex": "#E64C2A",
+   "src": "warhub"
+  },
+  {
+   "code": "72.710",
+   "name": "Bloody Red",
+   "hex": "#CD3230",
+   "src": "warhub"
+  },
+  {
+   "code": "72.711",
+   "name": "Gory Red",
+   "hex": "#693B3D",
+   "src": "warhub"
+  },
+  {
+   "code": "72.712",
+   "name": "Scarlet Red",
+   "hex": "#9C122C",
+   "src": "warhub"
+  },
+  {
+   "code": "72.713",
+   "name": "Squid Pink",
+   "hex": "#DA88B8",
+   "src": "warhub"
+  },
+  {
+   "code": "72.714",
+   "name": "Warlord Purple",
+   "hex": "#B0376D",
+   "src": "warhub"
+  },
+  {
+   "code": "72.715",
+   "name": "Hexed Lichen",
+   "hex": "#39373A",
+   "src": "warhub"
+  },
+  {
+   "code": "72.720",
+   "name": "Imperial Blue",
+   "hex": "#04316A",
+   "src": "warhub"
+  },
+  {
+   "code": "72.721",
+   "name": "Magic Blue",
+   "hex": "#026EB6",
+   "src": "warhub"
+  },
+  {
+   "code": "72.722",
+   "name": "Ultramarine Blue",
+   "hex": "#1D548A",
+   "src": "warhub"
+  },
+  {
+   "code": "72.723",
+   "name": "Electric Blue",
+   "hex": "#2E95B4",
+   "src": "warhub"
+  },
+  {
+   "code": "72.728",
+   "name": "Dark Green",
+   "hex": "#274E39",
+   "src": "warhub"
+  },
+  {
+   "code": "72.729",
+   "name": "Sick Green",
+   "hex": "#246B49",
+   "src": "warhub"
+  },
+  {
+   "code": "72.730",
+   "name": "Goblin Green",
+   "hex": "#6B7342",
+   "src": "warhub"
+  },
+  {
+   "code": "72.732",
+   "name": "Scorpy Green",
+   "hex": "#80AF49",
+   "src": "warhub"
+  },
+  {
+   "code": "72.733",
+   "name": "Light Livery Green",
+   "hex": "#92BD16",
+   "src": "warhub"
+  },
+  {
+   "code": "72.734",
+   "name": "Bone White",
+   "hex": "#C3B89C",
+   "src": "warhub"
+  },
+  {
+   "code": "72.735",
+   "name": "Dead Flesh",
+   "hex": "#C8BC8A",
+   "src": "warhub"
+  },
+  {
+   "code": "72.736",
+   "name": "Bronze Flesh Tone",
+   "hex": "#EF9849",
+   "src": "warhub"
+  },
+  {
+   "code": "72.740",
+   "name": "Cobra Leather",
+   "hex": "#855C26",
+   "src": "warhub"
+  },
+  {
+   "code": "72.741",
+   "name": "Dwarf Skin",
+   "hex": "#D99169",
+   "src": "warhub"
+  },
+  {
+   "code": "72.743",
+   "name": "Beasty Brown",
+   "hex": "#7A543D",
+   "src": "warhub"
+  },
+  {
+   "code": "72.744",
+   "name": "Dark Flesh Tone",
+   "hex": "#5B4844",
+   "src": "warhub"
+  },
+  {
+   "code": "72.745",
+   "name": "Charred Brown",
+   "hex": "#4D4542",
+   "src": "warhub"
+  },
+  {
+   "code": "72.747",
+   "name": "Wolf Grey",
+   "hex": "#ACBDCD",
+   "src": "warhub"
+  },
+  {
+   "code": "72.748",
+   "name": "Sombre Grey",
+   "hex": "#576878",
+   "src": "warhub"
+  },
+  {
+   "code": "72.749",
+   "name": "Stone Wall Grey",
+   "hex": "#A1A2A4",
+   "src": "warhub"
+  },
+  {
+   "code": "72.750",
+   "name": "Cold Grey",
+   "hex": "#828385",
+   "src": "warhub"
+  },
+  {
+   "code": "72.751",
+   "name": "Black",
+   "hex": "#010101",
+   "src": "warhub"
+  },
+  {
+   "code": "72.752",
+   "name": "Silver",
+   "hex": "#A7ACB0",
+   "src": "warhub"
+  },
+  {
+   "code": "72.753",
+   "name": "Chain Mail Silver",
+   "hex": "#AEAEAE",
+   "src": "warhub"
+  },
+  {
+   "code": "72.754",
+   "name": "Gunmetal",
+   "hex": "#6E6F71",
+   "src": "warhub"
+  },
+  {
+   "code": "72.755",
+   "name": "Polished Gold",
+   "hex": "#EBAE00",
+   "src": "warhub"
+  },
+  {
+   "code": "72.756",
+   "name": "Glorious Gold",
+   "hex": "#C4905E",
+   "src": "warhub"
+  },
+  {
+   "code": "72.757",
+   "name": "Bright Bronze",
+   "hex": "#95664C",
+   "src": "warhub"
+  },
+  {
+   "code": "72.758",
+   "name": "Brassy Brass",
+   "hex": "#A15323",
+   "src": "warhub"
+  },
+  {
+   "code": "72.761",
+   "name": "Khaki",
+   "hex": "#AA9D73",
+   "src": "warhub"
+  },
+  {
+   "code": "72.762",
+   "name": "Earth",
+   "hex": "#7B6848",
+   "src": "warhub"
+  },
+  {
+   "code": "72.763",
+   "name": "Desert Yellow",
+   "hex": "#A7844E",
+   "src": "warhub"
+  },
+  {
+   "code": "72.769",
+   "name": "Flesh",
+   "hex": "#F6BD90",
+   "src": "warhub"
+  },
+  {
+   "code": "72.770",
+   "name": "Burned Flesh",
+   "hex": "#A26641",
+   "src": "warhub"
+  },
+  {
+   "code": "72.771",
+   "name": "Barbarian Flesh",
+   "hex": "#A17C62",
+   "src": "warhub"
+  },
+  {
+   "code": "72.772",
+   "name": "Red Terracotta",
+   "hex": "#79423D",
+   "src": "warhub"
+  },
+  {
+   "code": "72.776",
+   "name": "Alien Purple",
+   "hex": "#6D62A6",
+   "src": "warhub"
+  },
+  {
+   "code": "76.001",
+   "name": "Dead White",
+   "hex": "#FFFFFF",
+   "src": "warhub"
+  },
+  {
+   "code": "76.003",
+   "name": "Pale Flesh",
+   "hex": "#CBA37F",
+   "src": "warhub"
+  },
+  {
+   "code": "76.004",
+   "name": "Elf Skin Tone",
+   "hex": "#CA8854",
+   "src": "warhub"
+  },
+  {
+   "code": "76.005",
+   "name": "Moon Yellow",
+   "hex": "#EEB800",
+   "src": "warhub"
+  },
+  {
+   "code": "76.006",
+   "name": "Sun Yellow",
+   "hex": "#F6A300",
+   "src": "warhub"
+  },
+  {
+   "code": "76.007",
+   "name": "Gold Yellow",
+   "hex": "#D67419",
+   "src": "warhub"
+  },
+  {
+   "code": "76.008",
+   "name": "Orange Fire",
+   "hex": "#EB5B1E",
+   "src": "warhub"
+  },
+  {
+   "code": "76.010",
+   "name": "Bloody Red",
+   "hex": "#D41C1C",
+   "src": "warhub"
+  },
+  {
+   "code": "76.012",
+   "name": "Scarlet Red",
+   "hex": "#761E1D",
+   "src": "warhub"
+  },
+  {
+   "code": "76.013",
+   "name": "Squid Pink",
+   "hex": "#C778A5",
+   "src": "warhub"
+  },
+  {
+   "code": "76.014",
+   "name": "Warlord Purple",
+   "hex": "#841E4D",
+   "src": "warhub"
+  },
+  {
+   "code": "76.016",
+   "name": "Royal Purple",
+   "hex": "#302337",
+   "src": "warhub"
+  },
+  {
+   "code": "76.019",
+   "name": "Night Blue",
+   "hex": "#202430",
+   "src": "warhub"
+  },
+  {
+   "code": "76.020",
+   "name": "Imperial Blue",
+   "hex": "#262A47",
+   "src": "warhub"
+  },
+  {
+   "code": "76.021",
+   "name": "Magic Blue",
+   "hex": "#0069AA",
+   "src": "warhub"
+  },
+  {
+   "code": "76.022",
+   "name": "Ultramarine Blue",
+   "hex": "#383967",
+   "src": "warhub"
+  },
+  {
+   "code": "76.023",
+   "name": "Electric Blue",
+   "hex": "#4399B2",
+   "src": "warhub"
+  },
+  {
+   "code": "76.024",
+   "name": "Turquoise",
+   "hex": "#016160",
+   "src": "warhub"
+  },
+  {
+   "code": "76.026",
+   "name": "Jade Green",
+   "hex": "#007155",
+   "src": "warhub"
+  },
+  {
+   "code": "76.027",
+   "name": "Scurvy Green",
+   "hex": "#1F4D43",
+   "src": "warhub"
+  },
+  {
+   "code": "76.028",
+   "name": "Dark Green"
+  },
+  {
+   "code": "76.031",
+   "name": "Camouflage Green",
+   "hex": "#8B7732",
+   "src": "warhub"
+  },
+  {
+   "code": "76.032",
+   "name": "Scorpy Green",
+   "hex": "#4F8436",
+   "src": "warhub"
+  },
+  {
+   "code": "76.034",
+   "name": "Bone White",
+   "hex": "#D4C9A9",
+   "src": "warhub"
+  },
+  {
+   "code": "76.035",
+   "name": "Dead Flesh",
+   "hex": "#C3AA4D",
+   "src": "warhub"
+  },
+  {
+   "code": "76.036",
+   "name": "Bronze Brown",
+   "hex": "#B16921",
+   "src": "warhub"
+  },
+  {
+   "code": "76.040",
+   "name": "Leather Brown",
+   "hex": "#8D5E2A",
+   "src": "warhub"
+  },
+  {
+   "code": "76.042",
+   "name": "Parasite Brown",
+   "hex": "#A35C1E",
+   "src": "warhub"
+  },
+  {
+   "code": "76.043",
+   "name": "Beasty Brown",
+   "hex": "#7C5222",
+   "src": "warhub"
+  },
+  {
+   "code": "76.045",
+   "name": "Charred Brown",
+   "hex": "#422A26",
+   "src": "warhub"
+  },
+  {
+   "code": "76.047",
+   "name": "Wolf Grey",
+   "hex": "#C3D1D1",
+   "src": "warhub"
+  },
+  {
+   "code": "76.048",
+   "name": "Sombre Grey",
+   "hex": "#535D69",
+   "src": "warhub"
+  },
+  {
+   "code": "76.049",
+   "name": "Stonewall Grey",
+   "hex": "#9C9384",
+   "src": "warhub"
+  },
+  {
+   "code": "76.050",
+   "name": "Neutral Grey",
+   "hex": "#3E4244",
+   "src": "warhub"
+  },
+  {
+   "code": "76.051",
+   "name": "Black",
+   "hex": "#000000",
+   "src": "warhub"
+  },
+  {
+   "code": "76.062",
+   "name": "Earth",
+   "hex": "#775730",
+   "src": "warhub"
+  },
+  {
+   "code": "76.063",
+   "name": "Desert Yellow",
+   "hex": "#996732",
+   "src": "warhub"
+  },
+  {
+   "code": "76.071",
+   "name": "Barbarian Skin",
+   "hex": "#926641",
+   "src": "warhub"
+  },
+  {
+   "code": "76.076",
+   "name": "Alien Purple",
+   "hex": "#7161A8",
+   "src": "warhub"
+  },
+  {
+   "code": "76.100",
+   "name": "Rosy Flesh",
+   "hex": "#E58A6B",
+   "src": "warhub"
+  },
+  {
+   "code": "76.107",
+   "name": "Athena Skin",
+   "hex": "#C85B54",
+   "src": "warhub"
+  },
+  {
+   "code": "76.109",
+   "name": "Toxic Yellow",
+   "hex": "#E8D457",
+   "src": "warhub"
+  },
+  {
+   "code": "76.111",
+   "name": "Nocturnal Red",
+   "hex": "#551C22",
+   "src": "warhub"
+  },
+  {
+   "code": "76.114",
+   "name": "Lustful Purple",
+   "hex": "#B78BBC",
+   "src": "warhub"
+  },
+  {
+   "code": "76.115",
+   "name": "Grunge Brown",
+   "hex": "#864326",
+   "src": "warhub"
+  },
+  {
+   "code": "76.116",
+   "name": "Midnight Purple",
+   "hex": "#2D1E33",
+   "src": "warhub"
+  },
+  {
+   "code": "76.118",
+   "name": "Sunrise Blue",
+   "hex": "#73C9EC",
+   "src": "warhub"
+  },
+  {
+   "code": "76.120",
+   "name": "Abyssal Turquoise",
+   "hex": "#1B3E54",
+   "src": "warhub"
+  },
+  {
+   "code": "76.121",
+   "name": "Ghost Green",
+   "hex": "#83C192",
+   "src": "warhub"
+  },
+  {
+   "code": "76.122",
+   "name": "Bile Green",
+   "hex": "#D5D900",
+   "src": "warhub"
+  },
+  {
+   "code": "76.123",
+   "name": "Angel Green",
+   "hex": "#324D2C",
+   "src": "warhub"
+  }
+ ]
+}

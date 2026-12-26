@@ -5,6 +5,6 @@
   "engines": { "node": ">=18" },
   "scripts": {
     "start": "node server/server.mjs --open",
-    "test": "node --test server/server.test.mjs"
+    "test": "node --test server/server.test.mjs catalog/catalog.test.mjs"
   }
 }

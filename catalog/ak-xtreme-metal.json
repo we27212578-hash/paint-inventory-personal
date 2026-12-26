@@ -1,0 +1,167 @@
+{
+ "brand": "AK Interactive",
+ "series": "Xtreme Metal",
+ "source": "WarHub/warhub-catalog（MIT 授權，社群整理）",
+ "source_note": "非原廠直接提供的檔案；名稱與色碼以瓶身為準。",
+ "retrieved": "2026-12-27",
+ "swatch_note": "色票是螢幕近似色，不是原廠公布的數值；沒有 hex 的項目表示找不到可靠資料或本身是透明的。",
+ "swatch_sources": {
+  "warhub": "WarHub/warhub-catalog（MIT；多數取自原廠色表與商品圖，其餘來自 miniature-paints）"
+ },
+ "items": [
+  {
+   "code": "AK470",
+   "name": "Xtreme Cleaner and Thinner"
+  },
+  {
+   "code": "AK471",
+   "name": "Xtreme Metal Black Base 30ml",
+   "hex": "#141414",
+   "src": "warhub"
+  },
+  {
+   "code": "AK472",
+   "name": "Xtreme Metal Gold 30ml",
+   "hex": "#C29403",
+   "src": "warhub"
+  },
+  {
+   "code": "AK473",
+   "name": "Xtreme Metal Copper 30ml",
+   "hex": "#732E0F",
+   "src": "warhub"
+  },
+  {
+   "code": "AK474",
+   "name": "Xtreme Metal Bronze 30ml",
+   "hex": "#714313",
+   "src": "warhub"
+  },
+  {
+   "code": "AK475",
+   "name": "Xtreme Metal Brass 30ml",
+   "hex": "#7B5B00",
+   "src": "warhub"
+  },
+  {
+   "code": "AK476",
+   "name": "Xtreme Metal Steel 30ml",
+   "hex": "#676767",
+   "src": "warhub"
+  },
+  {
+   "code": "AK477",
+   "name": "Xtreme Metal Chrome 30ml",
+   "hex": "#BBBBBB",
+   "src": "warhub"
+  },
+  {
+   "code": "AK478",
+   "name": "Xtreme Metal White Aluminium 30ml",
+   "hex": "#C9C9C9",
+   "src": "warhub"
+  },
+  {
+   "code": "AK479",
+   "name": "Xtreme Metal Aluminium 30ml",
+   "hex": "#B2B2B2",
+   "src": "warhub"
+  },
+  {
+   "code": "AK480",
+   "name": "Xtreme Metal Dark Aluminium 30ml",
+   "hex": "#979797",
+   "src": "warhub"
+  },
+  {
+   "code": "AK481",
+   "name": "Xtreme Metal Polished Aluminium 30ml",
+   "hex": "#B2B2B2",
+   "src": "warhub"
+  },
+  {
+   "code": "AK482",
+   "name": "Xtreme Metal Duraluminium 30ml",
+   "hex": "#A7A692",
+   "src": "warhub"
+  },
+  {
+   "code": "AK483",
+   "name": "Xtreme Metal Gun Metal 30ml",
+   "hex": "#414141",
+   "src": "warhub"
+  },
+  {
+   "code": "AK484",
+   "name": "Xtreme Metal Burnt Metal 30ml",
+   "hex": "#150C02",
+   "src": "warhub"
+  },
+  {
+   "code": "AK485",
+   "name": "Xtreme Metal Pale Burnt Metal 30ml",
+   "hex": "#463E33",
+   "src": "warhub"
+  },
+  {
+   "code": "AK486",
+   "name": "Xtreme Metal Jet Exhaust 30ml",
+   "hex": "#232228",
+   "src": "warhub"
+  },
+  {
+   "code": "AK487",
+   "name": "Xtreme Metal Metallic Blue 30ml",
+   "hex": "#303C48",
+   "src": "warhub"
+  },
+  {
+   "code": "AK488",
+   "name": "Xtreme Metal Matte Aluminium 30 Ml",
+   "hex": "#B1B1B1",
+   "src": "warhub"
+  },
+  {
+   "code": "AK669",
+   "name": "Xtreme Metal Titanium 30ml",
+   "hex": "#948B86",
+   "src": "warhub"
+  },
+  {
+   "code": "AK670",
+   "name": "Xtreme Metal Stainless Steel 30ml",
+   "hex": "#B0B0B0",
+   "src": "warhub"
+  },
+  {
+   "code": "AK671",
+   "name": "Xtreme Metal Metallic Smoke 30ml",
+   "hex": "#58484B",
+   "src": "warhub"
+  },
+  {
+   "code": "AK672",
+   "name": "Xtreme Metal Pale Brass 30ml",
+   "hex": "#B9A98F",
+   "src": "warhub"
+  },
+  {
+   "code": "AK674",
+   "name": "Xtreme Metal Metallic Purple 30ml",
+   "hex": "#97789F",
+   "src": "warhub"
+  },
+  {
+   "code": "AK757",
+   "name": "Black Primer and Microfiller"
+  },
+  {
+   "code": "AK758",
+   "name": "Grey Primer and Microfiller"
+  },
+  {
+   "code": "AK759",
+   "name": "White Primer and Microfiller"
+  }
+ ]
+}

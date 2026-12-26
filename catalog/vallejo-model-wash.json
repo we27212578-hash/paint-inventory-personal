@@ -1,0 +1,155 @@
+{
+ "brand": "Vallejo",
+ "series": "Model Wash",
+ "source": "WarHub/warhub-catalog（MIT 授權，社群整理）",
+ "source_note": "非原廠直接提供的檔案；名稱與色碼以瓶身為準。",
+ "retrieved": "2026-12-27",
+ "swatch_note": "色票是螢幕近似色，不是原廠公布的數值；沒有 hex 的項目表示找不到可靠資料或本身是透明的。",
+ "swatch_sources": {
+  "warhub": "WarHub/warhub-catalog（MIT；多數取自原廠色表與商品圖，其餘來自 miniature-paints）"
+ },
+ "items": [
+  {
+   "code": "74.501",
+   "name": "White 18 ml"
+  },
+  {
+   "code": "74.505",
+   "name": "Light Rust 18 ml",
+   "hex": "#EB7717",
+   "src": "warhub"
+  },
+  {
+   "code": "74.506",
+   "name": "Rust 18 ml",
+   "hex": "#C94908",
+   "src": "warhub"
+  },
+  {
+   "code": "74.513",
+   "name": "Brown 18 ml",
+   "hex": "#925022",
+   "src": "warhub"
+  },
+  {
+   "code": "74.517",
+   "name": "Dark Grey 18 ml",
+   "hex": "#323228",
+   "src": "warhub"
+  },
+  {
+   "code": "74.521",
+   "name": "Oiled Earth 18 ml",
+   "hex": "#6D5B4F",
+   "src": "warhub"
+  },
+  {
+   "code": "76.501",
+   "name": "White",
+   "hex": "#FFFFFF",
+   "src": "warhub"
+  },
+  {
+   "code": "76.503",
+   "name": "Dark Yellow",
+   "hex": "#CBB126",
+   "src": "warhub"
+  },
+  {
+   "code": "76.505",
+   "name": "Light Rust",
+   "hex": "#C97932",
+   "src": "warhub"
+  },
+  {
+   "code": "76.506",
+   "name": "Rust",
+   "hex": "#D07D5B",
+   "src": "warhub"
+  },
+  {
+   "code": "76.507",
+   "name": "Dark Rust",
+   "hex": "#B65A45",
+   "src": "warhub"
+  },
+  {
+   "code": "76.512",
+   "name": "Dark Green",
+   "hex": "#74712A",
+   "src": "warhub"
+  },
+  {
+   "code": "76.513",
+   "name": "Brown",
+   "hex": "#7B5F47",
+   "src": "warhub"
+  },
+  {
+   "code": "76.514",
+   "name": "Dark Brown",
+   "hex": "#6D504A",
+   "src": "warhub"
+  },
+  {
+   "code": "76.515",
+   "name": "Light Grey",
+   "hex": "#C3C3C1",
+   "src": "warhub"
+  },
+  {
+   "code": "76.516",
+   "name": "Off-Grey",
+   "hex": "#656563",
+   "src": "warhub"
+  },
+  {
+   "code": "76.517",
+   "name": "Dark Grey",
+   "hex": "#52514F",
+   "src": "warhub"
+  },
+  {
+   "code": "76.518",
+   "name": "Black",
+   "hex": "#323031",
+   "src": "warhub"
+  },
+  {
+   "code": "76.519",
+   "name": "Olive Green",
+   "hex": "#455845",
+   "src": "warhub"
+  },
+  {
+   "code": "76.520",
+   "name": "Dark Khaki Green",
+   "hex": "#8C724F",
+   "src": "warhub"
+  },
+  {
+   "code": "76.521",
+   "name": "Oiled Earth",
+   "hex": "#665C53",
+   "src": "warhub"
+  },
+  {
+   "code": "76.522",
+   "name": "Desert Dust",
+   "hex": "#E3CDA4",
+   "src": "warhub"
+  },
+  {
+   "code": "76.523",
+   "name": "European Dust",
+   "hex": "#8C6B4A",
+   "src": "warhub"
+  },
+  {
+   "code": "76.524",
+   "name": "Blue Grey",
+   "hex": "#91A2A9",
+   "src": "warhub"
+  }
+ ]
+}

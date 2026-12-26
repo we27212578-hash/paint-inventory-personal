@@ -4,38 +4,58 @@
  "source": "https://acrylicosvallejo.com/wp-content/uploads/2024/03/CC329-R00-Model-Color-NewIC.pdf",
  "source_note": "Acrylicos Vallejo 官方色表 CC329 Model Color & Liquid Metal",
  "retrieved": "2026-11-17",
+ "swatch_note": "色票是螢幕近似色，不是原廠公布的數值；沒有 hex 的項目表示找不到可靠資料或本身是透明的。",
+ "swatch_sources": {
+  "maker": "原廠色表取色（Acrylicos Vallejo CC329、CC266 的 PDF 色塊）"
+ },
  "items": [
   {
    "code": "70.790",
-   "name": "Silver"
+   "name": "Silver",
+   "hex": "#EAEDF1",
+   "src": "maker"
   },
   {
    "code": "70.791",
-   "name": "Gold"
+   "name": "Gold",
+   "hex": "#CBBCAA",
+   "src": "maker"
   },
   {
    "code": "70.792",
-   "name": "Old Gold"
+   "name": "Old Gold",
+   "hex": "#D8C869",
+   "src": "maker"
   },
   {
    "code": "70.793",
-   "name": "Rich Gold"
+   "name": "Rich Gold",
+   "hex": "#C6A765",
+   "src": "maker"
   },
   {
    "code": "70.794",
-   "name": "Red Gold"
+   "name": "Red Gold",
+   "hex": "#DCB05D",
+   "src": "maker"
   },
   {
    "code": "70.795",
-   "name": "Green Gold"
+   "name": "Green Gold",
+   "hex": "#AE995E",
+   "src": "maker"
   },
   {
    "code": "70.796",
-   "name": "White Gold"
+   "name": "White Gold",
+   "hex": "#E9EAEC",
+   "src": "maker"
   },
   {
    "code": "70.797",
-   "name": "Copper"
+   "name": "Copper",
+   "hex": "#B87655",
+   "src": "maker"
   }
  ]
 }

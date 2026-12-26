@@ -1,0 +1,187 @@
+{
+ "brand": "Vallejo",
+ "series": "Pigments",
+ "source": "WarHub/warhub-catalog（MIT 授權，社群整理）",
+ "source_note": "非原廠直接提供的檔案；名稱與色碼以瓶身為準。",
+ "retrieved": "2026-12-27",
+ "swatch_note": "色票是螢幕近似色，不是原廠公布的數值；沒有 hex 的項目表示找不到可靠資料或本身是透明的。",
+ "swatch_sources": {
+  "warhub": "WarHub/warhub-catalog（MIT；多數取自原廠色表與商品圖，其餘來自 miniature-paints）"
+ },
+ "items": [
+  {
+   "code": "73.101",
+   "name": "Titanium White",
+   "hex": "#BFBAAC",
+   "src": "warhub"
+  },
+  {
+   "code": "73.102",
+   "name": "Light Yellow Ochre",
+   "hex": "#988163",
+   "src": "warhub"
+  },
+  {
+   "code": "73.103",
+   "name": "Dark Yellow Ochre",
+   "hex": "#8C5F3C",
+   "src": "warhub"
+  },
+  {
+   "code": "73.104",
+   "name": "Light Sienna",
+   "hex": "#666056",
+   "src": "warhub"
+  },
+  {
+   "code": "73.105",
+   "name": "Natural Sienna",
+   "hex": "#775233",
+   "src": "warhub"
+  },
+  {
+   "code": "73.106",
+   "name": "Burnt Sienna",
+   "hex": "#5C382B",
+   "src": "warhub"
+  },
+  {
+   "code": "73.107",
+   "name": "Dark Red Ochre",
+   "hex": "#7C372E",
+   "src": "warhub"
+  },
+  {
+   "code": "73.108",
+   "name": "Brown Iron Oxide",
+   "hex": "#6E3C35",
+   "src": "warhub"
+  },
+  {
+   "code": "73.109",
+   "name": "Natural Umber",
+   "hex": "#644E42",
+   "src": "warhub"
+  },
+  {
+   "code": "73.110",
+   "name": "Burnt Umber",
+   "hex": "#58403A",
+   "src": "warhub"
+  },
+  {
+   "code": "73.111",
+   "name": "Green Earth",
+   "hex": "#666C56",
+   "src": "warhub"
+  },
+  {
+   "code": "73.112",
+   "name": "Chrome Oxide Green",
+   "hex": "#445447",
+   "src": "warhub"
+  },
+  {
+   "code": "73.113",
+   "name": "Light Slate Grey",
+   "hex": "#6B6B6A",
+   "src": "warhub"
+  },
+  {
+   "code": "73.114",
+   "name": "Dark Slate Grey",
+   "hex": "#383D3F",
+   "src": "warhub"
+  },
+  {
+   "code": "73.115",
+   "name": "Natural Iron Oxide",
+   "hex": "#272421",
+   "src": "warhub"
+  },
+  {
+   "code": "73.116",
+   "name": "Carbon Black (Smoke Black)",
+   "hex": "#292727",
+   "src": "warhub"
+  },
+  {
+   "code": "73.117",
+   "name": "Rust",
+   "hex": "#845B4C",
+   "src": "warhub"
+  },
+  {
+   "code": "73.118",
+   "name": "New Rust",
+   "hex": "#946B5C",
+   "src": "warhub"
+  },
+  {
+   "code": "73.119",
+   "name": "European Earth",
+   "hex": "#73473C",
+   "src": "warhub"
+  },
+  {
+   "code": "73.120",
+   "name": "Old Rust",
+   "hex": "#63453B",
+   "src": "warhub"
+  },
+  {
+   "code": "73.121",
+   "name": "Desert Dust",
+   "hex": "#8B857B",
+   "src": "warhub"
+  },
+  {
+   "code": "73.122",
+   "name": "Faded Olive Green",
+   "hex": "#7D855B",
+   "src": "warhub"
+  },
+  {
+   "code": "73.123",
+   "name": "Dark Steel",
+   "hex": "#343233",
+   "src": "warhub"
+  },
+  {
+   "code": "73.124",
+   "name": "Mid Orient Dust",
+   "hex": "#8A7B6A",
+   "src": "warhub"
+  },
+  {
+   "code": "73.125",
+   "name": "Loam Brown",
+   "hex": "#4C4134",
+   "src": "warhub"
+  },
+  {
+   "code": "73.126",
+   "name": "Wood Green",
+   "hex": "#8A8066",
+   "src": "warhub"
+  },
+  {
+   "code": "73.127",
+   "name": "Khaki Green",
+   "hex": "#785937",
+   "src": "warhub"
+  },
+  {
+   "code": "73.128",
+   "name": "Blue Grey",
+   "hex": "#5C6E65",
+   "src": "warhub"
+  },
+  {
+   "code": "73.129",
+   "name": "Brown Dry Leaves",
+   "hex": "#532E2A",
+   "src": "warhub"
+  }
+ ]
+}

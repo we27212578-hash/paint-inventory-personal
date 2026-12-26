@@ -4,98 +4,148 @@
  "source": "Acrylicos Vallejo 官方色表 CC266 Game Color & Xpress Color（Rev.03）",
  "source_note": "Acrylicos Vallejo 官方色表 CC266 Game Color & Xpress Color（Rev.03）",
  "retrieved": "2026-11-17",
+ "swatch_note": "色票是螢幕近似色，不是原廠公布的數值；沒有 hex 的項目表示找不到可靠資料或本身是透明的。",
+ "swatch_sources": {
+  "maker": "原廠色表取色（Acrylicos Vallejo CC329、CC266 的 PDF 色塊）"
+ },
  "items": [
   {
    "code": "72.401",
-   "name": "Templar White"
+   "name": "Templar White",
+   "hex": "#C5C8C7",
+   "src": "maker"
   },
   {
    "code": "72.402",
-   "name": "Dwarf Skin"
+   "name": "Dwarf Skin",
+   "hex": "#6E372B",
+   "src": "maker"
   },
   {
    "code": "72.403",
-   "name": "Imperial Yellow"
+   "name": "Imperial Yellow",
+   "hex": "#F29A26",
+   "src": "maker"
   },
   {
    "code": "72.404",
-   "name": "Nuclear Yellow"
+   "name": "Nuclear Yellow",
+   "hex": "#D97F1A",
+   "src": "maker"
   },
   {
    "code": "72.405",
-   "name": "Martian Orange"
+   "name": "Martian Orange",
+   "hex": "#C33E1B",
+   "src": "maker"
   },
   {
    "code": "72.406",
-   "name": "Plasma Red"
+   "name": "Plasma Red",
+   "hex": "#9C2723",
+   "src": "maker"
   },
   {
    "code": "72.407",
-   "name": "Velvet Red"
+   "name": "Velvet Red",
+   "hex": "#6F2727",
+   "src": "maker"
   },
   {
    "code": "72.408",
-   "name": "Cardinal Purple"
+   "name": "Cardinal Purple",
+   "hex": "#BD1C28",
+   "src": "maker"
   },
   {
    "code": "72.409",
-   "name": "Deep Purple"
+   "name": "Deep Purple",
+   "hex": "#63283A",
+   "src": "maker"
   },
   {
    "code": "72.410",
-   "name": "Gloomy Violet"
+   "name": "Gloomy Violet",
+   "hex": "#412C51",
+   "src": "maker"
   },
   {
    "code": "72.411",
-   "name": "Mystic Blue"
+   "name": "Mystic Blue",
+   "hex": "#1A3E72",
+   "src": "maker"
   },
   {
    "code": "72.412",
-   "name": "Storm Blue"
+   "name": "Storm Blue",
+   "hex": "#323772",
+   "src": "maker"
   },
   {
    "code": "72.413",
-   "name": "Omega Blue"
+   "name": "Omega Blue",
+   "hex": "#363050",
+   "src": "maker"
   },
   {
    "code": "72.414",
-   "name": "Caribbean Turquo."
+   "name": "Caribbean Turquo.",
+   "hex": "#0C4A57",
+   "src": "maker"
   },
   {
    "code": "72.415",
-   "name": "Orc Skin"
+   "name": "Orc Skin",
+   "hex": "#526A2F",
+   "src": "maker"
   },
   {
    "code": "72.416",
-   "name": "Troll Green"
+   "name": "Troll Green",
+   "hex": "#05572F",
+   "src": "maker"
   },
   {
    "code": "72.417",
-   "name": "Snake Green"
+   "name": "Snake Green",
+   "hex": "#07513E",
+   "src": "maker"
   },
   {
    "code": "72.418",
-   "name": "Lizard Green"
+   "name": "Lizard Green",
+   "hex": "#213428",
+   "src": "maker"
   },
   {
    "code": "72.419",
-   "name": "Plague Green"
+   "name": "Plague Green",
+   "hex": "#424429",
+   "src": "maker"
   },
   {
    "code": "72.420",
-   "name": "Wasteland Brown"
+   "name": "Wasteland Brown",
+   "hex": "#553923",
+   "src": "maker"
   },
   {
    "code": "72.421",
-   "name": "Copper Brown"
+   "name": "Copper Brown",
+   "hex": "#4A2822",
+   "src": "maker"
   },
   {
    "code": "72.422",
-   "name": "Space Grey"
+   "name": "Space Grey",
+   "hex": "#2F5559",
+   "src": "maker"
   },
   {
    "code": "72.423",
-   "name": "Black Lotus"
+   "name": "Black Lotus",
+   "hex": "#241F1D",
+   "src": "maker"
   },
   {
    "code": "72.448",
@@ -103,147 +153,219 @@
   },
   {
    "code": "72.449",
-   "name": "Mummy White"
+   "name": "Mummy White",
+   "hex": "#B09476",
+   "src": "maker"
   },
   {
    "code": "72.450",
-   "name": "Bag of Bones"
+   "name": "Bag of Bones",
+   "hex": "#A68453",
+   "src": "maker"
   },
   {
    "code": "72.451",
-   "name": "Khaki Drill"
+   "name": "Khaki Drill",
+   "hex": "#AB7C46",
+   "src": "maker"
   },
   {
    "code": "72.452",
-   "name": "Rotten Flesh"
+   "name": "Rotten Flesh",
+   "hex": "#6C5B2D",
+   "src": "maker"
   },
   {
    "code": "72.453",
-   "name": "Military Yellow"
+   "name": "Military Yellow",
+   "hex": "#6D4A25",
+   "src": "maker"
   },
   {
    "code": "72.454",
-   "name": "Desert Ochre"
+   "name": "Desert Ochre",
+   "hex": "#804A20",
+   "src": "maker"
   },
   {
    "code": "72.455",
-   "name": "Chameleon Orange"
+   "name": "Chameleon Orange",
+   "hex": "#BA4B27",
+   "src": "maker"
   },
   {
    "code": "72.456",
-   "name": "Wicked Purple"
+   "name": "Wicked Purple",
+   "hex": "#605055",
+   "src": "maker"
   },
   {
    "code": "72.457",
-   "name": "Fairy Skin"
+   "name": "Fairy Skin",
+   "hex": "#B57061",
+   "src": "maker"
   },
   {
    "code": "72.458",
-   "name": "Demonic Skin"
+   "name": "Demonic Skin",
+   "hex": "#7F4444",
+   "src": "maker"
   },
   {
    "code": "72.459",
-   "name": "Fluid Pink"
+   "name": "Fluid Pink",
+   "hex": "#A2457D",
+   "src": "maker"
   },
   {
    "code": "72.460",
-   "name": "Twilight Rose"
+   "name": "Twilight Rose",
+   "hex": "#5B3547",
+   "src": "maker"
   },
   {
    "code": "72.461",
-   "name": "Vampiric Purple"
+   "name": "Vampiric Purple",
+   "hex": "#412651",
+   "src": "maker"
   },
   {
    "code": "72.462",
-   "name": "Starship Steel"
+   "name": "Starship Steel",
+   "hex": "#3F5F65",
+   "src": "maker"
   },
   {
    "code": "72.463",
-   "name": "Iceberg Grey"
+   "name": "Iceberg Grey",
+   "hex": "#3E4A5C",
+   "src": "maker"
   },
   {
    "code": "72.464",
-   "name": "Wagram Blue"
+   "name": "Wagram Blue",
+   "hex": "#0D3B52",
+   "src": "maker"
   },
   {
    "code": "72.465",
-   "name": "Forest Green"
+   "name": "Forest Green",
+   "hex": "#0E512B",
+   "src": "maker"
   },
   {
    "code": "72.466",
-   "name": "Armor Green"
+   "name": "Armor Green",
+   "hex": "#1B382B",
+   "src": "maker"
   },
   {
    "code": "72.467",
-   "name": "Camouflage Green"
+   "name": "Camouflage Green",
+   "hex": "#4B462E",
+   "src": "maker"
   },
   {
    "code": "72.468",
-   "name": "Commando Green"
+   "name": "Commando Green",
+   "hex": "#2C3C39",
+   "src": "maker"
   },
   {
    "code": "72.469",
-   "name": "Landser Grey"
+   "name": "Landser Grey",
+   "hex": "#423E3A",
+   "src": "maker"
   },
   {
    "code": "72.470",
-   "name": "Zombie Flesh"
+   "name": "Zombie Flesh",
+   "hex": "#6F574C",
+   "src": "maker"
   },
   {
    "code": "72.471",
-   "name": "Tanned Skin"
+   "name": "Tanned Skin",
+   "hex": "#673529",
+   "src": "maker"
   },
   {
    "code": "72.472",
-   "name": "Mahogany"
+   "name": "Mahogany",
+   "hex": "#49322C",
+   "src": "maker"
   },
   {
    "code": "72.473",
-   "name": "Battledress Brown"
+   "name": "Battledress Brown",
+   "hex": "#4B3C2E",
+   "src": "maker"
   },
   {
    "code": "72.474",
-   "name": "Willow Bark"
+   "name": "Willow Bark",
+   "hex": "#392B24",
+   "src": "maker"
   },
   {
    "code": "72.475",
-   "name": "Muddy Ground"
+   "name": "Muddy Ground",
+   "hex": "#382720",
+   "src": "maker"
   },
   {
    "code": "72.476",
-   "name": "Greasy Black"
+   "name": "Greasy Black",
+   "hex": "#372E2D",
+   "src": "maker"
   },
   {
    "code": "72.477",
-   "name": "Dreadnought Yellow"
+   "name": "Dreadnought Yellow",
+   "hex": "#CE7D09",
+   "src": "maker"
   },
   {
    "code": "72.478",
-   "name": "Phoenix Orange"
+   "name": "Phoenix Orange",
+   "hex": "#A83411",
+   "src": "maker"
   },
   {
    "code": "72.479",
-   "name": "Seraph Red"
+   "name": "Seraph Red",
+   "hex": "#6A1F13",
+   "src": "maker"
   },
   {
    "code": "72.480",
-   "name": "Legacy Blue"
+   "name": "Legacy Blue",
+   "hex": "#292552",
+   "src": "maker"
   },
   {
    "code": "72.481",
-   "name": "Heretic Turquoise"
+   "name": "Heretic Turquoise",
+   "hex": "#094A45",
+   "src": "maker"
   },
   {
    "code": "72.482",
-   "name": "Monastic Green"
+   "name": "Monastic Green",
+   "hex": "#004233",
+   "src": "maker"
   },
   {
    "code": "72.483",
-   "name": "Viking Grey"
+   "name": "Viking Grey",
+   "hex": "#35434F",
+   "src": "maker"
   },
   {
    "code": "72.484",
-   "name": "Hospitallier Black"
+   "name": "Hospitallier Black",
+   "hex": "#1F1C1C",
+   "src": "maker"
   }
  ]
 }

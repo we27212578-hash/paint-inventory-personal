@@ -1,0 +1,463 @@
+{
+ "brand": "Vallejo",
+ "series": "Mecha Color",
+ "source": "WarHub/warhub-catalog（MIT 授權，社群整理）",
+ "source_note": "非原廠直接提供的檔案；名稱與色碼以瓶身為準。",
+ "retrieved": "2026-12-27",
+ "swatch_note": "色票是螢幕近似色，不是原廠公布的數值；沒有 hex 的項目表示找不到可靠資料或本身是透明的。",
+ "swatch_sources": {
+  "warhub": "WarHub/warhub-catalog（MIT；多數取自原廠色表與商品圖，其餘來自 miniature-paints）"
+ },
+ "items": [
+  {
+   "code": "69.001",
+   "name": "Pure White",
+   "hex": "#FFFFFF",
+   "src": "warhub"
+  },
+  {
+   "code": "69.002",
+   "name": "White Grey",
+   "hex": "#F0EBE5",
+   "src": "warhub"
+  },
+  {
+   "code": "69.003",
+   "name": "Off-White",
+   "hex": "#EBEBE3",
+   "src": "warhub"
+  },
+  {
+   "code": "69.004",
+   "name": "Yellow",
+   "hex": "#E9A401",
+   "src": "warhub"
+  },
+  {
+   "code": "69.005",
+   "name": "Light Flesh",
+   "hex": "#F8D8C9",
+   "src": "warhub"
+  },
+  {
+   "code": "69.006",
+   "name": "Pink",
+   "hex": "#D08474",
+   "src": "warhub"
+  },
+  {
+   "code": "69.007",
+   "name": "Orange",
+   "hex": "#E9602C",
+   "src": "warhub"
+  },
+  {
+   "code": "69.008",
+   "name": "Red",
+   "hex": "#BC4040",
+   "src": "warhub"
+  },
+  {
+   "code": "69.009",
+   "name": "Sz Red",
+   "hex": "#B33737",
+   "src": "warhub"
+  },
+  {
+   "code": "69.010",
+   "name": "Magenta",
+   "hex": "#C11126",
+   "src": "warhub"
+  },
+  {
+   "code": "69.011",
+   "name": "Dark Red",
+   "hex": "#93262C",
+   "src": "warhub"
+  },
+  {
+   "code": "69.012",
+   "name": "Purple",
+   "hex": "#AD8DBC",
+   "src": "warhub"
+  },
+  {
+   "code": "69.013",
+   "name": "Titan Blue",
+   "hex": "#4D4D6F",
+   "src": "warhub"
+  },
+  {
+   "code": "69.014",
+   "name": "Grey Green",
+   "hex": "#6D8589",
+   "src": "warhub"
+  },
+  {
+   "code": "69.015",
+   "name": "Blue Grey",
+   "hex": "#6A8795",
+   "src": "warhub"
+  },
+  {
+   "code": "69.016",
+   "name": "Light Blue",
+   "hex": "#6B8DBB",
+   "src": "warhub"
+  },
+  {
+   "code": "69.017",
+   "name": "Sky Blue",
+   "hex": "#7ACAEB",
+   "src": "warhub"
+  },
+  {
+   "code": "69.018",
+   "name": "Deep Blue",
+   "hex": "#0C97C2",
+   "src": "warhub"
+  },
+  {
+   "code": "69.019",
+   "name": "Blue",
+   "hex": "#44689C",
+   "src": "warhub"
+  },
+  {
+   "code": "69.020",
+   "name": "Electric Blue",
+   "hex": "#0370B1",
+   "src": "warhub"
+  },
+  {
+   "code": "69.021",
+   "name": "Dark Blue",
+   "hex": "#405B78",
+   "src": "warhub"
+  },
+  {
+   "code": "69.022",
+   "name": "Titan Dark Blue",
+   "hex": "#41454E",
+   "src": "warhub"
+  },
+  {
+   "code": "69.023",
+   "name": "Turquoise",
+   "hex": "#009B9F",
+   "src": "warhub"
+  },
+  {
+   "code": "69.024",
+   "name": "Stone Grey",
+   "hex": "#A1B1B1",
+   "src": "warhub"
+  },
+  {
+   "code": "69.025",
+   "name": "Light Green",
+   "hex": "#C6C9C0",
+   "src": "warhub"
+  },
+  {
+   "code": "69.026",
+   "name": "Green",
+   "hex": "#A4A792",
+   "src": "warhub"
+  },
+  {
+   "code": "69.027",
+   "name": "Green Blue",
+   "hex": "#8A9F80",
+   "src": "warhub"
+  },
+  {
+   "code": "69.028",
+   "name": "Olive Green",
+   "hex": "#5F6E45",
+   "src": "warhub"
+  },
+  {
+   "code": "69.029",
+   "name": "Deep Green",
+   "hex": "#70793A",
+   "src": "warhub"
+  },
+  {
+   "code": "69.030",
+   "name": "Dark Green",
+   "hex": "#525345",
+   "src": "warhub"
+  },
+  {
+   "code": "69.031",
+   "name": "Grey Sand",
+   "hex": "#BA9F72",
+   "src": "warhub"
+  },
+  {
+   "code": "69.032",
+   "name": "Yellow Ochre",
+   "hex": "#EAA432",
+   "src": "warhub"
+  },
+  {
+   "code": "69.033",
+   "name": "Sand Yellow",
+   "hex": "#E4B86F",
+   "src": "warhub"
+  },
+  {
+   "code": "69.034",
+   "name": "Brown",
+   "hex": "#7B674E",
+   "src": "warhub"
+  },
+  {
+   "code": "69.035",
+   "name": "Chipping Brown",
+   "hex": "#484242",
+   "src": "warhub"
+  },
+  {
+   "code": "69.036",
+   "name": "Light Grey",
+   "hex": "#969DA5",
+   "src": "warhub"
+  },
+  {
+   "code": "69.037",
+   "name": "Grey",
+   "hex": "#8A97A0",
+   "src": "warhub"
+  },
+  {
+   "code": "69.038",
+   "name": "Medium Grey",
+   "hex": "#828385",
+   "src": "warhub"
+  },
+  {
+   "code": "69.039",
+   "name": "Grey Z",
+   "hex": "#7A7B7D",
+   "src": "warhub"
+  },
+  {
+   "code": "69.040",
+   "name": "Phantom Grey",
+   "hex": "#535762",
+   "src": "warhub"
+  },
+  {
+   "code": "69.041",
+   "name": "Dark Grey Green",
+   "hex": "#505251",
+   "src": "warhub"
+  },
+  {
+   "code": "69.042",
+   "name": "Pure Black",
+   "hex": "#010101",
+   "src": "warhub"
+  },
+  {
+   "code": "69.054",
+   "name": "Yellow Fluorescent",
+   "hex": "#EFE641",
+   "src": "warhub"
+  },
+  {
+   "code": "69.055",
+   "name": "Orange Fluorescent",
+   "hex": "#E86016",
+   "src": "warhub"
+  },
+  {
+   "code": "69.056",
+   "name": "Magenta Fluorescent",
+   "hex": "#E7418D",
+   "src": "warhub"
+  },
+  {
+   "code": "69.057",
+   "name": "Green Fluorescent",
+   "hex": "#A8C958",
+   "src": "warhub"
+  },
+  {
+   "code": "69.058",
+   "name": "Gunmetal",
+   "hex": "#646760",
+   "src": "warhub"
+  },
+  {
+   "code": "69.059",
+   "name": "Gold",
+   "hex": "#AC8424",
+   "src": "warhub"
+  },
+  {
+   "code": "69.060",
+   "name": "Old Gold",
+   "hex": "#9C8448",
+   "src": "warhub"
+  },
+  {
+   "code": "69.061",
+   "name": "Copper",
+   "hex": "#9A5B3A",
+   "src": "warhub"
+  },
+  {
+   "code": "69.062",
+   "name": "Bronze",
+   "hex": "#766B35",
+   "src": "warhub"
+  },
+  {
+   "code": "69.063",
+   "name": "Steel",
+   "hex": "#898A82",
+   "src": "warhub"
+  },
+  {
+   "code": "69.064",
+   "name": "Light Steel",
+   "hex": "#CDD6D3",
+   "src": "warhub"
+  },
+  {
+   "code": "69.065",
+   "name": "Dark Steel",
+   "hex": "#737476",
+   "src": "warhub"
+  },
+  {
+   "code": "69.066",
+   "name": "Metallic Red",
+   "hex": "#CB5970",
+   "src": "warhub"
+  },
+  {
+   "code": "69.067",
+   "name": "Metallic Blue",
+   "hex": "#373C4F",
+   "src": "warhub"
+  },
+  {
+   "code": "69.068",
+   "name": "Metallic Green",
+   "hex": "#1B927F",
+   "src": "warhub"
+  },
+  {
+   "code": "69.505",
+   "name": "Light Rust Wash",
+   "hex": "#EB7919",
+   "src": "warhub"
+  },
+  {
+   "code": "69.507",
+   "name": "Dark Rust Wash",
+   "hex": "#E05B10",
+   "src": "warhub"
+  },
+  {
+   "code": "69.515",
+   "name": "Light Grey Wash",
+   "hex": "#C9C9C7",
+   "src": "warhub"
+  },
+  {
+   "code": "69.518",
+   "name": "Black Wash",
+   "hex": "#010101",
+   "src": "warhub"
+  },
+  {
+   "code": "69.521",
+   "name": "Oiled Earth Wash",
+   "hex": "#6E5C52",
+   "src": "warhub"
+  },
+  {
+   "code": "69.522",
+   "name": "Desert Dust Wash",
+   "hex": "#D8BB81",
+   "src": "warhub"
+  },
+  {
+   "code": "69.701",
+   "name": "Mecha Gloss Varnish"
+  },
+  {
+   "code": "69.702",
+   "name": "Mecha Matt Varnish"
+  },
+  {
+   "code": "69.703",
+   "name": "Mecha Satin Varnish"
+  },
+  {
+   "code": "69.813",
+   "name": "Oil Stains (Gloss)",
+   "hex": "#73531A",
+   "src": "warhub"
+  },
+  {
+   "code": "69.814",
+   "name": "Fuel Stains (Gloss)",
+   "hex": "#A06217",
+   "src": "warhub"
+  },
+  {
+   "code": "69.817",
+   "name": "Petrol Spills (Gloss)",
+   "hex": "#141C1F",
+   "src": "warhub"
+  },
+  {
+   "code": "69.818",
+   "name": "Brown Engine Soot (Matt)",
+   "hex": "#5F351F",
+   "src": "warhub"
+  },
+  {
+   "code": "69.821",
+   "name": "Rust Texture (Matt)",
+   "hex": "#69322B",
+   "src": "warhub"
+  },
+  {
+   "code": "70.640",
+   "name": "White",
+   "hex": "#FFFFFF",
+   "src": "warhub"
+  },
+  {
+   "code": "70.641",
+   "name": "Grey",
+   "hex": "#C5C6C8",
+   "src": "warhub"
+  },
+  {
+   "code": "70.642",
+   "name": "Black",
+   "hex": "#010101",
+   "src": "warhub"
+  },
+  {
+   "code": "70.643",
+   "name": "Ivory",
+   "hex": "#F4EFD2",
+   "src": "warhub"
+  },
+  {
+   "code": "70.644",
+   "name": "Sand",
+   "hex": "#DAC495",
+   "src": "warhub"
+  }
+ ]
+}

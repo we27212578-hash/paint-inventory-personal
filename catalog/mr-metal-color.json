@@ -1,0 +1,67 @@
+{
+ "brand": "Mr.Hobby",
+ "series": "Mr.Metal Color",
+ "source": "WarHub/warhub-catalog（MIT 授權，社群整理）",
+ "source_note": "非原廠直接提供的檔案；名稱與色碼以瓶身為準。",
+ "retrieved": "2026-12-27",
+ "swatch_note": "色票是螢幕近似色，不是原廠公布的數值；沒有 hex 的項目表示找不到可靠資料或本身是透明的。",
+ "swatch_sources": {
+  "warhub": "WarHub/warhub-catalog（MIT；多數取自原廠色表與商品圖，其餘來自 miniature-paints）"
+ },
+ "items": [
+  {
+   "code": "MC211",
+   "name": "Chrome Silver",
+   "hex": "#A4A4A5",
+   "src": "warhub"
+  },
+  {
+   "code": "MC212",
+   "name": "Iron",
+   "hex": "#193F45",
+   "src": "warhub"
+  },
+  {
+   "code": "MC213",
+   "name": "Stainless",
+   "hex": "#514F4F",
+   "src": "warhub"
+  },
+  {
+   "code": "MC214",
+   "name": "Dark Iron",
+   "hex": "#000000",
+   "src": "warhub"
+  },
+  {
+   "code": "MC215",
+   "name": "Copper",
+   "hex": "#C96549",
+   "src": "warhub"
+  },
+  {
+   "code": "MC216",
+   "name": "Bronze",
+   "hex": "#378854",
+   "src": "warhub"
+  },
+  {
+   "code": "MC217",
+   "name": "Gold",
+   "hex": "#D9AE00",
+   "src": "warhub"
+  },
+  {
+   "code": "MC218",
+   "name": "Aluminium",
+   "hex": "#A4A4A5",
+   "src": "warhub"
+  },
+  {
+   "code": "MC219",
+   "name": "Brass",
+   "hex": "#975829",
+   "src": "warhub"
+  }
+ ]
+}

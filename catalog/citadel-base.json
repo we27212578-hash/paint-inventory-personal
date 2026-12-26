@@ -1,0 +1,355 @@
+{
+ "brand": "Citadel",
+ "series": "Base",
+ "source": "WarHub/warhub-catalog（MIT 授權，社群整理）",
+ "source_note": "非原廠直接提供的檔案；名稱與色碼以瓶身為準。",
+ "retrieved": "2026-12-27",
+ "swatch_note": "色票是螢幕近似色，不是原廠公布的數值；沒有 hex 的項目表示找不到可靠資料或本身是透明的。",
+ "swatch_sources": {
+  "warhub": "WarHub/warhub-catalog（MIT；多數取自原廠色表與商品圖，其餘來自 miniature-paints）"
+ },
+ "items": [
+  {
+   "code": "",
+   "name": "Abaddon Black",
+   "hex": "#000000",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Averland Sunset",
+   "hex": "#FBB81C",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Balthasar Gold",
+   "hex": "#A77353",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Barak-Nar Burgundy",
+   "hex": "#451636",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Bugman's Glow",
+   "hex": "#804C43",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Caledor Sky",
+   "hex": "#366699",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Caliban Green",
+   "hex": "#003D15",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Castellan Green",
+   "hex": "#264715",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Catachan Flesh",
+   "hex": "#442B25",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Celestra Grey",
+   "hex": "#8BA3A3",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Corax White",
+   "hex": "#FFFFFF",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Corvus Black",
+   "hex": "#171314",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Daemonette Hide",
+   "hex": "#655F81",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Death Guard Green",
+   "hex": "#6D774D",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Death Korps Drab",
+   "hex": "#3D4539",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Deathworld Forest",
+   "hex": "#556229",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Dryad Bark",
+   "hex": "#2B2A24",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Gal Vorbak Red",
+   "hex": "#4B213C",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Grey Knights Steel",
+   "hex": "#B0BDC6",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Grey Seer",
+   "hex": "#A2A5A7",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Hobgrot Hide",
+   "hex": "#9C823B",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Incubi Darkness",
+   "hex": "#082E32",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Ionrach Skin",
+   "hex": "#97A384",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Iron Hands Steel",
+   "hex": "#B2A79F",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Iron Warriors",
+   "hex": "#706E6B",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Jokaero Orange",
+   "hex": "#ED3814",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Kantor Blue",
+   "hex": "#02134E",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Khorne Red",
+   "hex": "#650001",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Leadbelcher",
+   "hex": "#969696",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Lupercal Green",
+   "hex": "#002C2B",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Macragge Blue",
+   "hex": "#0F3D7C",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Mechanicus Standard Grey",
+   "hex": "#39484A",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Mephiston Red",
+   "hex": "#960C09",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Morghast Bone",
+   "hex": "#C0A973",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Mournfang Brown",
+   "hex": "#490F06",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Naggaroth Night",
+   "hex": "#3B2B50",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Night Lords Blue",
+   "hex": "#002B5C",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Nocturne Green",
+   "hex": "#162A29",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Orruk Flesh",
+   "hex": "#97C17E",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Phoenician Purple",
+   "hex": "#440052",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Rakarth Flesh",
+   "hex": "#9C998D",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Ratskin Flesh",
+   "hex": "#A86648",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Retributor Armour",
+   "hex": "#EDC169",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Rhinox Hide",
+   "hex": "#462F30",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Runelord Brass",
+   "hex": "#8D806F",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Screamer Pink",
+   "hex": "#7A0E44",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Screaming Bell",
+   "hex": "#D18A5E",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Steel Legion Drab",
+   "hex": "#584E2D",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Stegadon Scale Green",
+   "hex": "#06455D",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "The Fang",
+   "hex": "#405B71",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Thondia Brown",
+   "hex": "#4F322C",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Thousand Sons Blue",
+   "hex": "#00506F",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Waaagh! Flesh",
+   "hex": "#0B3B36",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Warplock Bronze",
+   "hex": "#B36E4F",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Wraithbone",
+   "hex": "#DBD1B2",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "XV-88",
+   "hex": "#6C4811",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Zandri Dust",
+   "hex": "#988E56",
+   "src": "warhub"
+  }
+ ]
+}

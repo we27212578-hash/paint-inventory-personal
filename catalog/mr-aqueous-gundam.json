@@ -1,0 +1,349 @@
+{
+ "brand": "Mr.Hobby",
+ "series": "水性鋼彈漆 (HUG)",
+ "source": "WarHub/warhub-catalog（MIT 授權，社群整理）",
+ "source_note": "非原廠直接提供的檔案；名稱與色碼以瓶身為準。",
+ "retrieved": "2026-12-27",
+ "swatch_note": "色票是螢幕近似色，不是原廠公布的數值；沒有 hex 的項目表示找不到可靠資料或本身是透明的。",
+ "swatch_sources": {
+  "warhub": "WarHub/warhub-catalog（MIT；多數取自原廠色表與商品圖，其餘來自 miniature-paints）"
+ },
+ "items": [
+  {
+   "code": "HGQ01",
+   "name": "GQuuuuuuX White",
+   "hex": "#E0E8EC",
+   "src": "warhub"
+  },
+  {
+   "code": "HGQ02",
+   "name": "GQuuuuuuX Blue",
+   "hex": "#48809B",
+   "src": "warhub"
+  },
+  {
+   "code": "HGQ03",
+   "name": "GQuuuuuuX Yellow",
+   "hex": "#F79447",
+   "src": "warhub"
+  },
+  {
+   "code": "HGQ04",
+   "name": "GQuuuuuuX Red",
+   "hex": "#B4181D",
+   "src": "warhub"
+  },
+  {
+   "code": "HGQ05",
+   "name": "GQuuuuuuX Dark Gray",
+   "hex": "#423C3B",
+   "src": "warhub"
+  },
+  {
+   "code": "HGQ06",
+   "name": "Red Gundam Pink",
+   "hex": "#F05A67",
+   "src": "warhub"
+  },
+  {
+   "code": "HGQ07",
+   "name": "Red Gundam Red",
+   "hex": "#BF2640",
+   "src": "warhub"
+  },
+  {
+   "code": "HUG01",
+   "name": "RX-78-2 Gundam White",
+   "hex": "#EBF3F6",
+   "src": "warhub"
+  },
+  {
+   "code": "HUG02",
+   "name": "RX-78-2 Gundam Blue",
+   "hex": "#0153A0",
+   "src": "warhub"
+  },
+  {
+   "code": "HUG03",
+   "name": "RX-78-2 Gundam Yellow",
+   "hex": "#FCBA13",
+   "src": "warhub"
+  },
+  {
+   "code": "HUG04",
+   "name": "RX-78-2 Gundam Red",
+   "hex": "#EE1D23",
+   "src": "warhub"
+  },
+  {
+   "code": "HUG05",
+   "name": "Pink for Char Aznable",
+   "hex": "#DC6C70",
+   "src": "warhub"
+  },
+  {
+   "code": "HUG06",
+   "name": "Red for Char Aznable",
+   "hex": "#892E4F",
+   "src": "warhub"
+  },
+  {
+   "code": "HUG07",
+   "name": "MS Phantom Gray",
+   "hex": "#04010F",
+   "src": "warhub"
+  },
+  {
+   "code": "HUG08",
+   "name": "MS Titans Blue 1",
+   "hex": "#080917",
+   "src": "warhub"
+  },
+  {
+   "code": "HUG09",
+   "name": "MS Titans Blue 2",
+   "hex": "#080E58",
+   "src": "warhub"
+  },
+  {
+   "code": "HUG101",
+   "name": "Sword Strike Blue",
+   "hex": "#5582AB",
+   "src": "warhub"
+  },
+  {
+   "code": "HUG102",
+   "name": "Launcher Strike Green",
+   "hex": "#3B5B52",
+   "src": "warhub"
+  },
+  {
+   "code": "HUG103",
+   "name": "Strike Rouge Pink",
+   "hex": "#F0D5E6",
+   "src": "warhub"
+  },
+  {
+   "code": "HUG104",
+   "name": "Deactive White",
+   "hex": "#B3BBBE",
+   "src": "warhub"
+  },
+  {
+   "code": "HUG105",
+   "name": "Deactive Gray",
+   "hex": "#5B6B77",
+   "src": "warhub"
+  },
+  {
+   "code": "HUG106",
+   "name": "Deactive Black",
+   "hex": "#231F20",
+   "src": "warhub"
+  },
+  {
+   "code": "HUG107",
+   "name": "Freedom Blue",
+   "hex": "#0078BF",
+   "src": "warhub"
+  },
+  {
+   "code": "HUG108",
+   "name": "Justice Pink",
+   "hex": "#B66886",
+   "src": "warhub"
+  },
+  {
+   "code": "HUG201",
+   "name": "Sword Impulse Red",
+   "hex": "#D82628",
+   "src": "warhub"
+  },
+  {
+   "code": "HUG202",
+   "name": "Blast Impulse Green",
+   "hex": "#3C5A31",
+   "src": "warhub"
+  },
+  {
+   "code": "HUG203",
+   "name": "Sky Blue for Yzak Jule",
+   "hex": "#6DB2B0",
+   "src": "warhub"
+  },
+  {
+   "code": "HUG204",
+   "name": "Pink for Lunamaria Hawke",
+   "hex": "#CD2853",
+   "src": "warhub"
+  },
+  {
+   "code": "HUG205",
+   "name": "Purple for Rey Za Burrel",
+   "hex": "#C299C5",
+   "src": "warhub"
+  },
+  {
+   "code": "HUG206",
+   "name": "Destiny Red",
+   "hex": "#C52447",
+   "src": "warhub"
+  },
+  {
+   "code": "HUG207",
+   "name": "Live Concert Pink",
+   "hex": "#F17097",
+   "src": "warhub"
+  },
+  {
+   "code": "HUG208",
+   "name": "Orange for Heine Westenfluss",
+   "hex": "#F58420",
+   "src": "warhub"
+  },
+  {
+   "code": "HUG301",
+   "name": "Rising Freedom Blue",
+   "hex": "#2F69A6",
+   "src": "warhub"
+  },
+  {
+   "code": "HUG302",
+   "name": "Immortal Justice Red",
+   "hex": "#B6404F",
+   "src": "warhub"
+  },
+  {
+   "code": "HUG303",
+   "name": "Black Knight Squad Black",
+   "hex": "#231F20",
+   "src": "warhub"
+  },
+  {
+   "code": "HUG304",
+   "name": "Gyan Strom (Agnes Custom) Blue",
+   "hex": "#4F7BBE",
+   "src": "warhub"
+  },
+  {
+   "code": "HUG305",
+   "name": "Mighty Strike Freedom Dark Blue",
+   "hex": "#080036",
+   "src": "warhub"
+  },
+  {
+   "code": "HUG306",
+   "name": "Infinite Justice Type II Red",
+   "hex": "#CB556A",
+   "src": "warhub"
+  },
+  {
+   "code": "HUG307",
+   "name": "Duel Blitz Blue Gray",
+   "hex": "#7E7E95",
+   "src": "warhub"
+  },
+  {
+   "code": "HUG308",
+   "name": "Lightning Buster White",
+   "hex": "#F2F1EC",
+   "src": "warhub"
+  },
+  {
+   "code": "HUG309",
+   "name": "Destiny Spec II Light Gray",
+   "hex": "#A8A6A5",
+   "src": "warhub"
+  },
+  {
+   "code": "HUG310",
+   "name": "Black Knight Squad Cal-re.A Light Blue",
+   "hex": "#D4E5F5",
+   "src": "warhub"
+  },
+  {
+   "code": "HUG311",
+   "name": "Zeus Silhouette Gold",
+   "hex": "#C8B811",
+   "src": "warhub"
+  },
+  {
+   "code": "XHUG01",
+   "name": "Gundam Aerial Blue",
+   "hex": "#4F7BBE",
+   "src": "warhub"
+  },
+  {
+   "code": "XHUG02",
+   "name": "Gundam Aerial White",
+   "hex": "#F8FAFD",
+   "src": "warhub"
+  },
+  {
+   "code": "XHUG03",
+   "name": "Gundam Aerial Gray",
+   "hex": "#808285",
+   "src": "warhub"
+  },
+  {
+   "code": "XHUG04",
+   "name": "Gundam Lfrith Pink",
+   "hex": "#B12C7D",
+   "src": "warhub"
+  },
+  {
+   "code": "XHUG05",
+   "name": "Gundam Lfrith Gray",
+   "hex": "#867E86",
+   "src": "warhub"
+  },
+  {
+   "code": "XHUG06",
+   "name": "Chuchu's Demi Trainer Yellow",
+   "hex": "#CACC99",
+   "src": "warhub"
+  },
+  {
+   "code": "XHUG07",
+   "name": "Darilbalde Red",
+   "hex": "#9E3C35",
+   "src": "warhub"
+  },
+  {
+   "code": "XHUG08",
+   "name": "Gundam Pharact Gray",
+   "hex": "#616777",
+   "src": "warhub"
+  },
+  {
+   "code": "XHUG09",
+   "name": "Michaelis Purple",
+   "hex": "#A19EBD",
+   "src": "warhub"
+  },
+  {
+   "code": "XHUG10",
+   "name": "Beguir-Pente Violet",
+   "hex": "#534D76",
+   "src": "warhub"
+  },
+  {
+   "code": "XHUG11",
+   "name": "Gundam Lfrith Ur Green",
+   "hex": "#347C7A",
+   "src": "warhub"
+  },
+  {
+   "code": "XHUG12",
+   "name": "Gundam Lfrith Thorn Brown",
+   "hex": "#918176",
+   "src": "warhub"
+  },
+  {
+   "code": "XHUG13",
+   "name": "Gundam Aerial Rebuild Blue",
+   "hex": "#374B6E",
+   "src": "warhub"
+  }
+ ]
+}

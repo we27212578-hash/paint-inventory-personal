@@ -1,0 +1,165 @@
+{
+ "brand": "Citadel",
+ "series": "Spray",
+ "source": "WarHub/warhub-catalog（MIT 授權，社群整理）",
+ "source_note": "非原廠直接提供的檔案；名稱與色碼以瓶身為準。",
+ "retrieved": "2026-12-27",
+ "swatch_note": "色票是螢幕近似色，不是原廠公布的數值；沒有 hex 的項目表示找不到可靠資料或本身是透明的。",
+ "swatch_sources": {
+  "warhub": "WarHub/warhub-catalog（MIT；多數取自原廠色表與商品圖，其餘來自 miniature-paints）"
+ },
+ "items": [
+  {
+   "code": "",
+   "name": "Averland Sunset",
+   "hex": "#FBB81C",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Caliban Green",
+   "hex": "#003D15",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Chaos Black",
+   "hex": "#000000",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Chaos Black XL",
+   "hex": "#000000",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Corax White",
+   "hex": "#FFFFFF",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Corax White XL",
+   "hex": "#FFFFFF",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Death Guard Green",
+   "hex": "#556229",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Grey Seer",
+   "hex": "#A2A5A7",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Incubi Darkness",
+   "hex": "#082E32",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Khorne Red",
+   "hex": "#650001",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Leadbelcher",
+   "hex": "#868686",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Macragge Blue",
+   "hex": "#103E7C",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Mechanicus Standard Grey",
+   "hex": "#39484A",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Mephiston Red",
+   "hex": "#960D0A",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Mournfang Brown",
+   "hex": "#490F06",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Munitorum Varnish"
+  },
+  {
+   "code": "",
+   "name": "Purity Seal"
+  },
+  {
+   "code": "",
+   "name": "Retributor Armour",
+   "hex": "#EDC06A",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Rhinox Hide",
+   "hex": "#462F30",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Runelord Brass",
+   "hex": "#8D806F",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Skull White",
+   "hex": "#FFFFFF",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Stormvermin Fur",
+   "hex": "#6D655F",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "The Fang",
+   "hex": "#405B71",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "White Scar",
+   "hex": "#FFFFFF",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Wraithbone",
+   "hex": "#DBD1B2",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Zandri Dust",
+   "hex": "#988E56",
+   "src": "warhub"
+  }
+ ]
+}

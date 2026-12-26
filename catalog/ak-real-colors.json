@@ -1,0 +1,2990 @@
+{
+ "brand": "AK Interactive",
+ "series": "Real Colors",
+ "source": "WarHub/warhub-catalog（MIT 授權，社群整理）",
+ "source_note": "非原廠直接提供的檔案；名稱與色碼以瓶身為準。",
+ "retrieved": "2026-12-27",
+ "swatch_note": "色票是螢幕近似色，不是原廠公布的數值；沒有 hex 的項目表示找不到可靠資料或本身是透明的。",
+ "swatch_sources": {
+  "warhub": "WarHub/warhub-catalog（MIT；多數取自原廠色表與商品圖，其餘來自 miniature-paints）"
+ },
+ "items": [
+  {
+   "code": "RC001",
+   "name": "Flat Black, RAL 9005",
+   "line": "舊款",
+   "hex": "#000000",
+   "src": "warhub"
+  },
+  {
+   "code": "RC002",
+   "name": "Cream White, RAL 9001",
+   "line": "舊款",
+   "hex": "#FEEECC",
+   "src": "warhub"
+  },
+  {
+   "code": "RC003",
+   "name": "White Grey, RAL 9002",
+   "line": "舊款",
+   "hex": "#F1EDE2",
+   "src": "warhub"
+  },
+  {
+   "code": "RC004",
+   "name": "Flat White, RAL 9003",
+   "line": "舊款",
+   "hex": "#FFFFFF",
+   "src": "warhub"
+  },
+  {
+   "code": "RC005",
+   "name": "Signal Red, RAL 3020",
+   "line": "舊款",
+   "hex": "#C5170E",
+   "src": "warhub"
+  },
+  {
+   "code": "RC006",
+   "name": "Red, RAL 3000",
+   "line": "舊款",
+   "hex": "#A61B18",
+   "src": "warhub"
+  },
+  {
+   "code": "RC007",
+   "name": "Yellow, RAL 1003",
+   "line": "舊款",
+   "hex": "#FDC109",
+   "src": "warhub"
+  },
+  {
+   "code": "RC008",
+   "name": "Maize Yellow, RAL 1006",
+   "line": "舊款",
+   "hex": "#FAB013",
+   "src": "warhub"
+  },
+  {
+   "code": "RC009",
+   "name": "Orange, RAL 2004",
+   "line": "舊款",
+   "hex": "#E85213",
+   "src": "warhub"
+  },
+  {
+   "code": "RC010",
+   "name": "Pure Blue, RAL 5005",
+   "line": "舊款",
+   "hex": "#2C3D73",
+   "src": "warhub"
+  },
+  {
+   "code": "RC011",
+   "name": "Blue, RAL 5001",
+   "line": "舊款",
+   "hex": "#233D54",
+   "src": "warhub"
+  },
+  {
+   "code": "RC012",
+   "name": "Pure Green, RAL 6037",
+   "line": "舊款",
+   "hex": "#1C6E30",
+   "src": "warhub"
+  },
+  {
+   "code": "RC013",
+   "name": "Off White",
+   "line": "舊款",
+   "hex": "#E1D6BA",
+   "src": "warhub"
+  },
+  {
+   "code": "RC014",
+   "name": "Buff",
+   "line": "舊款",
+   "hex": "#9A8260",
+   "src": "warhub"
+  },
+  {
+   "code": "RC015",
+   "name": "Gun Metal",
+   "line": "舊款",
+   "hex": "#221F18",
+   "src": "warhub"
+  },
+  {
+   "code": "RC016",
+   "name": "Ochre",
+   "line": "舊款",
+   "hex": "#A87B20",
+   "src": "warhub"
+  },
+  {
+   "code": "RC017",
+   "name": "Pale Blue",
+   "line": "舊款",
+   "hex": "#698A91",
+   "src": "warhub"
+  },
+  {
+   "code": "RC018",
+   "name": "Pale Sand",
+   "line": "舊款",
+   "hex": "#CBB590",
+   "src": "warhub"
+  },
+  {
+   "code": "RC019",
+   "name": "Deck Tan",
+   "line": "舊款",
+   "hex": "#99907F",
+   "src": "warhub"
+  },
+  {
+   "code": "RC020",
+   "name": "Aluminium",
+   "line": "舊款",
+   "hex": "#ADACA8",
+   "src": "warhub"
+  },
+  {
+   "code": "RC021",
+   "name": "Pale Grey",
+   "line": "舊款",
+   "hex": "#879391",
+   "src": "warhub"
+  },
+  {
+   "code": "RC022",
+   "name": "Rubber Black",
+   "line": "舊款",
+   "hex": "#1D1D1B",
+   "src": "warhub"
+  },
+  {
+   "code": "RC023",
+   "name": "Olive Drab Nº9 / Nº22",
+   "line": "舊款 AFV",
+   "hex": "#423C1C",
+   "src": "warhub"
+  },
+  {
+   "code": "RC024",
+   "name": "Olive Drab Faded",
+   "line": "舊款 AFV",
+   "hex": "#514217",
+   "src": "warhub"
+  },
+  {
+   "code": "RC025",
+   "name": "Dark Olive Drab Nº31",
+   "line": "舊款 AFV",
+   "hex": "#414232",
+   "src": "warhub"
+  },
+  {
+   "code": "RC026",
+   "name": "Olive Drab Fs 34087",
+   "line": "舊款 AFV",
+   "hex": "#39372A",
+   "src": "warhub"
+  },
+  {
+   "code": "RC027",
+   "name": "Forest Green Fs 34079",
+   "line": "舊款 AFV",
+   "hex": "#42412C",
+   "src": "warhub"
+  },
+  {
+   "code": "RC028",
+   "name": "Interior Green Fs 34151",
+   "line": "舊款 AFV",
+   "hex": "#6E6C2F",
+   "src": "warhub"
+  },
+  {
+   "code": "RC029",
+   "name": "Nº5 Earth Brown Fs 30099",
+   "line": "舊款 AFV",
+   "hex": "#5A462D",
+   "src": "warhub"
+  },
+  {
+   "code": "RC030",
+   "name": "Nº6 Earth Yellow Fs 30257",
+   "line": "舊款 AFV",
+   "hex": "#BD8D4D",
+   "src": "warhub"
+  },
+  {
+   "code": "RC031",
+   "name": "Nº8 Earth Red Fs 30117",
+   "line": "舊款 AFV",
+   "hex": "#704729",
+   "src": "warhub"
+  },
+  {
+   "code": "RC032",
+   "name": "Desert Sand Fs 30279",
+   "line": "舊款 AFV",
+   "hex": "#BB986E",
+   "src": "warhub"
+  },
+  {
+   "code": "RC033",
+   "name": "Khaki Green Nº3",
+   "line": "舊款 AFV",
+   "hex": "#4F4231",
+   "src": "warhub"
+  },
+  {
+   "code": "RC034",
+   "name": "S.c.c. 1a Brown",
+   "line": "舊款 AFV",
+   "hex": "#3A1F18",
+   "src": "warhub"
+  },
+  {
+   "code": "RC035",
+   "name": "S.c.c. 2 Brown",
+   "line": "舊款 AFV",
+   "hex": "#855F2E",
+   "src": "warhub"
+  },
+  {
+   "code": "RC036",
+   "name": "S.c.c. 14 Blue Black",
+   "line": "舊款 AFV",
+   "hex": "#1E2326",
+   "src": "warhub"
+  },
+  {
+   "code": "RC037",
+   "name": "S.c.c. 15 Olive Drab",
+   "line": "舊款 AFV",
+   "hex": "#43412A",
+   "src": "warhub"
+  },
+  {
+   "code": "RC038",
+   "name": "Bsc Nº28 Silver Grey",
+   "line": "舊款 AFV",
+   "hex": "#9F9D6A",
+   "src": "warhub"
+  },
+  {
+   "code": "RC039",
+   "name": "Bsc Nº34 Slate",
+   "line": "舊款 AFV",
+   "hex": "#4F4A2C",
+   "src": "warhub"
+  },
+  {
+   "code": "RC040",
+   "name": "Bsc Nº61 Light Stone",
+   "line": "舊款 AFV",
+   "hex": "#D2B25B",
+   "src": "warhub"
+  },
+  {
+   "code": "RC041",
+   "name": "Bsc Nº64 Portland Stone",
+   "line": "舊款 AFV",
+   "hex": "#F1DFA1",
+   "src": "warhub"
+  },
+  {
+   "code": "RC042",
+   "name": "British Dark Olive Green Pfi",
+   "line": "舊款 AFV",
+   "hex": "#4A442E",
+   "src": "warhub"
+  },
+  {
+   "code": "RC043",
+   "name": "British Desert Pink Zi",
+   "line": "舊款 AFV",
+   "hex": "#F19161",
+   "src": "warhub"
+  },
+  {
+   "code": "RC044",
+   "name": "British Light Mud",
+   "line": "舊款 AFV",
+   "hex": "#837D49",
+   "src": "warhub"
+  },
+  {
+   "code": "RC045",
+   "name": "Bsc Nº49 Light Purple Brown",
+   "line": "舊款 AFV",
+   "hex": "#45241F",
+   "src": "warhub"
+  },
+  {
+   "code": "RC046",
+   "name": "Elfenbein – Ivory RAL 1001 (interior Color)",
+   "line": "舊款 AFV",
+   "hex": "#EBC691",
+   "src": "warhub"
+  },
+  {
+   "code": "RC047",
+   "name": "Olivgrün – Olive Green RAL 6003",
+   "line": "舊款 AFV",
+   "hex": "#4E5220",
+   "src": "warhub"
+  },
+  {
+   "code": "RC048",
+   "name": "Feldgrau – Field Grey RAL 6006",
+   "line": "舊款 AFV",
+   "hex": "#3D3F27",
+   "src": "warhub"
+  },
+  {
+   "code": "RC049",
+   "name": "Grün – Green RAL 6007",
+   "line": "舊款 AFV",
+   "hex": "#2A2B19",
+   "src": "warhub"
+  },
+  {
+   "code": "RC050",
+   "name": "Dunkelgrün – Dark Green RAL 6009",
+   "line": "舊款 AFV",
+   "hex": "#2F311C",
+   "src": "warhub"
+  },
+  {
+   "code": "RC051",
+   "name": "Marinegrau – Navy Grey RAL 7002",
+   "line": "舊款 AFV",
+   "hex": "#80774E",
+   "src": "warhub"
+  },
+  {
+   "code": "RC052",
+   "name": "Grau – Grey RAL 7003 (RLM 02)",
+   "line": "舊款 AFV",
+   "hex": "#777255",
+   "src": "warhub"
+  },
+  {
+   "code": "RC053",
+   "name": "Graugrün – Gray Green RAL 7008",
+   "line": "舊款 AFV",
+   "hex": "#837038",
+   "src": "warhub"
+  },
+  {
+   "code": "RC054",
+   "name": "Hellgrau – Light Grey RAL 7009 (interior Color)",
+   "line": "舊款 AFV",
+   "hex": "#5D5A49",
+   "src": "warhub"
+  },
+  {
+   "code": "RC055",
+   "name": "Blaugrau – Blue Gray RAL 7016",
+   "line": "舊款 AFV",
+   "hex": "#303433",
+   "src": "warhub"
+  },
+  {
+   "code": "RC056",
+   "name": "Dunkelbraun – Dark Brown RAL 7017",
+   "line": "舊款 AFV",
+   "hex": "#4E3D2D",
+   "src": "warhub"
+  },
+  {
+   "code": "RC057",
+   "name": "Dunkelgrau – Dark Gray RAL 7021",
+   "line": "舊款 AFV",
+   "hex": "#1F2120",
+   "src": "warhub"
+  },
+  {
+   "code": "RC058",
+   "name": "Grau – Gray RAL 7027",
+   "line": "舊款 AFV",
+   "hex": "#6F6448",
+   "src": "warhub"
+  },
+  {
+   "code": "RC059",
+   "name": "Dunkelgelb Nach Muster – Dark Yellow",
+   "line": "舊款 AFV",
+   "hex": "#A98E47",
+   "src": "warhub"
+  },
+  {
+   "code": "RC060",
+   "name": "Dunkelgelb – Dark Yellow RAL 7028",
+   "line": "舊款 AFV",
+   "hex": "#9C8853",
+   "src": "warhub"
+  },
+  {
+   "code": "RC061",
+   "name": "Dunkelgelb Ausgabe 44 – Dark Yellow RAL 7028 Ver. ’44",
+   "line": "舊款 AFV",
+   "hex": "#B7A277",
+   "src": "warhub"
+  },
+  {
+   "code": "RC062",
+   "name": "Dunkelgelb – Dark Yellow (variant)",
+   "line": "舊款 AFV",
+   "hex": "#A78A50",
+   "src": "warhub"
+  },
+  {
+   "code": "RC063",
+   "name": "Gelbbraun – Yellow Brown – RAL 8000",
+   "line": "舊款 AFV",
+   "hex": "#836839",
+   "src": "warhub"
+  },
+  {
+   "code": "RC064",
+   "name": "Erdgelb – Earth Yellow RAL 8002",
+   "line": "舊款 AFV",
+   "hex": "#9F7022",
+   "src": "warhub"
+  },
+  {
+   "code": "RC065",
+   "name": "Braun – Brown RAL 8010",
+   "line": "舊款 AFV",
+   "hex": "#604826",
+   "src": "warhub"
+  },
+  {
+   "code": "RC066",
+   "name": "Rot (rotbraun) – Red (red Brown) RAL 8013",
+   "line": "舊款 AFV",
+   "hex": "#55160D",
+   "src": "warhub"
+  },
+  {
+   "code": "RC067",
+   "name": "Rot (rotbraun) Red (red Brown) RAL 8012",
+   "line": "舊款 AFV",
+   "hex": "#6D2114",
+   "src": "warhub"
+  },
+  {
+   "code": "RC068",
+   "name": "Rotbraun – Red Brown RAL 8017",
+   "line": "舊款 AFV",
+   "hex": "#3C251D",
+   "src": "warhub"
+  },
+  {
+   "code": "RC069",
+   "name": "Braun – Brown RAL 8020",
+   "line": "舊款 AFV",
+   "hex": "#AE8557",
+   "src": "warhub"
+  },
+  {
+   "code": "RC070",
+   "name": "Common Protective – Zo",
+   "line": "舊款 AFV",
+   "hex": "#3B301A",
+   "src": "warhub"
+  },
+  {
+   "code": "RC071",
+   "name": "Black 6rp",
+   "line": "舊款 AFV",
+   "hex": "#17120C",
+   "src": "warhub"
+  },
+  {
+   "code": "RC072",
+   "name": "Protective K",
+   "line": "舊款 AFV",
+   "hex": "#494923",
+   "src": "warhub"
+  },
+  {
+   "code": "RC073",
+   "name": "Protective 4bo",
+   "line": "舊款 AFV",
+   "hex": "#504C27",
+   "src": "warhub"
+  },
+  {
+   "code": "RC074",
+   "name": "Dark Brown 6k",
+   "line": "舊款 AFV",
+   "hex": "#452B1C",
+   "src": "warhub"
+  },
+  {
+   "code": "RC075",
+   "name": "Sand 7k",
+   "line": "舊款 AFV",
+   "hex": "#84632D",
+   "src": "warhub"
+  },
+  {
+   "code": "RC076",
+   "name": "Protective Green 1920’s – 1930’s",
+   "line": "舊款 AFV",
+   "hex": "#504A26",
+   "src": "warhub"
+  },
+  {
+   "code": "RC077",
+   "name": "Zb Au Basic Protector",
+   "line": "舊款 AFV",
+   "hex": "#433E21",
+   "src": "warhub"
+  },
+  {
+   "code": "RC078",
+   "name": "Apc Interior Green Fs 24533",
+   "line": "舊款 AFV",
+   "hex": "#A4B483",
+   "src": "warhub"
+  },
+  {
+   "code": "RC079",
+   "name": "Carc Tan 686a Fs 33446",
+   "line": "舊款 AFV",
+   "hex": "#B49457",
+   "src": "warhub"
+  },
+  {
+   "code": "RC080",
+   "name": "Nato Green RAL 6031-f9",
+   "line": "舊款 AFV",
+   "hex": "#313A1D",
+   "src": "warhub"
+  },
+  {
+   "code": "RC081",
+   "name": "Nato Brown RAL 8027-f9",
+   "line": "舊款 AFV",
+   "hex": "#433021",
+   "src": "warhub"
+  },
+  {
+   "code": "RC082",
+   "name": "Nato Black RAL 9021-f9",
+   "line": "舊款 AFV",
+   "hex": "#1F1E19",
+   "src": "warhub"
+  },
+  {
+   "code": "RC083",
+   "name": "Green Fs 34102",
+   "line": "舊款 AFV",
+   "hex": "#43481F",
+   "src": "warhub"
+  },
+  {
+   "code": "RC084",
+   "name": "Sand Fs 30277",
+   "line": "舊款 AFV",
+   "hex": "#887348",
+   "src": "warhub"
+  },
+  {
+   "code": "RC085",
+   "name": "Field Drab Fs 30118",
+   "line": "舊款 AFV",
+   "hex": "#6B5325",
+   "src": "warhub"
+  },
+  {
+   "code": "RC086",
+   "name": "Gelboliv (initial) RAL 6014",
+   "line": "舊款 AFV",
+   "hex": "#544820",
+   "src": "warhub"
+  },
+  {
+   "code": "RC087",
+   "name": "Gelboliv (late) RAL 6014",
+   "line": "舊款 AFV",
+   "hex": "#41381B",
+   "src": "warhub"
+  },
+  {
+   "code": "RC088",
+   "name": "Sandbeige RAL 1039-f9",
+   "line": "舊款 AFV",
+   "hex": "#AD976E",
+   "src": "warhub"
+  },
+  {
+   "code": "RC089",
+   "name": "Graubeige – Grey Beige RAL 1040-f9",
+   "line": "舊款 AFV",
+   "hex": "#988050",
+   "src": "warhub"
+  },
+  {
+   "code": "RC090",
+   "name": "Helloliv – Light Olive RAL 6040-f9",
+   "line": "舊款 AFV",
+   "hex": "#5F5025",
+   "src": "warhub"
+  },
+  {
+   "code": "RC091",
+   "name": "Tarngrau RAL 7050-f9",
+   "line": "舊款 AFV",
+   "hex": "#665543",
+   "src": "warhub"
+  },
+  {
+   "code": "RC092",
+   "name": "Sandbraun RAL 8031-f9",
+   "line": "舊款 AFV",
+   "hex": "#8C7450",
+   "src": "warhub"
+  },
+  {
+   "code": "RC093",
+   "name": "British Sand Yellow",
+   "line": "舊款 AFV",
+   "hex": "#D8953A",
+   "src": "warhub"
+  },
+  {
+   "code": "RC094",
+   "name": "Idf Modern Grey",
+   "line": "舊款 AFV",
+   "hex": "#6C562D",
+   "src": "warhub"
+  },
+  {
+   "code": "RC095",
+   "name": "Idf Sand Grey 1970s-1980s",
+   "line": "舊款 AFV",
+   "hex": "#73643D",
+   "src": "warhub"
+  },
+  {
+   "code": "RC096",
+   "name": "Idf Early Sand Yellow",
+   "line": "舊款 AFV",
+   "hex": "#927E4C",
+   "src": "warhub"
+  },
+  {
+   "code": "RC097",
+   "name": "Uae Sand Dull",
+   "line": "舊款 AFV",
+   "hex": "#9F8964",
+   "src": "warhub"
+  },
+  {
+   "code": "RC098",
+   "name": "Russian Modern Green",
+   "line": "舊款 AFV",
+   "hex": "#454924",
+   "src": "warhub"
+  },
+  {
+   "code": "RC099",
+   "name": "Russian Greyish Yellow",
+   "line": "舊款 AFV",
+   "hex": "#C7AE85",
+   "src": "warhub"
+  },
+  {
+   "code": "RC100",
+   "name": "Russian Grey Green",
+   "line": "舊款 AFV",
+   "hex": "#515137",
+   "src": "warhub"
+  },
+  {
+   "code": "RC101",
+   "name": "Egyptian Desert Sand",
+   "line": "舊款 AFV",
+   "hex": "#D9BD96",
+   "src": "warhub"
+  },
+  {
+   "code": "RC102",
+   "name": "Syrian Republican Guard Desert Yellow",
+   "line": "舊款 AFV",
+   "hex": "#DFB048",
+   "src": "warhub"
+  },
+  {
+   "code": "RC103",
+   "name": "Libyan Army Desert Grey",
+   "line": "舊款 AFV",
+   "hex": "#B4A796",
+   "src": "warhub"
+  },
+  {
+   "code": "RC104",
+   "name": "Iraqi Army Desert Sand",
+   "line": "舊款 AFV",
+   "hex": "#DFD3B9",
+   "src": "warhub"
+  },
+  {
+   "code": "RC105",
+   "name": "Spanish Green, Fs 3011",
+   "line": "舊款 AFV",
+   "hex": "#4E5534",
+   "src": "warhub"
+  },
+  {
+   "code": "RC206",
+   "name": "Russian Cockpit Torquise 10ml",
+   "line": "舊款 Air",
+   "hex": "#6EC0B4",
+   "src": "warhub"
+  },
+  {
+   "code": "RC207",
+   "name": "Leuchtorange-luminous Orange RAL 2005 10ml",
+   "line": "舊款 Air",
+   "hex": "#E64E1F",
+   "src": "warhub"
+  },
+  {
+   "code": "RC208",
+   "name": "Graublau-grey Blue RAL 5008",
+   "line": "舊款 Air",
+   "hex": "#2C3A45",
+   "src": "warhub"
+  },
+  {
+   "code": "RC209",
+   "name": "Olive Green/usmc Green RAL 6003/fs34095 10ml",
+   "line": "舊款 Air",
+   "hex": "#3C4830",
+   "src": "warhub"
+  },
+  {
+   "code": "RC210",
+   "name": "Silbergrau -silver Grey RAL 7001 10ml",
+   "line": "舊款 Air",
+   "hex": "#9FA4A8",
+   "src": "warhub"
+  },
+  {
+   "code": "RC211",
+   "name": "Grüngrau-green Grey RAL 7009 (modern) 10ml",
+   "line": "舊款 Air",
+   "hex": "#5E6158",
+   "src": "warhub"
+  },
+  {
+   "code": "RC212",
+   "name": "Basaltgrau-basalt Grey RAL 7012 10ml",
+   "line": "舊款 Air",
+   "hex": "#565E60",
+   "src": "warhub"
+  },
+  {
+   "code": "RC213",
+   "name": "Steingrau-stone Grey RAL 7030 10ml",
+   "line": "舊款 Air",
+   "hex": "#918C86",
+   "src": "warhub"
+  },
+  {
+   "code": "RC214",
+   "name": "Lichtgrau-light Grey RAL 7035 10ml",
+   "line": "舊款 Air",
+   "hex": "#C5C7C4",
+   "src": "warhub"
+  },
+  {
+   "code": "RC215",
+   "name": "Staubgrau-dusty Grey RAL 7037 10ml",
+   "line": "舊款 Air",
+   "hex": "#7A7C7B",
+   "src": "warhub"
+  },
+  {
+   "code": "RC216",
+   "name": "Quarzgrau-quartz Grey RAL 7039 10ml",
+   "line": "舊款 Air",
+   "hex": "#6B6660",
+   "src": "warhub"
+  },
+  {
+   "code": "RC217",
+   "name": "Seidengrau-silk Grey RAL 7044",
+   "line": "舊款 Air",
+   "hex": "#B7B5A9",
+   "src": "warhub"
+  },
+  {
+   "code": "RC218",
+   "name": "Olive Braun-olive Brown RAL 8008 10ml",
+   "line": "舊款 Air",
+   "hex": "#724A26",
+   "src": "warhub"
+  },
+  {
+   "code": "RC219",
+   "name": "Mno 2036 Smalt Khaki Avion 10ml",
+   "line": "舊款 Air",
+   "hex": "#7D775F",
+   "src": "warhub"
+  },
+  {
+   "code": "RC220",
+   "name": "Light Gull Grey Fs 16440 10ml",
+   "line": "舊款 Air",
+   "hex": "#B6B6AE",
+   "src": "warhub"
+  },
+  {
+   "code": "RC221",
+   "name": "Adc Grey Fs 16473 10ml",
+   "line": "舊款 Air",
+   "hex": "#A0A9A6",
+   "src": "warhub"
+  },
+  {
+   "code": "RC222",
+   "name": "Insignia White Fs 17875 10ml",
+   "line": "舊款 Air",
+   "hex": "#E5E7DA",
+   "src": "warhub"
+  },
+  {
+   "code": "RC223",
+   "name": "Tan Fs 20400 10ml",
+   "line": "舊款 Air",
+   "hex": "#C69B78",
+   "src": "warhub"
+  },
+  {
+   "code": "RC224",
+   "name": "Brown Fs 30140 10ml",
+   "line": "舊款 Air",
+   "hex": "#7A6051",
+   "src": "warhub"
+  },
+  {
+   "code": "RC225",
+   "name": "Dark Tan Fs 30219 10ml",
+   "line": "舊款 Air",
+   "hex": "#8F7463",
+   "src": "warhub"
+  },
+  {
+   "code": "RC226",
+   "name": "Sand Fs 33531 10ml",
+   "line": "舊款 Air",
+   "hex": "#C8B6A2",
+   "src": "warhub"
+  },
+  {
+   "code": "RC227",
+   "name": "Radome Tan Fs 33613 10ml",
+   "line": "舊款 Air",
+   "hex": "#E7C7A1",
+   "src": "warhub"
+  },
+  {
+   "code": "RC228",
+   "name": "Usmc Sand Fs 33711 10ml",
+   "line": "舊款 Air",
+   "hex": "#E1C9A5",
+   "src": "warhub"
+  },
+  {
+   "code": "RC229",
+   "name": "Us Army Helo Drab Fs 34031 10ml",
+   "line": "舊款 Air",
+   "hex": "#464742",
+   "src": "warhub"
+  },
+  {
+   "code": "RC230",
+   "name": "Dull Dark Green Fs 34092 10ml",
+   "line": "舊款 Air",
+   "hex": "#485750",
+   "src": "warhub"
+  },
+  {
+   "code": "RC231",
+   "name": "Field Green Fs 34097 10ml",
+   "line": "舊款 Air",
+   "hex": "#5A644B",
+   "src": "warhub"
+  },
+  {
+   "code": "RC232",
+   "name": "Pale Green Fs 34227 10ml",
+   "line": "舊款 Air",
+   "hex": "#7A866E",
+   "src": "warhub"
+  },
+  {
+   "code": "RC233",
+   "name": "Green Fs 34258 10ml",
+   "line": "舊款 Air",
+   "hex": "#7F8159",
+   "src": "warhub"
+  },
+  {
+   "code": "RC234",
+   "name": "Aggressor Blue Fs 35109 10ml",
+   "line": "舊款 Air",
+   "hex": "#4C6B7D",
+   "src": "warhub"
+  },
+  {
+   "code": "RC235",
+   "name": "Intermediate Blue Fs 35164 10ml",
+   "line": "舊款 Air",
+   "hex": "#627282",
+   "src": "warhub"
+  },
+  {
+   "code": "RC236",
+   "name": "Blue Fs 35190 10ml",
+   "line": "舊款 Air",
+   "hex": "#618A9E",
+   "src": "warhub"
+  },
+  {
+   "code": "RC237",
+   "name": "Medium Grey Fs 35237 10ml",
+   "line": "舊款 Air",
+   "hex": "#7C878D",
+   "src": "warhub"
+  },
+  {
+   "code": "RC238",
+   "name": "Light Blue Fs 35414 10ml",
+   "line": "舊款 Air",
+   "hex": "#88A2A3",
+   "src": "warhub"
+  },
+  {
+   "code": "RC239",
+   "name": "Air Superiority Blue Fs 35450 10ml",
+   "line": "舊款 Air",
+   "hex": "#8AB0C3",
+   "src": "warhub"
+  },
+  {
+   "code": "RC240",
+   "name": "Light Sky Blue Fs 35526 10ml",
+   "line": "舊款 Air",
+   "hex": "#A4BCBE",
+   "src": "warhub"
+  },
+  {
+   "code": "RC241",
+   "name": "Duck Egg Blue Fs 35622 10ml",
+   "line": "舊款 Air",
+   "hex": "#C5CFC6",
+   "src": "warhub"
+  },
+  {
+   "code": "RC242",
+   "name": "Dark Eggplant Grey Fs 36076 10ml",
+   "line": "舊款 Air",
+   "hex": "#4E525B",
+   "src": "warhub"
+  },
+  {
+   "code": "RC243",
+   "name": "Grey Fs 36081 10ml",
+   "line": "舊款 Air",
+   "hex": "#58595B",
+   "src": "warhub"
+  },
+  {
+   "code": "RC244",
+   "name": "Medium Gunship Grey Fs 36118 10ml",
+   "line": "舊款 Air",
+   "hex": "#5D616A",
+   "src": "warhub"
+  },
+  {
+   "code": "RC245",
+   "name": "Have Glass Grey 10ml",
+   "line": "舊款 Air",
+   "hex": "#747472",
+   "src": "warhub"
+  },
+  {
+   "code": "RC246",
+   "name": "F-15 Dark Grey (mod Eagle) Fs 36176 10ml",
+   "line": "舊款 Air",
+   "hex": "#6E7881",
+   "src": "warhub"
+  },
+  {
+   "code": "RC247",
+   "name": "Dark Gull Grey Fs 36231 10ml",
+   "line": "舊款 Air",
+   "hex": "#7F8386",
+   "src": "warhub"
+  },
+  {
+   "code": "RC248",
+   "name": "Aggressor Grey Fs 36251 10ml",
+   "line": "舊款 Air",
+   "hex": "#828385",
+   "src": "warhub"
+  },
+  {
+   "code": "RC249",
+   "name": "Medium Grey Fs 36270 10ml",
+   "line": "舊款 Air",
+   "hex": "#84898C",
+   "src": "warhub"
+  },
+  {
+   "code": "RC250",
+   "name": "Light Sea Grey Fs 36307 10ml",
+   "line": "舊款 Air",
+   "hex": "#96978F",
+   "src": "warhub"
+  },
+  {
+   "code": "RC251",
+   "name": "Dark Ghost Grey Fs 36320 10ml",
+   "line": "舊款 Air",
+   "hex": "#8A949D",
+   "src": "warhub"
+  },
+  {
+   "code": "RC252",
+   "name": "Light Ghost Grey Fs 36375 10ml",
+   "line": "舊款 Air",
+   "hex": "#9DA4AC",
+   "src": "warhub"
+  },
+  {
+   "code": "RC253",
+   "name": "Light Grey Fs 36495 10ml",
+   "line": "舊款 Air",
+   "hex": "#C3C7C6",
+   "src": "warhub"
+  },
+  {
+   "code": "RC254",
+   "name": "Camouflage Grey Fs 36622 10ml",
+   "line": "舊款 Air",
+   "hex": "#C2C0B3",
+   "src": "warhub"
+  },
+  {
+   "code": "RC255",
+   "name": "M-485 Light Grey 10ml",
+   "line": "舊款 Air",
+   "hex": "#9E9A8E",
+   "src": "warhub"
+  },
+  {
+   "code": "RC256",
+   "name": "M-485 Blue Grey 10ml",
+   "line": "舊款 Air",
+   "hex": "#70848B",
+   "src": "warhub"
+  },
+  {
+   "code": "RC257",
+   "name": "Sea Blue 10ml",
+   "line": "舊款 Air",
+   "hex": "#3D444C",
+   "src": "warhub"
+  },
+  {
+   "code": "RC258",
+   "name": "Dark Sea Blue 10ml",
+   "line": "舊款 Air",
+   "hex": "#36434C",
+   "src": "warhub"
+  },
+  {
+   "code": "RC259",
+   "name": "Dark Olive Drab 41 10ml",
+   "line": "舊款 Air",
+   "hex": "#564F3F",
+   "src": "warhub"
+  },
+  {
+   "code": "RC260",
+   "name": "Medium Green 42 10ml",
+   "line": "舊款 Air",
+   "hex": "#495241",
+   "src": "warhub"
+  },
+  {
+   "code": "RC261",
+   "name": "Neutral Grey 43 10ml",
+   "line": "舊款 Air",
+   "hex": "#6F6F6F",
+   "src": "warhub"
+  },
+  {
+   "code": "RC262",
+   "name": "Us Interior Yellow Green 10ml",
+   "line": "舊款 Air",
+   "hex": "#848158",
+   "src": "warhub"
+  },
+  {
+   "code": "RC263",
+   "name": "Zinc Chromate Yellow 10ml",
+   "line": "舊款 Air",
+   "hex": "#D1BB4E",
+   "src": "warhub"
+  },
+  {
+   "code": "RC264",
+   "name": "Bronze Green 10ml",
+   "line": "舊款 Air",
+   "hex": "#32402F",
+   "src": "warhub"
+  },
+  {
+   "code": "RC265",
+   "name": "RLM 02 RLM -grau (1938)",
+   "line": "舊款 Air",
+   "hex": "#979481",
+   "src": "warhub"
+  },
+  {
+   "code": "RC266",
+   "name": "RLM 02 RLM -grau (1941)",
+   "line": "舊款 Air",
+   "hex": "#817C5E",
+   "src": "warhub"
+  },
+  {
+   "code": "RC267",
+   "name": "RLM 04",
+   "line": "舊款 Air",
+   "hex": "#F1A502",
+   "src": "warhub"
+  },
+  {
+   "code": "RC268",
+   "name": "RLM 61 / RAL 8019",
+   "line": "舊款 Air",
+   "hex": "#5A504E",
+   "src": "warhub"
+  },
+  {
+   "code": "RC269",
+   "name": "RLM 62",
+   "line": "舊款 Air",
+   "hex": "#66694E",
+   "src": "warhub"
+  },
+  {
+   "code": "RC270",
+   "name": "RLM 63",
+   "line": "舊款 Air",
+   "hex": "#7D7A67",
+   "src": "warhub"
+  },
+  {
+   "code": "RC271",
+   "name": "RLM 65 (1938)",
+   "line": "舊款 Air",
+   "hex": "#87A0A4",
+   "src": "warhub"
+  },
+  {
+   "code": "RC272",
+   "name": "RLM 65 (1941)",
+   "line": "舊款 Air",
+   "hex": "#91A197",
+   "src": "warhub"
+  },
+  {
+   "code": "RC273",
+   "name": "RLM 66 (1941)",
+   "line": "舊款 Air",
+   "hex": "#51524C",
+   "src": "warhub"
+  },
+  {
+   "code": "RC274",
+   "name": "RLM 70",
+   "line": "舊款 Air",
+   "hex": "#464940",
+   "src": "warhub"
+  },
+  {
+   "code": "RC275",
+   "name": "RLM 71",
+   "line": "舊款 Air",
+   "hex": "#504E42",
+   "src": "warhub"
+  },
+  {
+   "code": "RC276",
+   "name": "RLM 72",
+   "line": "舊款 Air",
+   "hex": "#454641",
+   "src": "warhub"
+  },
+  {
+   "code": "RC277",
+   "name": "RLM 73",
+   "line": "舊款 Air",
+   "hex": "#414840",
+   "src": "warhub"
+  },
+  {
+   "code": "RC278",
+   "name": "RLM 74",
+   "line": "舊款 Air",
+   "hex": "#5A5954",
+   "src": "warhub"
+  },
+  {
+   "code": "RC279",
+   "name": "RLM 75",
+   "line": "舊款 Air",
+   "hex": "#6E6E6E",
+   "src": "warhub"
+  },
+  {
+   "code": "RC280",
+   "name": "RLM 78 (1941)",
+   "line": "舊款 Air",
+   "hex": "#80979F",
+   "src": "warhub"
+  },
+  {
+   "code": "RC281",
+   "name": "RLM 78 (1942)",
+   "line": "舊款 Air",
+   "hex": "#889D98",
+   "src": "warhub"
+  },
+  {
+   "code": "RC282",
+   "name": "RLM 79 (1941)",
+   "line": "舊款 Air",
+   "hex": "#E7A159",
+   "src": "warhub"
+  },
+  {
+   "code": "RC283",
+   "name": "RLM 79 (1942)",
+   "line": "舊款 Air",
+   "hex": "#9C704D",
+   "src": "warhub"
+  },
+  {
+   "code": "RC284",
+   "name": "RLM 80",
+   "line": "舊款 Air",
+   "hex": "#575644",
+   "src": "warhub"
+  },
+  {
+   "code": "RC285",
+   "name": "Raf Sky Grey / Fs 26373 – 10ml",
+   "line": "舊款 Air",
+   "hex": "#A2A6A5",
+   "src": "warhub"
+  },
+  {
+   "code": "RC286",
+   "name": "Raf Dark Green – 10ml",
+   "line": "舊款 Air",
+   "hex": "#4F5143",
+   "src": "warhub"
+  },
+  {
+   "code": "RC287",
+   "name": "Raf Dark Earth – 10ml",
+   "line": "舊款 Air",
+   "hex": "#5D4A29",
+   "src": "warhub"
+  },
+  {
+   "code": "RC288",
+   "name": "Raf Ocean Grey – 10ml",
+   "line": "舊款 Air",
+   "hex": "#666D75",
+   "src": "warhub"
+  },
+  {
+   "code": "RC289",
+   "name": "Raf Medium Sea Grey Bs381c/637 – 10ml",
+   "line": "舊款 Air",
+   "hex": "#808D93",
+   "src": "warhub"
+  },
+  {
+   "code": "RC290",
+   "name": "Raf Sky / Fs 34424 – 10ml",
+   "line": "舊款 Air",
+   "hex": "#B1BA8D",
+   "src": "warhub"
+  },
+  {
+   "code": "RC291",
+   "name": "Raf Azure Blue 10ml",
+   "line": "舊款 Air",
+   "hex": "#7D9FC4",
+   "src": "warhub"
+  },
+  {
+   "code": "RC292",
+   "name": "Raf Middle Stone 10ml",
+   "line": "舊款 Air",
+   "hex": "#A37C3B",
+   "src": "warhub"
+  },
+  {
+   "code": "RC293",
+   "name": "Raf Cockpit Grey-green 10ml",
+   "line": "舊款 Air",
+   "hex": "#969F82",
+   "src": "warhub"
+  },
+  {
+   "code": "RC294",
+   "name": "Raf Dark Slate Grey 10ml",
+   "line": "舊款 Air",
+   "hex": "#5E5E52",
+   "src": "warhub"
+  },
+  {
+   "code": "RC295",
+   "name": "Raf Extra Dark Sea Grey Bs381c/640 – 10ml",
+   "line": "舊款 Air",
+   "hex": "#4C565F",
+   "src": "warhub"
+  },
+  {
+   "code": "RC296",
+   "name": "Raf Dark Sea Grey Bs381c/638 – 10ml",
+   "line": "舊款 Air",
+   "hex": "#646B75",
+   "src": "warhub"
+  },
+  {
+   "code": "RC297",
+   "name": "Raf Pru Blue Bs381c/636 – 10ml",
+   "line": "舊款 Air",
+   "hex": "#597A81",
+   "src": "warhub"
+  },
+  {
+   "code": "RC298",
+   "name": "Raf Light Aircraft Grey Bs381c/627 – 10ml",
+   "line": "舊款 Air",
+   "hex": "#C3C5B8",
+   "src": "warhub"
+  },
+  {
+   "code": "RC299",
+   "name": "Raf Camouflage (barley) Grey Bs381c/626 – 10ml",
+   "line": "舊款 Air",
+   "hex": "#96A6A6",
+   "src": "warhub"
+  },
+  {
+   "code": "RC300",
+   "name": "Raf Dark Camouflage Grey Bs381c/629 – 10ml",
+   "line": "舊款 Air",
+   "hex": "#888888",
+   "src": "warhub"
+  },
+  {
+   "code": "RC301",
+   "name": "Raf Camouflage Beige (hemp) Bs 381c/389 – 10ml",
+   "line": "舊款 Air",
+   "hex": "#97946B",
+   "src": "warhub"
+  },
+  {
+   "code": "RC302",
+   "name": "Ijn J3 Hai-iro (grey) 10ml",
+   "line": "舊款 Air",
+   "hex": "#BBBFB0",
+   "src": "warhub"
+  },
+  {
+   "code": "RC303",
+   "name": "Ijn J3 Sp (amber Grey) 10ml",
+   "line": "舊款 Air",
+   "hex": "#B0B795",
+   "src": "warhub"
+  },
+  {
+   "code": "RC304",
+   "name": "Ijn D1 Deep Green Black 10ml",
+   "line": "舊款 Air",
+   "hex": "#133527",
+   "src": "warhub"
+  },
+  {
+   "code": "RC305",
+   "name": "Ijn D2 Green Black 10ml",
+   "line": "舊款 Air",
+   "hex": "#1A4F3D",
+   "src": "warhub"
+  },
+  {
+   "code": "RC306",
+   "name": "Ijn M3 (m) Mitsubishi Interior Green 10ml",
+   "line": "舊款 Air",
+   "hex": "#7F873C",
+   "src": "warhub"
+  },
+  {
+   "code": "RC307",
+   "name": "Ijn M3 (n) Nakajima Interior Green 10ml",
+   "line": "舊款 Air",
+   "hex": "#6D7647",
+   "src": "warhub"
+  },
+  {
+   "code": "RC308",
+   "name": "Ae-9 / Aii Light Grey 10ml",
+   "line": "舊款 Air",
+   "hex": "#E0DCB9",
+   "src": "warhub"
+  },
+  {
+   "code": "RC309",
+   "name": "Aii Green 10ml",
+   "line": "舊款 Air",
+   "hex": "#343F21",
+   "src": "warhub"
+  },
+  {
+   "code": "RC310",
+   "name": "Aii Light Blue 10ml",
+   "line": "舊款 Air",
+   "hex": "#7FA4AA",
+   "src": "warhub"
+  },
+  {
+   "code": "RC311",
+   "name": "A-18f Light Grey-blue 10ml",
+   "line": "舊款 Air",
+   "hex": "#89A49D",
+   "src": "warhub"
+  },
+  {
+   "code": "RC312",
+   "name": "A-19f Grass Green 10ml",
+   "line": "舊款 Air",
+   "hex": "#506336",
+   "src": "warhub"
+  },
+  {
+   "code": "RC313",
+   "name": "Amt-1 Light Brown 10ml",
+   "line": "舊款 Air",
+   "hex": "#8B806C",
+   "src": "warhub"
+  },
+  {
+   "code": "RC314",
+   "name": "A-21m Light Yellowish Brown 10ml",
+   "line": "舊款 Air",
+   "hex": "#898675",
+   "src": "warhub"
+  },
+  {
+   "code": "RC315",
+   "name": "Amt-4 / A-24m Green 10ml",
+   "line": "舊款 Air",
+   "hex": "#4A471C",
+   "src": "warhub"
+  },
+  {
+   "code": "RC316",
+   "name": "Amt-7 Light Blue 10ml",
+   "line": "舊款 Air",
+   "hex": "#678DA4",
+   "src": "warhub"
+  },
+  {
+   "code": "RC317",
+   "name": "Amt-11 Blue Grey 10ml",
+   "line": "舊款 Air",
+   "hex": "#4E5F66",
+   "src": "warhub"
+  },
+  {
+   "code": "RC318",
+   "name": "Amt-12 Dark Grey 10ml",
+   "line": "舊款 Air",
+   "hex": "#4E5F66",
+   "src": "warhub"
+  },
+  {
+   "code": "RC319",
+   "name": "A-14 Interior Steel Grey 10ml",
+   "line": "舊款 Air",
+   "hex": "#647177",
+   "src": "warhub"
+  },
+  {
+   "code": "RC320",
+   "name": "RLM 76 Version 1 10ml",
+   "line": "舊款 Air",
+   "hex": "#A9B4A4",
+   "src": "warhub"
+  },
+  {
+   "code": "RC321",
+   "name": "RLM 76 Version 2 10ml",
+   "line": "舊款 Air",
+   "hex": "#AEBEBE",
+   "src": "warhub"
+  },
+  {
+   "code": "RC322",
+   "name": "RLM 76 Late War Variation 10ml",
+   "line": "舊款 Air",
+   "hex": "#C1C19D",
+   "src": "warhub"
+  },
+  {
+   "code": "RC323",
+   "name": "RLM 81 Version 1 10ml",
+   "line": "舊款 Air",
+   "hex": "#575644",
+   "src": "warhub"
+  },
+  {
+   "code": "RC324",
+   "name": "RLM 81 Version 2 10ml",
+   "line": "舊款 Air",
+   "hex": "#464C3E",
+   "src": "warhub"
+  },
+  {
+   "code": "RC325",
+   "name": "RLM 81 Version 3 10ml",
+   "line": "舊款 Air",
+   "hex": "#5A5044",
+   "src": "warhub"
+  },
+  {
+   "code": "RC326",
+   "name": "RLM 82 10ml",
+   "line": "舊款 Air",
+   "hex": "#4D5B4A",
+   "src": "warhub"
+  },
+  {
+   "code": "RC327",
+   "name": "RLM 83 10ml",
+   "line": "舊款 Air",
+   "hex": "#384452",
+   "src": "warhub"
+  },
+  {
+   "code": "RC328",
+   "name": "Ija 1 Hairyokushoku (grey-green) 10ml",
+   "line": "舊款 Air",
+   "hex": "#A4A788",
+   "src": "warhub"
+  },
+  {
+   "code": "RC329",
+   "name": "Ija 3 Hairanshoku (grey Indigo) 10ml",
+   "line": "舊款 Air",
+   "hex": "#464C48",
+   "src": "warhub"
+  },
+  {
+   "code": "RC330",
+   "name": "Ija 7 Ohryuko Nana Go Shoku (olive Brown) 10ml",
+   "line": "舊款 Air",
+   "hex": "#56502E",
+   "src": "warhub"
+  },
+  {
+   "code": "RC331",
+   "name": "Ija 21 Midori Iro (green) 10ml",
+   "line": "舊款 Air",
+   "hex": "#414E30",
+   "src": "warhub"
+  },
+  {
+   "code": "RC332",
+   "name": "Ija 27 Ao Midori Iro (blue-green) 10ml",
+   "line": "舊款 Air",
+   "hex": "#1D3327",
+   "src": "warhub"
+  },
+  {
+   "code": "RC333",
+   "name": "Ija 29 Ki Midori Iro (yellow-green) 10ml",
+   "line": "舊款 Air",
+   "hex": "#828B3C",
+   "src": "warhub"
+  },
+  {
+   "code": "RC334",
+   "name": "Ija 30 Karekusa Iro (dry Grass Colour) 10ml",
+   "line": "舊款 Air",
+   "hex": "#958247",
+   "src": "warhub"
+  },
+  {
+   "code": "RC335",
+   "name": "Ija 31 Cha Kasshoku (tea Colour) 10ml",
+   "line": "舊款 Air",
+   "hex": "#694E39",
+   "src": "warhub"
+  },
+  {
+   "code": "RC336",
+   "name": "Mig-25/mig-31 Grey 10ml",
+   "line": "舊款 Air",
+   "hex": "#889DA0",
+   "src": "warhub"
+  },
+  {
+   "code": "RC337",
+   "name": "Mig-29 Light Grey 10ml",
+   "line": "舊款 Air",
+   "hex": "#8099A0",
+   "src": "warhub"
+  },
+  {
+   "code": "RC338",
+   "name": "Mig-29 Grey Green 10ml",
+   "line": "舊款 Air",
+   "hex": "#65847E",
+   "src": "warhub"
+  },
+  {
+   "code": "RC339",
+   "name": "RLM 66 (1938)",
+   "line": "舊款 Air",
+   "hex": "#353D3F",
+   "src": "warhub"
+  },
+  {
+   "code": "RC340",
+   "name": "Kenttävihrea-olive Green Fs 34096",
+   "line": "舊款 Air",
+   "hex": "#545648",
+   "src": "warhub"
+  },
+  {
+   "code": "RC341",
+   "name": "Schwarzgrau-black Grey RAL 7021",
+   "line": "舊款 Air",
+   "hex": "#313234",
+   "src": "warhub"
+  },
+  {
+   "code": "RC342",
+   "name": "Dark Green Fs 34064",
+   "line": "舊款 Air",
+   "hex": "#4B4B43",
+   "src": "warhub"
+  },
+  {
+   "code": "RC500",
+   "name": "Flat Varnish",
+   "line": "舊款"
+  },
+  {
+   "code": "RC501",
+   "name": "Satin Varnish",
+   "line": "舊款"
+  },
+  {
+   "code": "RC502",
+   "name": "Gloss Varnish",
+   "line": "舊款"
+  },
+  {
+   "code": "RC503",
+   "name": "Clear Red",
+   "line": "舊款",
+   "hex": "#BD0A0D",
+   "src": "warhub"
+  },
+  {
+   "code": "RC504",
+   "name": "Clear Blue",
+   "line": "舊款",
+   "hex": "#1C69A1",
+   "src": "warhub"
+  },
+  {
+   "code": "RC505",
+   "name": "Clear Green",
+   "line": "舊款",
+   "hex": "#3A683A",
+   "src": "warhub"
+  },
+  {
+   "code": "RC506",
+   "name": "Clear Orange",
+   "line": "舊款",
+   "hex": "#DE7927",
+   "src": "warhub"
+  },
+  {
+   "code": "RC507",
+   "name": "Clear Yellow",
+   "line": "舊款",
+   "hex": "#ECC31B",
+   "src": "warhub"
+  },
+  {
+   "code": "RC508",
+   "name": "Clear Smoke",
+   "line": "舊款",
+   "hex": "#4C4845",
+   "src": "warhub"
+  },
+  {
+   "code": "RC801",
+   "name": "Flat Varnish"
+  },
+  {
+   "code": "RC802",
+   "name": "Satin Varnish"
+  },
+  {
+   "code": "RC803",
+   "name": "Gloss Varnish"
+  },
+  {
+   "code": "RC804",
+   "name": "Flat Black RAL 9005",
+   "hex": "#010202",
+   "src": "warhub"
+  },
+  {
+   "code": "RC805",
+   "name": "Rubber Black",
+   "hex": "#1E1E1D",
+   "src": "warhub"
+  },
+  {
+   "code": "RC806",
+   "name": "Flat White RAL 9003",
+   "hex": "#FFFFFF",
+   "src": "warhub"
+  },
+  {
+   "code": "RC807",
+   "name": "Cream White RAL 9001",
+   "hex": "#EFEEE0",
+   "src": "warhub"
+  },
+  {
+   "code": "RC808",
+   "name": "Off White",
+   "hex": "#D8D3B6",
+   "src": "warhub"
+  },
+  {
+   "code": "RC809",
+   "name": "White Grey RAL 9002",
+   "hex": "#E6E6E6",
+   "src": "warhub"
+  },
+  {
+   "code": "RC810",
+   "name": "Red RAL 3000",
+   "hex": "#AA2D21",
+   "src": "warhub"
+  },
+  {
+   "code": "RC811",
+   "name": "Signal Red RAL 3020",
+   "hex": "#B61E18",
+   "src": "warhub"
+  },
+  {
+   "code": "RC812",
+   "name": "Orange RAL 2004",
+   "hex": "#DE5412",
+   "src": "warhub"
+  },
+  {
+   "code": "RC813",
+   "name": "Maize Yellow RAL 1006",
+   "hex": "#DB9106",
+   "src": "warhub"
+  },
+  {
+   "code": "RC814",
+   "name": "Yellow RAL 1003",
+   "hex": "#F3AA05",
+   "src": "warhub"
+  },
+  {
+   "code": "RC815",
+   "name": "Buff",
+   "hex": "#AB937B",
+   "src": "warhub"
+  },
+  {
+   "code": "RC816",
+   "name": "Pale Blue",
+   "hex": "#5F8497",
+   "src": "warhub"
+  },
+  {
+   "code": "RC817",
+   "name": "Blue RAL 5001",
+   "hex": "#1D4D65",
+   "src": "warhub"
+  },
+  {
+   "code": "RC818",
+   "name": "Pure Blue RAL 5005",
+   "hex": "#005289",
+   "src": "warhub"
+  },
+  {
+   "code": "RC819",
+   "name": "Gun Metal",
+   "hex": "#464443",
+   "src": "warhub"
+  },
+  {
+   "code": "RC820",
+   "name": "Aluminium",
+   "hex": "#AFACA8",
+   "src": "warhub"
+  },
+  {
+   "code": "RC821",
+   "name": "Clear Red",
+   "hex": "#E7372C",
+   "src": "warhub"
+  },
+  {
+   "code": "RC822",
+   "name": "Clear Blue",
+   "hex": "#2C59A5",
+   "src": "warhub"
+  },
+  {
+   "code": "RC823",
+   "name": "Clear Green",
+   "hex": "#29692E",
+   "src": "warhub"
+  },
+  {
+   "code": "RC824",
+   "name": "Clear Orange",
+   "hex": "#D27C20",
+   "src": "warhub"
+  },
+  {
+   "code": "RC825",
+   "name": "Clear Yellow",
+   "hex": "#F8DA32",
+   "src": "warhub"
+  },
+  {
+   "code": "RC826",
+   "name": "Clear Smoke",
+   "hex": "#878887",
+   "src": "warhub"
+  },
+  {
+   "code": "RC827",
+   "name": "Solid White",
+   "line": "Civil",
+   "hex": "#FFFFFF",
+   "src": "warhub"
+  },
+  {
+   "code": "RC828",
+   "name": "British F1 Black 1972-1986",
+   "line": "Civil",
+   "hex": "#313130",
+   "src": "warhub"
+  },
+  {
+   "code": "RC829",
+   "name": "Carbon Fibre Grey",
+   "line": "Civil",
+   "hex": "#292926",
+   "src": "warhub"
+  },
+  {
+   "code": "RC830",
+   "name": "Wheel Rim Gold",
+   "line": "Civil",
+   "hex": "#D8CF5A",
+   "src": "warhub"
+  },
+  {
+   "code": "RC831",
+   "name": "Fork Gold",
+   "line": "Civil",
+   "hex": "#FDCC6C",
+   "src": "warhub"
+  },
+  {
+   "code": "RC832",
+   "name": "Alfa BT Red",
+   "line": "Civil",
+   "hex": "#D0171A",
+   "src": "warhub"
+  },
+  {
+   "code": "RC833",
+   "name": "Maranello F1 Red 1970s-1980s",
+   "line": "Civil",
+   "hex": "#E52A23",
+   "src": "warhub"
+  },
+  {
+   "code": "RC834",
+   "name": "Maranello Red 300",
+   "line": "Civil",
+   "hex": "#A21C18",
+   "src": "warhub"
+  },
+  {
+   "code": "RC835",
+   "name": "Italian Red",
+   "line": "Civil",
+   "hex": "#CD2529",
+   "src": "warhub"
+  },
+  {
+   "code": "RC836",
+   "name": "Panigale Red",
+   "line": "Civil",
+   "hex": "#BE181B",
+   "src": "warhub"
+  },
+  {
+   "code": "RC837",
+   "name": "Fluorescent Red RAL 3026",
+   "line": "Civil",
+   "hex": "#E7342C",
+   "src": "warhub"
+  },
+  {
+   "code": "RC838",
+   "name": "Fluorescent Orange",
+   "line": "Civil",
+   "hex": "#EF7D1E",
+   "src": "warhub"
+  },
+  {
+   "code": "RC839",
+   "name": "Gulf Orange",
+   "line": "Civil",
+   "hex": "#EC6223",
+   "src": "warhub"
+  },
+  {
+   "code": "RC840",
+   "name": "Jäger Orange",
+   "line": "Civil",
+   "hex": "#ED6E27",
+   "src": "warhub"
+  },
+  {
+   "code": "RC841",
+   "name": "French F1 Yellow 1970s-1980s",
+   "line": "Civil",
+   "hex": "#F3E600",
+   "src": "warhub"
+  },
+  {
+   "code": "RC842",
+   "name": "Light Blue",
+   "line": "Civil",
+   "hex": "#24A1CE",
+   "src": "warhub"
+  },
+  {
+   "code": "RC843",
+   "name": "Tyrrell Blue",
+   "line": "Civil",
+   "hex": "#20335A",
+   "src": "warhub"
+  },
+  {
+   "code": "RC844",
+   "name": "Gulf Blue",
+   "line": "Civil",
+   "hex": "#AFD3E2",
+   "src": "warhub"
+  },
+  {
+   "code": "RC845",
+   "name": "Rally Blue 74F 1997-2002",
+   "line": "Civil",
+   "hex": "#203C87",
+   "src": "warhub"
+  },
+  {
+   "code": "RC846",
+   "name": "Rally Blue 02C 2001-2006",
+   "line": "Civil",
+   "hex": "#26377A",
+   "src": "warhub"
+  },
+  {
+   "code": "RC847",
+   "name": "British Racing Green",
+   "line": "Civil",
+   "hex": "#024226",
+   "src": "warhub"
+  },
+  {
+   "code": "RC848",
+   "name": "Vaillant Green",
+   "line": "Civil",
+   "hex": "#055C41",
+   "src": "warhub"
+  },
+  {
+   "code": "RC849",
+   "name": "Ninja Green",
+   "line": "Civil",
+   "hex": "#3B8A35",
+   "src": "warhub"
+  },
+  {
+   "code": "RC850",
+   "name": "Holographic Pearl",
+   "line": "Civil"
+  },
+  {
+   "code": "RC851",
+   "name": "Elfenbein-Ivory RAL 1001 (Interior Color)",
+   "line": "Military",
+   "hex": "#DDC98D",
+   "src": "warhub"
+  },
+  {
+   "code": "RC852",
+   "name": "Olivgrün-Olive Green RAL 6003",
+   "line": "Military",
+   "hex": "#5C604E",
+   "src": "warhub"
+  },
+  {
+   "code": "RC853",
+   "name": "Graugrün-Grey Green RAL 7008",
+   "line": "Military",
+   "hex": "#7C735A",
+   "src": "warhub"
+  },
+  {
+   "code": "RC854",
+   "name": "Hellgrau-Light Grey RAL 7009 (Interior Color)",
+   "line": "Military",
+   "hex": "#696E62",
+   "src": "warhub"
+  },
+  {
+   "code": "RC855",
+   "name": "Dunkelbraun-Dark Brown RAL 7017",
+   "line": "Military",
+   "hex": "#4F4C48",
+   "src": "warhub"
+  },
+  {
+   "code": "RC856",
+   "name": "Dunkelgrau-Dark Grey RAL 7021",
+   "line": "Military",
+   "hex": "#4C4E4D",
+   "src": "warhub"
+  },
+  {
+   "code": "RC857",
+   "name": "Grau-Grey RAL 7027",
+   "line": "Military",
+   "hex": "#9B9584",
+   "src": "warhub"
+  },
+  {
+   "code": "RC858",
+   "name": "Dunkelgelb nach Muster-Dark Yellow acc. to Sample",
+   "line": "Military",
+   "hex": "#A58759",
+   "src": "warhub"
+  },
+  {
+   "code": "RC859",
+   "name": "Dunkelgelb-Dark Yellow RAL 7028",
+   "line": "Military",
+   "hex": "#9C8768",
+   "src": "warhub"
+  },
+  {
+   "code": "RC860",
+   "name": "Dunkelgelb Ausgabe 44-Dark Yellow 1944 RAL 7028",
+   "line": "Military",
+   "hex": "#88745D",
+   "src": "warhub"
+  },
+  {
+   "code": "RC861",
+   "name": "Gelbbraun-Yellow Brown RAL 8000",
+   "line": "Military",
+   "hex": "#8C6D47",
+   "src": "warhub"
+  },
+  {
+   "code": "RC862",
+   "name": "Rot (Rotbraun)-Red (Red Brown) RAL 8012",
+   "line": "Military",
+   "hex": "#6B4742",
+   "src": "warhub"
+  },
+  {
+   "code": "RC863",
+   "name": "Rot (Rotbraun)-Red (Red Brown) RAL 8013",
+   "line": "Military",
+   "hex": "#6F493F",
+   "src": "warhub"
+  },
+  {
+   "code": "RC864",
+   "name": "Rotbraun-Red Brown RAL 8017",
+   "line": "Military",
+   "hex": "#564742",
+   "src": "warhub"
+  },
+  {
+   "code": "RC865",
+   "name": "Braun-Brown RAL 8020",
+   "line": "Military",
+   "hex": "#B38E6D",
+   "src": "warhub"
+  },
+  {
+   "code": "RC866",
+   "name": "Silver Grey No.28 (BS381)",
+   "line": "Military",
+   "hex": "#B7C095",
+   "src": "warhub"
+  },
+  {
+   "code": "RC867",
+   "name": "Slate No.34 (BS381)",
+   "line": "Military",
+   "hex": "#565B3F",
+   "src": "warhub"
+  },
+  {
+   "code": "RC868",
+   "name": "Light Stone No.61 (BS381)",
+   "line": "Military",
+   "hex": "#C7A76B",
+   "src": "warhub"
+  },
+  {
+   "code": "RC869",
+   "name": "Portland Stone No.64 (BS381)",
+   "line": "Military",
+   "hex": "#CDBC8F",
+   "src": "warhub"
+  },
+  {
+   "code": "RC870",
+   "name": "British Dark Olive Green PFI",
+   "line": "Military",
+   "hex": "#414433",
+   "src": "warhub"
+  },
+  {
+   "code": "RC871",
+   "name": "British Desert Pink ZI",
+   "line": "Military",
+   "hex": "#A58D7C",
+   "src": "warhub"
+  },
+  {
+   "code": "RC872",
+   "name": "British Light Mud",
+   "line": "Military",
+   "hex": "#A9A687",
+   "src": "warhub"
+  },
+  {
+   "code": "RC873",
+   "name": "S.C.C. No.1A Very Dark Brown",
+   "line": "Military",
+   "hex": "#4B3E38",
+   "src": "warhub"
+  },
+  {
+   "code": "RC874",
+   "name": "S.C.C. No.2 Brown",
+   "line": "Military",
+   "hex": "#674F3F",
+   "src": "warhub"
+  },
+  {
+   "code": "RC875",
+   "name": "S.C.C. No.15 Olive Drab",
+   "line": "Military",
+   "hex": "#545240",
+   "src": "warhub"
+  },
+  {
+   "code": "RC876",
+   "name": "Russian Green Protective 4BO",
+   "line": "Military",
+   "hex": "#4E5231",
+   "src": "warhub"
+  },
+  {
+   "code": "RC877",
+   "name": "Russian Modern Green",
+   "line": "Military",
+   "hex": "#4F5C47",
+   "src": "warhub"
+  },
+  {
+   "code": "RC878",
+   "name": "Russian Greyish Yellow",
+   "line": "Military",
+   "hex": "#C9B186",
+   "src": "warhub"
+  },
+  {
+   "code": "RC879",
+   "name": "Russian Grey Green",
+   "line": "Military",
+   "hex": "#767465",
+   "src": "warhub"
+  },
+  {
+   "code": "RC880",
+   "name": "IDF Early Sand Yellow",
+   "line": "Military",
+   "hex": "#A08C6D",
+   "src": "warhub"
+  },
+  {
+   "code": "RC881",
+   "name": "IDF Sand Grey 1970s-1980s",
+   "line": "Military",
+   "hex": "#998465",
+   "src": "warhub"
+  },
+  {
+   "code": "RC882",
+   "name": "IDF Modern Grey",
+   "line": "Military",
+   "hex": "#9A9282",
+   "src": "warhub"
+  },
+  {
+   "code": "RC883",
+   "name": "No.9/No.22 Olive Drab (WWII)",
+   "line": "Military",
+   "hex": "#605642",
+   "src": "warhub"
+  },
+  {
+   "code": "RC884",
+   "name": "Olive Drab Faded",
+   "line": "Military",
+   "hex": "#695F49",
+   "src": "warhub"
+  },
+  {
+   "code": "RC885",
+   "name": "CARC Tan 686A FS 33446",
+   "line": "Military",
+   "hex": "#B59E81",
+   "src": "warhub"
+  },
+  {
+   "code": "RC886",
+   "name": "NATO Green",
+   "line": "Military",
+   "hex": "#4F5444",
+   "src": "warhub"
+  },
+  {
+   "code": "RC887",
+   "name": "NATO Brown",
+   "line": "Military",
+   "hex": "#5B453C",
+   "src": "warhub"
+  },
+  {
+   "code": "RC888",
+   "name": "NATO Black",
+   "line": "Military",
+   "hex": "#393B3A",
+   "src": "warhub"
+  },
+  {
+   "code": "RC889",
+   "name": "Light Gull Grey FS 16440",
+   "line": "Military",
+   "hex": "#B8B7AE",
+   "src": "warhub"
+  },
+  {
+   "code": "RC890",
+   "name": "ADC Grey FS 16473",
+   "line": "Military",
+   "hex": "#9FAAA6",
+   "src": "warhub"
+  },
+  {
+   "code": "RC891",
+   "name": "Insignia White FS 17875",
+   "line": "Military",
+   "hex": "#E7E9DB",
+   "src": "warhub"
+  },
+  {
+   "code": "RC892",
+   "name": "Earth Brown FS 30099",
+   "line": "Military",
+   "hex": "#665749",
+   "src": "warhub"
+  },
+  {
+   "code": "RC893",
+   "name": "Earth Red FS 30117",
+   "line": "Military",
+   "hex": "#7E5F50",
+   "src": "warhub"
+  },
+  {
+   "code": "RC894",
+   "name": "Field Drab FS 30118",
+   "line": "Military",
+   "hex": "#705D44",
+   "src": "warhub"
+  },
+  {
+   "code": "RC895",
+   "name": "Dark Tan FS 30219",
+   "line": "Military",
+   "hex": "#8F7463",
+   "src": "warhub"
+  },
+  {
+   "code": "RC896",
+   "name": "Sand FS 30277",
+   "line": "Military",
+   "hex": "#9A8B72",
+   "src": "warhub"
+  },
+  {
+   "code": "RC897",
+   "name": "Desert Sand FS 30279",
+   "line": "Military",
+   "hex": "#AC9381",
+   "src": "warhub"
+  },
+  {
+   "code": "RC898",
+   "name": "Sand FS 33531",
+   "line": "Military",
+   "hex": "#CAB5A3",
+   "src": "warhub"
+  },
+  {
+   "code": "RC899",
+   "name": "US Army Helo Drab FS 34031",
+   "line": "Military",
+   "hex": "#474743",
+   "src": "warhub"
+  },
+  {
+   "code": "RC900",
+   "name": "Forest Green FS 34079",
+   "line": "Military",
+   "hex": "#55584B",
+   "src": "warhub"
+  },
+  {
+   "code": "RC901",
+   "name": "Olive Drab FS 34087",
+   "line": "Military",
+   "hex": "#545244",
+   "src": "warhub"
+  },
+  {
+   "code": "RC902",
+   "name": "Dull Dark Green FS 34092",
+   "line": "Military",
+   "hex": "#4B5952",
+   "src": "warhub"
+  },
+  {
+   "code": "RC903",
+   "name": "USMC Green FS 34095",
+   "line": "Military",
+   "hex": "#47492F",
+   "src": "warhub"
+  },
+  {
+   "code": "RC904",
+   "name": "Field Green FS 34097",
+   "line": "Military",
+   "hex": "#5B6249",
+   "src": "warhub"
+  },
+  {
+   "code": "RC905",
+   "name": "Green FS 34102",
+   "line": "Military",
+   "hex": "#595B4A",
+   "src": "warhub"
+  },
+  {
+   "code": "RC906",
+   "name": "Interior Green FS 34151",
+   "line": "Military",
+   "hex": "#66633C",
+   "src": "warhub"
+  },
+  {
+   "code": "RC907",
+   "name": "Pale Green FS 34227",
+   "line": "Military",
+   "hex": "#7B8B6E",
+   "src": "warhub"
+  },
+  {
+   "code": "RC908",
+   "name": "Intermediate Blue FS 35164",
+   "line": "Military",
+   "hex": "#657581",
+   "src": "warhub"
+  },
+  {
+   "code": "RC909",
+   "name": "Medium Blue Grey FS 35237",
+   "line": "Military",
+   "hex": "#7A878D",
+   "src": "warhub"
+  },
+  {
+   "code": "RC910",
+   "name": "Air Superiority Blue FS 35450",
+   "line": "Military",
+   "hex": "#8BB2C5",
+   "src": "warhub"
+  },
+  {
+   "code": "RC911",
+   "name": "Duck Egg Blue FS 35622",
+   "line": "Military",
+   "hex": "#C4D0C7",
+   "src": "warhub"
+  },
+  {
+   "code": "RC912",
+   "name": "Grey FS 36081",
+   "line": "Military",
+   "hex": "#5A5C5E",
+   "src": "warhub"
+  },
+  {
+   "code": "RC913",
+   "name": "Medium Gunship Grey FS 36118",
+   "line": "Military",
+   "hex": "#5F636D",
+   "src": "warhub"
+  },
+  {
+   "code": "RC914",
+   "name": "Have Glass Grey FS 36170",
+   "line": "Military",
+   "hex": "#706E6B",
+   "src": "warhub"
+  },
+  {
+   "code": "RC915",
+   "name": "F-15 Dark Grey (Mod Eagle) FS 36176",
+   "line": "Military",
+   "hex": "#6E7982",
+   "src": "warhub"
+  },
+  {
+   "code": "RC916",
+   "name": "Dark Gull Grey FS 36231",
+   "line": "Military",
+   "hex": "#808486",
+   "src": "warhub"
+  },
+  {
+   "code": "RC917",
+   "name": "Aggressor Grey FS 36251",
+   "line": "Military",
+   "hex": "#747476",
+   "src": "warhub"
+  },
+  {
+   "code": "RC918",
+   "name": "Medium Grey FS 36270",
+   "line": "Military",
+   "hex": "#848A8B",
+   "src": "warhub"
+  },
+  {
+   "code": "RC919",
+   "name": "Dark Ghost Grey FS 36320",
+   "line": "Military",
+   "hex": "#8A959B",
+   "src": "warhub"
+  },
+  {
+   "code": "RC920",
+   "name": "Light Ghost Grey FS 36375",
+   "line": "Military",
+   "hex": "#9CA6AC",
+   "src": "warhub"
+  },
+  {
+   "code": "RC921",
+   "name": "Light Grey FS 36495",
+   "line": "Military",
+   "hex": "#C4C8C7",
+   "src": "warhub"
+  },
+  {
+   "code": "RC922",
+   "name": "Camouflage Grey FS 36622",
+   "line": "Military",
+   "hex": "#C2C0B3",
+   "src": "warhub"
+  },
+  {
+   "code": "RC923",
+   "name": "M-485 Blue Grey",
+   "line": "Military",
+   "hex": "#70858C",
+   "src": "warhub"
+  },
+  {
+   "code": "RC924",
+   "name": "Sea Blue",
+   "line": "Military",
+   "hex": "#3E4649",
+   "src": "warhub"
+  },
+  {
+   "code": "RC925",
+   "name": "Dark Sea Blue",
+   "line": "Military",
+   "hex": "#37454D",
+   "src": "warhub"
+  },
+  {
+   "code": "RC926",
+   "name": "Dark Olive Drab 41",
+   "line": "Military",
+   "hex": "#555142",
+   "src": "warhub"
+  },
+  {
+   "code": "RC927",
+   "name": "Medium Green 42",
+   "line": "Military",
+   "hex": "#495543",
+   "src": "warhub"
+  },
+  {
+   "code": "RC928",
+   "name": "Neutral Grey 43",
+   "line": "Military",
+   "hex": "#6F7171",
+   "src": "warhub"
+  },
+  {
+   "code": "RC929",
+   "name": "US Interior Yellow Green",
+   "line": "Military",
+   "hex": "#858359",
+   "src": "warhub"
+  },
+  {
+   "code": "RC930",
+   "name": "Zinc Chromate Yellow",
+   "line": "Military",
+   "hex": "#EAC447",
+   "src": "warhub"
+  },
+  {
+   "code": "RC931",
+   "name": "Bronze Green",
+   "line": "Military",
+   "hex": "#3D4B48",
+   "src": "warhub"
+  },
+  {
+   "code": "RC932",
+   "name": "RLM 02 RLM-Grau (1938)",
+   "line": "Military",
+   "hex": "#979685",
+   "src": "warhub"
+  },
+  {
+   "code": "RC933",
+   "name": "RLM 02 RLM-Grau (1941)",
+   "line": "Military",
+   "hex": "#81815F",
+   "src": "warhub"
+  },
+  {
+   "code": "RC934",
+   "name": "RLM 04",
+   "line": "Military",
+   "hex": "#F4A811",
+   "src": "warhub"
+  },
+  {
+   "code": "RC935",
+   "name": "RLM 65 (1938)",
+   "line": "Military",
+   "hex": "#88A3A8",
+   "src": "warhub"
+  },
+  {
+   "code": "RC936",
+   "name": "RLM 65 (1941)",
+   "line": "Military",
+   "hex": "#93A19A",
+   "src": "warhub"
+  },
+  {
+   "code": "RC937",
+   "name": "RLM 66 (1938)",
+   "line": "Military",
+   "hex": "#4E5055",
+   "src": "warhub"
+  },
+  {
+   "code": "RC938",
+   "name": "RLM 66 (1941)",
+   "line": "Military",
+   "hex": "#55544E",
+   "src": "warhub"
+  },
+  {
+   "code": "RC939",
+   "name": "RLM 70",
+   "line": "Military",
+   "hex": "#474A41",
+   "src": "warhub"
+  },
+  {
+   "code": "RC940",
+   "name": "RLM 71",
+   "line": "Military",
+   "hex": "#535144",
+   "src": "warhub"
+  },
+  {
+   "code": "RC941",
+   "name": "RLM 74",
+   "line": "Military",
+   "hex": "#5B5B52",
+   "src": "warhub"
+  },
+  {
+   "code": "RC942",
+   "name": "RLM 75",
+   "line": "Military",
+   "hex": "#716E6D",
+   "src": "warhub"
+  },
+  {
+   "code": "RC943",
+   "name": "RLM 76 Version 1",
+   "line": "Military",
+   "hex": "#A9B6A5",
+   "src": "warhub"
+  },
+  {
+   "code": "RC944",
+   "name": "RLM 76 Version 2",
+   "line": "Military",
+   "hex": "#ACBEBC",
+   "src": "warhub"
+  },
+  {
+   "code": "RC945",
+   "name": "RLM 76 Late War Variation",
+   "line": "Military",
+   "hex": "#BFBF9B",
+   "src": "warhub"
+  },
+  {
+   "code": "RC946",
+   "name": "RLM 78",
+   "line": "Military",
+   "hex": "#819AA0",
+   "src": "warhub"
+  },
+  {
+   "code": "RC947",
+   "name": "RLM 79",
+   "line": "Military",
+   "hex": "#E9A35A",
+   "src": "warhub"
+  },
+  {
+   "code": "RC948",
+   "name": "RLM 80",
+   "line": "Military",
+   "hex": "#585847",
+   "src": "warhub"
+  },
+  {
+   "code": "RC949",
+   "name": "RLM 81 Ver.2 (incorrectly called RLM 83)",
+   "line": "Military",
+   "hex": "#484D3F",
+   "src": "warhub"
+  },
+  {
+   "code": "RC950",
+   "name": "RLM 81 Version 3",
+   "line": "Military",
+   "hex": "#5C5347",
+   "src": "warhub"
+  },
+  {
+   "code": "RC951",
+   "name": "RLM 82",
+   "line": "Military",
+   "hex": "#515D4C",
+   "src": "warhub"
+  },
+  {
+   "code": "RC952",
+   "name": "IJN J3 Hai-Iro (Grey)",
+   "line": "Military",
+   "hex": "#909188",
+   "src": "warhub"
+  },
+  {
+   "code": "RC953",
+   "name": "IJN J3 SP (Amber Grey)",
+   "line": "Military",
+   "hex": "#B3BA96",
+   "src": "warhub"
+  },
+  {
+   "code": "RC954",
+   "name": "IJN D1 Deep Green Black",
+   "line": "Military",
+   "hex": "#404845",
+   "src": "warhub"
+  },
+  {
+   "code": "RC955",
+   "name": "IJN D2 Green Black",
+   "line": "Military",
+   "hex": "#414F47",
+   "src": "warhub"
+  },
+  {
+   "code": "RC956",
+   "name": "IJN M3(M) Mitsubishi Interior Green",
+   "line": "Military",
+   "hex": "#707C3F",
+   "src": "warhub"
+  },
+  {
+   "code": "RC957",
+   "name": "IJN M3(N) Nakajima Interior Green",
+   "line": "Military",
+   "hex": "#575C44",
+   "src": "warhub"
+  },
+  {
+   "code": "RC958",
+   "name": "IJN / IJA Aotake",
+   "line": "Military",
+   "hex": "#0A5E72",
+   "src": "warhub"
+  },
+  {
+   "code": "RC959",
+   "name": "RAF Sky Grey",
+   "line": "Military",
+   "hex": "#A3A7A6",
+   "src": "warhub"
+  },
+  {
+   "code": "RC960",
+   "name": "RAF Dark Green",
+   "line": "Military",
+   "hex": "#515444",
+   "src": "warhub"
+  },
+  {
+   "code": "RC961",
+   "name": "RAF Dark Earth",
+   "line": "Military",
+   "hex": "#5F4C2B",
+   "src": "warhub"
+  },
+  {
+   "code": "RC962",
+   "name": "RAF Ocean Grey",
+   "line": "Military",
+   "hex": "#656F70",
+   "src": "warhub"
+  },
+  {
+   "code": "RC963",
+   "name": "RAF Medium Sea Grey BS381C/637",
+   "line": "Military",
+   "hex": "#7F8C92",
+   "src": "warhub"
+  },
+  {
+   "code": "RC964",
+   "name": "RAF Sky / FS 34424",
+   "line": "Military",
+   "hex": "#B2BB8E",
+   "src": "warhub"
+  },
+  {
+   "code": "RC965",
+   "name": "RAF Azure Blue",
+   "line": "Military",
+   "hex": "#7B9EC6",
+   "src": "warhub"
+  },
+  {
+   "code": "RC966",
+   "name": "RAF Middle Stone",
+   "line": "Military",
+   "hex": "#A47D38",
+   "src": "warhub"
+  },
+  {
+   "code": "RC967",
+   "name": "RAF Cockpit Grey-Green",
+   "line": "Military",
+   "hex": "#899787",
+   "src": "warhub"
+  },
+  {
+   "code": "RC968",
+   "name": "RAF Dark Slate Grey",
+   "line": "Military",
+   "hex": "#606255",
+   "src": "warhub"
+  },
+  {
+   "code": "RC969",
+   "name": "RAF Extra Dark Sea Grey BS381C/640",
+   "line": "Military",
+   "hex": "#4D5961",
+   "src": "warhub"
+  },
+  {
+   "code": "RC970",
+   "name": "RAF Dark Sea Grey BS381C/638",
+   "line": "Military",
+   "hex": "#676E76",
+   "src": "warhub"
+  },
+  {
+   "code": "RC971",
+   "name": "RAF PRU Blue BS381C/636",
+   "line": "Military",
+   "hex": "#536B77",
+   "src": "warhub"
+  },
+  {
+   "code": "RC972",
+   "name": "RAF Light Aircraft Grey BS381C/627",
+   "line": "Military",
+   "hex": "#C4C4B9",
+   "src": "warhub"
+  },
+  {
+   "code": "RC973",
+   "name": "RAF Barley Grey BS381C/626",
+   "line": "Military",
+   "hex": "#949E9D",
+   "src": "warhub"
+  },
+  {
+   "code": "RC974",
+   "name": "AMT-1 Light Brown",
+   "line": "Military",
+   "hex": "#78756A",
+   "src": "warhub"
+  },
+  {
+   "code": "RC975",
+   "name": "AMT-4 / A-24m Green",
+   "line": "Military",
+   "hex": "#5F5E45",
+   "src": "warhub"
+  },
+  {
+   "code": "RC976",
+   "name": "AMT-7 Light Blue",
+   "line": "Military",
+   "hex": "#658DA4",
+   "src": "warhub"
+  },
+  {
+   "code": "RC977",
+   "name": "AMT-11 Blue Grey",
+   "line": "Military",
+   "hex": "#516268",
+   "src": "warhub"
+  },
+  {
+   "code": "RC978",
+   "name": "AMT-12 Dark Grey",
+   "line": "Military",
+   "hex": "#293737",
+   "src": "warhub"
+  },
+  {
+   "code": "RC979",
+   "name": "A-14 Interior Steel Grey",
+   "line": "Military",
+   "hex": "#757673",
+   "src": "warhub"
+  },
+  {
+   "code": "RC980",
+   "name": "Russian Cockpit Turquoise",
+   "line": "Military",
+   "hex": "#00A69D",
+   "src": "warhub"
+  }
+ ]
+}

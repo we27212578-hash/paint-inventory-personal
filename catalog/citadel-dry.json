@@ -1,0 +1,199 @@
+{
+ "brand": "Citadel",
+ "series": "Dry",
+ "source": "WarHub/warhub-catalog（MIT 授權，社群整理）",
+ "source_note": "非原廠直接提供的檔案；名稱與色碼以瓶身為準。",
+ "retrieved": "2026-12-27",
+ "swatch_note": "色票是螢幕近似色，不是原廠公布的數值；沒有 hex 的項目表示找不到可靠資料或本身是透明的。",
+ "swatch_sources": {
+  "warhub": "WarHub/warhub-catalog（MIT；多數取自原廠色表與商品圖，其餘來自 miniature-paints）"
+ },
+ "items": [
+  {
+   "code": "",
+   "name": "Astorath Red",
+   "hex": "#A9311E",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Changeling Pink",
+   "hex": "#F3ABCA",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Chronus Blue",
+   "hex": "#4B90CF",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Dawnstone",
+   "hex": "#697068",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Eldar Flesh",
+   "hex": "#E8C07F",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Etherium Blue",
+   "hex": "#9EB5CE",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Golden Griffon",
+   "hex": "#E1BA7F",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Golgfag Brown",
+   "hex": "#8F502A",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Hellion Green",
+   "hex": "#7FC1A5",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Hexos Palesun",
+   "hex": "#FFF55A",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Hoeth Blue",
+   "hex": "#4C78AF",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Imrik Blue",
+   "hex": "#208ABF",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Kindleflame",
+   "hex": "#F69C82",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Longbeard Grey",
+   "hex": "#DBDCC6",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Lucius Lilac",
+   "hex": "#B598C9",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Necron Compound",
+   "hex": "#DADDDF",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Niblet Green",
+   "hex": "#378C35",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Nurgling Green",
+   "hex": "#7E975E",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Praxeti White",
+   "hex": "#FFFFFF",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Ryza Rust",
+   "hex": "#F16C23",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Sigmarite",
+   "hex": "#D6AC57",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Skink Blue",
+   "hex": "#54BDCA",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Slaanesh Grey",
+   "hex": "#8B8893",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Stormfang",
+   "hex": "#5A7FA3",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Sylvaneth Bark",
+   "hex": "#4E483B",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Terminatus Stone",
+   "hex": "#C8B79D",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Thunderhawk Blue",
+   "hex": "#396A70",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Tyrant Skull",
+   "hex": "#C8C483",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Underhive Ash",
+   "hex": "#BCBB7E",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Verminlord Hide",
+   "hex": "#7E3331",
+   "src": "warhub"
+  },
+  {
+   "code": "",
+   "name": "Wrack White",
+   "hex": "#D3D0CF",
+   "src": "warhub"
+  }
+ ]
+}

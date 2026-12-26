@@ -12,6 +12,7 @@ import { actions, refresh } from './core.js';
 import { well, paintTitle, markBought } from './views-library.js';
 import { exportMarkdown, planImport, applyImport, exportBackup, importBackup } from './md.js';
 import { TABLES } from './constants.js';
+import { findMissingSwatches, fillSwatches } from './catalog.js';
 import { copyFromHomework } from './migrate.js';
 import { call } from './backend.js';
 import { qrcode } from '../vendor/qrcode.js';
@@ -223,6 +224,8 @@ export function renderSettings() {
   <section class="block">
     <h2>資料管理</h2>
     <a class="nav-row" href="#/brands"><span>品牌與系列</span><span class="muted">${S.brands.length} 個品牌，${S.series.length} 個系列　›</span></a>
+    <p class="muted">新增顏料時，色表有的顏色會自動帶入色票。之前建檔時沒有色票的，可以按這裡一次補上；已經有色票的不會改。</p>
+    <button class="btn" data-act="swatch-fill">補上缺少的色票</button>
   </section>
 
 
@@ -412,6 +415,31 @@ actions['homework-copy'] = async (el) => {
     await loadAll().catch(() => {});
   }
   refresh();
+};
+
+actions['swatch-fill'] = async (el) => {
+  el.disabled = true;
+  try {
+    const blank = S.paints.filter((p) => p.item_class === 'paint' && !p.swatch_hex).length;
+    const found = await findMissingSwatches();
+    if (!found.length) {
+      toast(blank ? `有 ${blank} 種顏料沒有色票，但色表裡都查不到。` : '所有顏料都已經有色票了。');
+      return;
+    }
+    const ok = await confirmModal({
+      title: `補上 ${found.length} 種顏料的色票？`,
+      body: '色票取自原廠色表和網路上整理過的資料，是螢幕上的近似色，和實際漆色會有落差。補上後仍可逐罐修改。',
+      ok: '補上',
+    });
+    if (!ok) return;
+    await fillSwatches(found);
+    toast(`已補上 ${found.length} 種顏料的色票`);
+    refresh();
+  } catch (e) {
+    fail(e);
+  } finally {
+    el.disabled = false;
+  }
 };
 
 actions['backup-import'] = async () => {

@@ -4,322 +4,484 @@
  "source": "AK Interactive 官方色表 Color Guide Quick Gen（PDF）",
  "source_note": "以程式解析 PDF 內嵌文字。",
  "retrieved": "2026-11-17",
+ "swatch_note": "色票是螢幕近似色，不是原廠公布的數值；沒有 hex 的項目表示找不到可靠資料或本身是透明的。",
+ "swatch_sources": {
+  "arcturus": "Arcturus5404/miniature-paints（MIT；Miniature Painter Pro 整理）"
+ },
  "items": [
   {
    "code": "AK17001",
-   "name": "Space Magenta"
+   "name": "Space Magenta",
+   "hex": "#9E1662",
+   "src": "arcturus"
   },
   {
    "code": "AK17002",
-   "name": "Pink Flesh"
+   "name": "Pink Flesh",
+   "hex": "#D75C9D",
+   "src": "arcturus"
   },
   {
    "code": "AK17003",
-   "name": "Purple Flesh"
+   "name": "Purple Flesh",
+   "hex": "#811C62",
+   "src": "arcturus"
   },
   {
    "code": "AK17004",
-   "name": "Lavender"
+   "name": "Lavender",
+   "hex": "#7B519D",
+   "src": "arcturus"
   },
   {
    "code": "AK17005",
-   "name": "Necromancer Purple"
+   "name": "Necromancer Purple",
+   "hex": "#624595",
+   "src": "arcturus"
   },
   {
    "code": "AK17006",
-   "name": "Demon Purple"
+   "name": "Demon Purple",
+   "hex": "#51215B",
+   "src": "arcturus"
   },
   {
    "code": "AK17007",
-   "name": "Dirty Yellow"
+   "name": "Dirty Yellow",
+   "hex": "#F2BB00",
+   "src": "arcturus"
   },
   {
    "code": "AK17008",
-   "name": "Bile Yellow"
+   "name": "Bile Yellow",
+   "hex": "#E6E22B",
+   "src": "arcturus"
   },
   {
    "code": "AK17009",
-   "name": "Warm Orange"
+   "name": "Warm Orange",
+   "hex": "#F28D1B",
+   "src": "arcturus"
   },
   {
    "code": "AK17010",
-   "name": "Warm Yellow"
+   "name": "Warm Yellow",
+   "hex": "#FDC405",
+   "src": "arcturus"
   },
   {
    "code": "AK17011",
-   "name": "Space Yellow"
+   "name": "Space Yellow",
+   "hex": "#F7CE00",
+   "src": "arcturus"
   },
   {
    "code": "AK17012",
-   "name": "Solar Yellow"
+   "name": "Solar Yellow",
+   "hex": "#ECA900",
+   "src": "arcturus"
   },
   {
    "code": "AK17013",
-   "name": "Plague Yellow"
+   "name": "Plague Yellow",
+   "hex": "#F5C300",
+   "src": "arcturus"
   },
   {
    "code": "AK17014",
-   "name": "Light Yellow"
+   "name": "Light Yellow",
+   "hex": "#FDEF72",
+   "src": "arcturus"
   },
   {
    "code": "AK17015",
-   "name": "Jade Green"
+   "name": "Jade Green",
+   "hex": "#008361",
+   "src": "arcturus"
   },
   {
    "code": "AK17016",
-   "name": "Spectral Green"
+   "name": "Spectral Green",
+   "hex": "#90C35E",
+   "src": "arcturus"
   },
   {
    "code": "AK17017",
-   "name": "Space Green"
+   "name": "Space Green",
+   "hex": "#036532",
+   "src": "arcturus"
   },
   {
    "code": "AK17018",
-   "name": "Vivid Green"
+   "name": "Vivid Green",
+   "hex": "#267631",
+   "src": "arcturus"
   },
   {
    "code": "AK17019",
-   "name": "Space Dark Green"
+   "name": "Space Dark Green",
+   "hex": "#246454",
+   "src": "arcturus"
   },
   {
    "code": "AK17020",
-   "name": "Leaf Green"
+   "name": "Leaf Green",
+   "hex": "#7F7D30",
+   "src": "arcturus"
   },
   {
    "code": "AK17021",
-   "name": "Forest Green"
+   "name": "Forest Green",
+   "hex": "#4A5922",
+   "src": "arcturus"
   },
   {
    "code": "AK17022",
-   "name": "Rotten Green"
+   "name": "Rotten Green",
+   "hex": "#86A428",
+   "src": "arcturus"
   },
   {
    "code": "AK17023",
-   "name": "Orc Flesh"
+   "name": "Orc Flesh",
+   "hex": "#097B35",
+   "src": "arcturus"
   },
   {
    "code": "AK17024",
-   "name": "Ice Blue"
+   "name": "Ice Blue",
+   "hex": "#73C1E5",
+   "src": "arcturus"
   },
   {
    "code": "AK17025",
-   "name": "Night Blue"
+   "name": "Night Blue",
+   "hex": "#0C4A6F",
+   "src": "arcturus"
   },
   {
    "code": "AK17026",
-   "name": "Power Blue"
+   "name": "Power Blue",
+   "hex": "#004C8A",
+   "src": "arcturus"
   },
   {
    "code": "AK17027",
-   "name": "Ultramarine Blue"
+   "name": "Ultramarine Blue",
+   "hex": "#233871",
+   "src": "arcturus"
   },
   {
    "code": "AK17028",
-   "name": "Spectral Blue"
+   "name": "Spectral Blue",
+   "hex": "#359F9B",
+   "src": "arcturus"
   },
   {
    "code": "AK17029",
-   "name": "Turquoise Blue"
+   "name": "Turquoise Blue",
+   "hex": "#006285",
+   "src": "arcturus"
   },
   {
    "code": "AK17030",
-   "name": "Turquoise Green"
+   "name": "Turquoise Green",
+   "hex": "#006763",
+   "src": "arcturus"
   },
   {
    "code": "AK17031",
-   "name": "Crimson Red"
+   "name": "Crimson Red",
+   "hex": "#781A1B",
+   "src": "arcturus"
   },
   {
    "code": "AK17032",
-   "name": "Dwarf Flesh"
+   "name": "Dwarf Flesh",
+   "hex": "#EE8335",
+   "src": "arcturus"
   },
   {
    "code": "AK17033",
-   "name": "Orange"
+   "name": "Orange",
+   "hex": "#E8641C",
+   "src": "arcturus"
   },
   {
    "code": "AK17034",
-   "name": "Space Red"
+   "name": "Space Red",
+   "hex": "#C33B2F",
+   "src": "arcturus"
   },
   {
    "code": "AK17035",
-   "name": "Reddish Orange"
+   "name": "Reddish Orange",
+   "hex": "#D35024",
+   "src": "arcturus"
   },
   {
    "code": "AK17036",
-   "name": "Vivid Flesh"
+   "name": "Vivid Flesh",
+   "hex": "#E1673E",
+   "src": "arcturus"
   },
   {
    "code": "AK17037",
-   "name": "Infernal Red"
+   "name": "Infernal Red",
+   "hex": "#8F2819",
+   "src": "arcturus"
   },
   {
    "code": "AK17038",
-   "name": "Night Blood"
+   "name": "Night Blood",
+   "hex": "#672320",
+   "src": "arcturus"
   },
   {
    "code": "AK17039",
-   "name": "Light Grey Shadow"
+   "name": "Light Grey Shadow",
+   "hex": "#B8A3B4",
+   "src": "arcturus"
   },
   {
    "code": "AK17040",
-   "name": "Grey Shadow"
+   "name": "Grey Shadow",
+   "hex": "#7E6D77",
+   "src": "arcturus"
   },
   {
    "code": "AK17041",
-   "name": "Winter Grey"
+   "name": "Winter Grey",
+   "hex": "#778A8E",
+   "src": "arcturus"
   },
   {
    "code": "AK17042",
-   "name": "Bluish Grey"
+   "name": "Bluish Grey",
+   "hex": "#3C5359",
+   "src": "arcturus"
   },
   {
    "code": "AK17043",
-   "name": "White Shadow"
+   "name": "White Shadow",
+   "hex": "#CACACA",
+   "src": "arcturus"
   },
   {
    "code": "AK17044",
-   "name": "Strong Grey"
+   "name": "Strong Grey",
+   "hex": "#5C5C66",
+   "src": "arcturus"
   },
   {
    "code": "AK17045",
-   "name": "Space Grey"
+   "name": "Space Grey",
+   "hex": "#A4A6B5",
+   "src": "arcturus"
   },
   {
    "code": "AK17046",
-   "name": "Dirty Grey"
+   "name": "Dirty Grey",
+   "hex": "#6E674B",
+   "src": "arcturus"
   },
   {
    "code": "AK17047",
-   "name": "Brown Black"
+   "name": "Brown Black",
+   "hex": "#503E34",
+   "src": "arcturus"
   },
   {
    "code": "AK17048",
-   "name": "Dark Leather"
+   "name": "Dark Leather",
+   "hex": "#49201A",
+   "src": "arcturus"
   },
   {
    "code": "AK17049",
-   "name": "Black"
+   "name": "Black",
+   "hex": "#3C3C3C",
+   "src": "arcturus"
   },
   {
    "code": "AK17050",
-   "name": "Soft Black"
+   "name": "Soft Black",
+   "hex": "#736F70",
+   "src": "arcturus"
   },
   {
    "code": "AK17051",
-   "name": "Blue Black"
+   "name": "Blue Black",
+   "hex": "#242D36",
+   "src": "arcturus"
   },
   {
    "code": "AK17052",
-   "name": "Night Black"
+   "name": "Night Black",
+   "hex": "#363344",
+   "src": "arcturus"
   },
   {
    "code": "AK17053",
-   "name": "Leather"
+   "name": "Leather",
+   "hex": "#693A20",
+   "src": "arcturus"
   },
   {
    "code": "AK17054",
-   "name": "Orange Brown"
+   "name": "Orange Brown",
+   "hex": "#8E4D17",
+   "src": "arcturus"
   },
   {
    "code": "AK17055",
-   "name": "Putrid White"
+   "name": "Putrid White",
+   "hex": "#897C1C",
+   "src": "arcturus"
   },
   {
    "code": "AK17056",
-   "name": "Reddish Flesh"
+   "name": "Reddish Flesh",
+   "hex": "#A9504A",
+   "src": "arcturus"
   },
   {
    "code": "AK17057",
-   "name": "Human Flesh"
+   "name": "Human Flesh",
+   "hex": "#C78F6E",
+   "src": "arcturus"
   },
   {
    "code": "AK17058",
-   "name": "Bone Brown"
+   "name": "Bone Brown",
+   "hex": "#A0783A",
+   "src": "arcturus"
   },
   {
    "code": "AK17059",
-   "name": "Camel Brown"
+   "name": "Camel Brown",
+   "hex": "#925E15",
+   "src": "arcturus"
   },
   {
    "code": "AK17060",
-   "name": "Light Leather"
+   "name": "Light Leather",
+   "hex": "#8E4B16",
+   "src": "arcturus"
   },
   {
    "code": "AK17061",
-   "name": "Dark Flesh"
+   "name": "Dark Flesh",
+   "hex": "#603A27",
+   "src": "arcturus"
   },
   {
    "code": "AK17062",
-   "name": "Wood"
+   "name": "Wood",
+   "hex": "#603019",
+   "src": "arcturus"
   },
   {
    "code": "AK17063",
-   "name": "Desert Yellow"
+   "name": "Desert Yellow",
+   "hex": "#7F6616",
+   "src": "arcturus"
   },
   {
    "code": "AK17064",
-   "name": "Vampire Flesh"
+   "name": "Vampire Flesh",
+   "hex": "#9B737B",
+   "src": "arcturus"
   },
   {
    "code": "AK17065",
-   "name": "Gold"
+   "name": "Gold",
+   "hex": "#DBA828",
+   "src": "arcturus"
   },
   {
    "code": "AK17066",
-   "name": "Copper"
+   "name": "Copper",
+   "hex": "#D0872B",
+   "src": "arcturus"
   },
   {
    "code": "AK17067",
-   "name": "Dark Steel"
+   "name": "Dark Steel",
+   "hex": "#5E5E5E",
+   "src": "arcturus"
   },
   {
    "code": "AK17068",
-   "name": "Old Gold"
+   "name": "Old Gold",
+   "hex": "#F0CE74",
+   "src": "arcturus"
   },
   {
    "code": "AK17069",
-   "name": "Bronze"
+   "name": "Bronze",
+   "hex": "#82471D",
+   "src": "arcturus"
   },
   {
    "code": "AK17070",
-   "name": "Cold Steel"
+   "name": "Cold Steel",
+   "hex": "#526B81",
+   "src": "arcturus"
   },
   {
    "code": "AK17071",
-   "name": "German Grey"
+   "name": "German Grey",
+   "hex": "#3F3F47",
+   "src": "arcturus"
   },
   {
    "code": "AK17072",
-   "name": "Field Grey"
+   "name": "Field Grey",
+   "hex": "#4F4C45",
+   "src": "arcturus"
   },
   {
    "code": "AK17073",
-   "name": "DAK Green"
+   "name": "DAK Green",
+   "hex": "#4C531F",
+   "src": "arcturus"
   },
   {
    "code": "AK17074",
-   "name": "US Olive Uniform"
+   "name": "US Olive Uniform",
+   "hex": "#736A29",
+   "src": "arcturus"
   },
   {
    "code": "AK17075",
-   "name": "Ochre Green"
+   "name": "Ochre Green",
+   "hex": "#855E13",
+   "src": "arcturus"
   },
   {
    "code": "AK17076",
-   "name": "British Uniform"
+   "name": "British Uniform",
+   "hex": "#91683A",
+   "src": "arcturus"
   },
   {
    "code": "AK17077",
-   "name": "Russian Uniform"
+   "name": "Russian Uniform",
+   "hex": "#4F5821",
+   "src": "arcturus"
   },
   {
    "code": "AK17078",
-   "name": "Russian Blue"
+   "name": "Russian Blue",
+   "hex": "#103A60",
+   "src": "arcturus"
   },
   {
    "code": "AK17079",
-   "name": "Desert Sand"
+   "name": "Desert Sand",
+   "hex": "#AD842A",
+   "src": "arcturus"
   }
  ]
 }
