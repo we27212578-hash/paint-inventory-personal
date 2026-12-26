@@ -16,7 +16,7 @@ const ERROR_TEXT = [
   [/jwt expired/i, '登入已過期，請重新登入。'],
 ];
 
-function friendly(error) {
+export function friendly(error) {
   const raw = error?.message || String(error);
   for (const [re, text] of ERROR_TEXT) {
     const m = raw.match(re);
@@ -26,7 +26,8 @@ function friendly(error) {
 }
 
 export function isDemo() {
-  return new URLSearchParams(location.search).has('demo');
+  // 還沒設定資料庫時，一律以試用模式開啟
+  return !SUPABASE_URL || new URLSearchParams(location.search).has('demo');
 }
 
 export function createBackend() {
@@ -93,6 +94,16 @@ function supabaseBackend() {
         await sb.storage
           .from(IMAGE_BUCKET)
           .upload(path, blob, { contentType: 'image/jpeg', cacheControl: '31536000' }),
+      );
+      return path;
+    },
+    // 用指定的檔名上傳，已經有同名檔案就覆蓋
+    async uploadAs(name, blob) {
+      const path = `${uid}/${name}`;
+      check(
+        await sb.storage
+          .from(IMAGE_BUCKET)
+          .upload(path, blob, { contentType: blob.type || 'image/jpeg', cacheControl: '31536000', upsert: true }),
       );
       return path;
     },

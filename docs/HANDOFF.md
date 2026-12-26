@@ -29,7 +29,7 @@
 | 網站（作業版，不要改） | https://we27212578-hash.github.io/paint-inventory/ |
 | 試用模式（不用登入，資料只存在瀏覽器） | 網址後面加 `?demo` |
 | 程式碼 | 預定 https://github.com/we27212578-hash/paint-inventory-personal （分支 `main`） |
-| 資料庫 | Supabase 專案 `paint-inventory`，東京區，免費方案 |
+| 資料庫 | 自用版有**自己的** Supabase 專案（使用者 2026-12-26 決定與作業版分開），連線值填在 `js/config.js`；留空時網站只能用試用模式。作業版的專案 `paint-inventory` 只有「設定 → 從作業版搬資料」會讀取 |
 | 連線設定 | `js/config.js`（Project URL 與 publishable key，這把 key 本來就可以公開） |
 
 **Supabase 的 secret key／service_role key 絕對不要向使用者索取，也不要寫進程式。**
@@ -57,6 +57,7 @@ js/views-library.js     顏料庫／輔助劑清單、過濾器、詳細資料�
 js/views-projects.js    計畫清單、計畫頁（計畫顏料、部位、塗層）
 js/views-misc.js        購物清單、品牌與系列、設定（匯出入、分類、外觀、帳號）
 js/md.js                Markdown 匯出／匯入、JSON 完整備份
+js/migrate.js           從作業版搬資料與圖片（對作業版只讀取）
 js/catalog.js           官方色表的載入與查詢
 js/presets.js           色階系列（Citadel Tone Pro）的顏色名稱與色值
 js/app.js               啟動、登入畫面、主框架、路由（#/paints、#/projects/<id>…）

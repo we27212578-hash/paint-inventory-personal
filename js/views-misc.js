@@ -1,6 +1,6 @@
 // 購物清單、品牌與系列、設定（匯出匯入、分類、外觀、帳號）
 import {
-  S, be, add, patch, del, byId, paintName, brandName, seriesName, sortedBrands, seriesOf,
+  S, be, add, patch, del, byId, paintName, brandName, seriesName, sortedBrands, seriesOf, loadAll,
   shoppingReason, comparePaints, projectsUsing,
 } from './store.js';
 import { MEDIUMS, ALL_CATEGORIES } from './constants.js';
@@ -12,6 +12,7 @@ import { actions, refresh } from './core.js';
 import { well, paintTitle, markBought } from './views-library.js';
 import { exportMarkdown, planImport, applyImport, exportBackup, importBackup } from './md.js';
 import { TABLES } from './constants.js';
+import { copyFromHomework } from './migrate.js';
 
 // ---------- 購物清單 ----------
 const shoppingItems = () => S.paints.filter(shoppingReason).sort(comparePaints);
@@ -245,6 +246,12 @@ export function renderSettings(email) {
     </div>
   </section>
 
+  ${be.demo ? '' : `<section class="block">
+    <h2>從作業版搬資料</h2>
+    <p class="muted">把作業版帳號裡的顏料、計畫和圖片複製過來。作業版只會被讀取，不會有任何改變。</p>
+    <button class="btn" data-act="homework-copy">開始搬資料</button>
+  </section>`}
+
   <section class="block">
     <h2>外觀</h2>
     <div class="segmented">${[['dark', '深色'], ['light', '淺色'], ['auto', '跟隨系統']].map(([k, v]) => `<button data-act="theme" data-theme-value="${k}" class="${theme === k ? 'on' : ''}" aria-pressed="${theme === k}">${v}</button>`).join('')}</div>
@@ -339,6 +346,29 @@ actions['md-import'] = async () => {
 actions['backup-export'] = () => {
   downloadText(`paint-inventory-backup-${today()}.json`, exportBackup(), 'application/json');
   toast('已下載備份檔');
+};
+
+actions['homework-copy'] = async (el) => {
+  const r = await formModal({
+    title: '從作業版搬資料',
+    submit: '開始搬',
+    fields: [
+      { name: 'email', label: '作業版的信箱', type: 'email', required: true },
+      { name: 'password', label: '作業版的密碼', type: 'password', required: true, hint: '只用來登入作業版讀取資料，不會儲存。如果以前搬過，同一筆資料會變回作業版的內容。' },
+    ],
+  });
+  if (!r) return;
+  // 搬的過程可能重新繪製畫面，所以每次都重新找按鈕
+  const button = () => $('[data-act="homework-copy"]') || el;
+  button().disabled = true;
+  try {
+    const done = await copyFromHomework({ ...r, onProgress: (text) => (button().textContent = text) });
+    toast(`搬好了：${done.paints} 種顏料、${done.projects} 個計畫、${done.images} 張圖片${done.missing ? `（有 ${done.missing} 張圖片在作業版已經不存在）` : ''}`);
+  } catch (e) {
+    fail(e);
+    await loadAll().catch(() => {});
+  }
+  refresh();
 };
 
 actions['backup-import'] = async () => {
